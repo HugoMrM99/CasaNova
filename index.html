@@ -5281,7 +5281,7 @@
             return envRT;
         }
 
-        function drawDimensionLine(ctx, x1, y1, x2, y2, label, color = '#38BDF8', offsetLabelY = -8) {
+        function drawDimensionLine(ctx, x1, y1, x2, y2, label, color = '#38BDF8', offsetLabelX = 0, offsetLabelY = -10) {
             ctx.save();
             ctx.strokeStyle = color;
             ctx.fillStyle = color;
@@ -5291,7 +5291,6 @@
             ctx.lineTo(x2, y2);
             ctx.stroke();
 
-            // Ticks nas extremidades
             const angle = Math.atan2(y2 - y1, x2 - x1);
             const tick = 6;
             [[x1, y1], [x2, y2]].forEach(([px, py]) => {
@@ -5301,16 +5300,16 @@
                 ctx.stroke();
             });
 
-            const mx = (x1 + x2) / 2;
+            const mx = (x1 + x2) / 2 + offsetLabelX;
             const my = (y1 + y2) / 2 + offsetLabelY;
-            ctx.font = 'bold 14px "Plus Jakarta Sans", sans-serif';
+            ctx.font = 'bold 13px "Plus Jakarta Sans", sans-serif';
             const metrics = ctx.measureText(label);
             const padX = 6, padY = 4;
-            ctx.fillStyle = 'rgba(11, 15, 25, 0.88)';
-            ctx.fillRect(mx - metrics.width / 2 - padX, my - 11 - padY / 2, metrics.width + padX * 2, 18 + padY);
+            ctx.fillStyle = 'rgba(11, 15, 25, 0.90)';
+            ctx.fillRect(mx - metrics.width / 2 - padX, my - 10 - padY / 2, metrics.width + padX * 2, 16 + padY);
             ctx.strokeStyle = color;
             ctx.lineWidth = 1;
-            ctx.strokeRect(mx - metrics.width / 2 - padX, my - 11 - padY / 2, metrics.width + padX * 2, 18 + padY);
+            ctx.strokeRect(mx - metrics.width / 2 - padX, my - 10 - padY / 2, metrics.width + padX * 2, 16 + padY);
             ctx.fillStyle = '#F8FAFC';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
@@ -5323,7 +5322,7 @@
             const statusEl = document.getElementById('render-status-text');
             if (!grid) return;
 
-            if (statusEl) statusEl.textContent = 'A renderizar 3 vistas de alta resolução (PBR + Reflexos + Cotas)...';
+            if (statusEl) statusEl.textContent = 'A gerar planta cotada em modo noturno e a selecionar renders fotorrealistas...';
 
             const W = 1440, H = 900;
             const offRenderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -5331,50 +5330,53 @@
             offRenderer.shadowMap.enabled = true;
             offRenderer.shadowMap.type = THREE.PCFSoftShadowMap;
             offRenderer.toneMapping = THREE.ACESFilmicToneMapping;
-            offRenderer.toneMappingExposure = 1.18;
+            offRenderer.toneMappingExposure = 1.42;
             offRenderer.outputEncoding = THREE.sRGBEncoding;
 
-            // Guardar estado atual da cena e etiquetas
+            // Guardar estado atual de iluminação e ativar Modo Noturno (maior contraste e brilho quente dos focos LED)
             const prevEnv = scene.environment;
             const prevBg = scene.background.clone();
+            const prevAmb = ambientLight.intensity;
+            const prevSun = sunLight.intensity;
+            const prevFill = fillLight.intensity;
+            const prevNightIntensities = nightSpotsGroup.children.map(l => l.intensity);
+
+            ambientLight.intensity = 0.55;
+            sunLight.intensity = 0.25;
+            fillLight.intensity = 0.35;
+            nightSpotsGroup.children.forEach(l => l.intensity = 2.6);
+
             const envRT = createInteriorEnvTexture(offRenderer);
             scene.environment = envRT.texture;
-            scene.background = new THREE.Color(0x161D2E);
+            scene.background = new THREE.Color(0x090D16);
 
-            // Luzes extra de estúdio na Sala (luz natural da janela Sul + luz de enchimento interior)
+            // Luzes quentes adicionais para máximo contraste arquitetónico na planta de topo
             const renderLightsGroup = new THREE.Group();
-            const sunBounce = new THREE.DirectionalLight(0xFFF6E8, 0.85);
-            sunBounce.position.set(2.4, 2.2, 15.5);
-            sunBounce.target.position.set(2.4, 0.5, 10.0);
-            renderLightsGroup.add(sunBounce);
-            renderLightsGroup.add(sunBounce.target);
+            const topWarm1 = new THREE.PointLight(0xFFE7C2, 1.35, 11.0);
+            topWarm1.position.set(2.4, 2.45, 8.65);
+            renderLightsGroup.add(topWarm1);
 
-            const salaCeilingGlow1 = new THREE.PointLight(0xFFF2DC, 0.65, 9.0);
-            salaCeilingGlow1.position.set(2.4, 2.45, 8.8);
-            renderLightsGroup.add(salaCeilingGlow1);
-
-            const salaCeilingGlow2 = new THREE.PointLight(0xFFF2DC, 0.70, 9.0);
-            salaCeilingGlow2.position.set(2.4, 2.45, 12.25);
-            renderLightsGroup.add(salaCeilingGlow2);
+            const topWarm2 = new THREE.PointLight(0xFFE7C2, 1.45, 11.0);
+            topWarm2.position.set(2.4, 2.45, 12.25);
+            renderLightsGroup.add(topWarm2);
 
             scene.add(renderLightsGroup);
 
             // --------------------------------------------------------
-            // IMAGEM 1: VISTA DE TOPO COM DISTÂNCIAS ENTRE MÓVEIS E PAREDES
+            // IMAGEM 1: VISTA DE TOPO (MODO NOTURNO) COM COTAS HORIZONTAIS E VERTICAIS
             // --------------------------------------------------------
             const aspect = W / H;
-            const viewH = 8.4; // cobre Z = 6.75 a 15.15 m
+            const viewH = 8.6;
             const viewW = viewH * aspect;
             const orthoCam = new THREE.OrthographicCamera(-viewW / 2, viewW / 2, viewH / 2, -viewH / 2, 0.1, 30);
-            const cxTop = 2.35, czTop = 10.85;
+            const cxTop = 2.35, czTop = 10.82;
             orthoCam.position.set(cxTop, 12.0, czTop);
-            orthoCam.up.set(0, 0, -1); // Norte em cima (-Z), Sul em baixo (+Z), Oeste à esquerda (-X), Este à direita (+X)
+            orthoCam.up.set(0, 0, -1);
             orthoCam.lookAt(cxTop, 0, czTop);
             orthoCam.updateMatrixWorld();
 
             offRenderer.render(scene, orthoCam);
 
-            // Desenhar cotas dinâmicas sobre a vista de topo num Canvas 2D
             const c2d = document.createElement('canvas');
             c2d.width = W; c2d.height = H;
             const ctx = c2d.getContext('2d');
@@ -5400,105 +5402,127 @@
             const tvZMin = currentBookcaseCols === 2 ? 10.25 : 10.70;
             const tvZMax = currentBookcaseCols === 2 ? 14.25 : 13.80;
 
-            // Largura da Sala (4,70 m)
-            const [pSalaW1x, pSalaW1y] = w2px(0.00, 14.65);
-            const [pSalaW2x, pSalaW2y] = w2px(4.70, 14.65);
-            drawDimensionLine(ctx, pSalaW1x, pSalaW1y, pSalaW2x, pSalaW2y, 'Sala: 4,70 m', '#60A5FA', 14);
+            // --- MEDIDAS HORIZONTAIS (Oeste <-> Este) ---
+            const [pSalaW1x, pSalaW1y] = w2px(0.00, 14.72);
+            const [pSalaW2x, pSalaW2y] = w2px(4.70, 14.72);
+            drawDimensionLine(ctx, pSalaW1x, pSalaW1y, pSalaW2x, pSalaW2y, 'Largura Sala: 4,70 m', '#60A5FA', 0, 15);
 
-            // Tapete ↔ Paredes (65 cm cada lado)
             const [r1x, r1y] = w2px(0.00, 13.95);
             const [r2x, r2y] = w2px(0.65, 13.95);
-            drawDimensionLine(ctx, r1x, r1y, r2x, r2y, '65 cm', '#34D399', -12);
+            drawDimensionLine(ctx, r1x, r1y, r2x, r2y, '65 cm', '#34D399', 0, -12);
             const [r3x, r3y] = w2px(4.05, 13.95);
             const [r4x, r4y] = w2px(4.70, 13.95);
-            drawDimensionLine(ctx, r3x, r3y, r4x, r4y, '65 cm', '#34D399', -12);
+            drawDimensionLine(ctx, r3x, r3y, r4x, r4y, '65 cm', '#34D399', 0, -12);
 
-            // Aparador Ildara ↔ Mesa de Jantar & Mesa ↔ Parede Este
             const [t1x, t1y] = w2px(0.45, 8.65);
             const [t2x, t2y] = w2px(tableXMin, 8.65);
-            drawDimensionLine(ctx, t1x, t1y, t2x, t2y, `${distIldaraToTableCm} cm`, '#FBBF24', -14);
+            drawDimensionLine(ctx, t1x, t1y, t2x, t2y, `${distIldaraToTableCm} cm`, '#FBBF24', 0, -13);
 
             const [t3x, t3y] = w2px(tableXMax, 8.65);
             const [t4x, t4y] = w2px(4.70, 8.65);
-            drawDimensionLine(ctx, t3x, t3y, t4x, t4y, `${distTableToEastCm} cm`, '#FBBF24', -14);
+            drawDimensionLine(ctx, t3x, t3y, t4x, t4y, `${distTableToEastCm} cm`, '#FBBF24', 0, -13);
 
-            // Comprimento da Mesa Nuveta
             const [tm1x, tm1y] = w2px(tableXMin, 7.80);
             const [tm2x, tm2y] = w2px(tableXMax, 7.80);
-            drawDimensionLine(ctx, tm1x, tm1y, tm2x, tm2y, `Mesa ${tableLenCm} × 110 cm`, '#F472B6', -10);
+            drawDimensionLine(ctx, tm1x, tm1y, tm2x, tm2y, `Mesa ${tableLenCm} × 110 cm`, '#F472B6', 0, -11);
 
-            // TV ↔ Mesa Petra & Mesa Petra ↔ Chaise/Sofá
             const [pt1x, pt1y] = w2px(0.46, 12.25);
             const [pt2x, pt2y] = w2px(1.83, 12.25);
-            drawDimensionLine(ctx, pt1x, pt1y, pt2x, pt2y, '137 cm', '#38BDF8', -12);
+            drawDimensionLine(ctx, pt1x, pt1y, pt2x, pt2y, '137 cm', '#38BDF8', 0, -12);
 
             const [pt3x, pt3y] = w2px(2.47, 12.25);
             const [pt4x, pt4y] = w2px(3.42, 12.25);
-            drawDimensionLine(ctx, pt3x, pt3y, pt4x, pt4y, '95 cm (assentos)', '#38BDF8', -12);
+            drawDimensionLine(ctx, pt3x, pt3y, pt4x, pt4y, '95 cm (assentos)', '#38BDF8', 0, -12);
 
             const [ch1x, ch1y] = w2px(2.47, 13.10);
             const [ch2x, ch2y] = w2px(2.90, 13.10);
-            drawDimensionLine(ctx, ch1x, ch1y, ch2x, ch2y, '43 cm', '#34D399', 14);
+            drawDimensionLine(ctx, ch1x, ch1y, ch2x, ch2y, '43 cm', '#34D399', 0, 14);
 
-            // Largura atual do Sofá Keen
+            // --- MEDIDAS VERTICAIS (Norte <-> Sul) ---
+            const [vTot1x, vTot1y] = w2px(5.35, 7.20);
+            const [vTot2x, vTot2y] = w2px(5.35, 14.43);
+            drawDimensionLine(ctx, vTot1x, vTot1y, vTot2x, vTot2y, 'Comp. Sala: 7,23 m', '#60A5FA', 0, 0);
+
+            const [vNT1x, vNT1y] = w2px(2.40, 7.20);
+            const [vNT2x, vNT2y] = w2px(2.40, 8.10);
+            drawDimensionLine(ctx, vNT1x, vNT1y, vNT2x, vNT2y, '90 cm', '#F472B6', 38, 0);
+
+            const [vTD1x, vTD1y] = w2px(2.40, 8.10);
+            const [vTD2x, vTD2y] = w2px(2.40, 9.20);
+            drawDimensionLine(ctx, vTD1x, vTD1y, vTD2x, vTD2y, '110 cm', '#F472B6', 42, 0);
+
+            const [vTR1x, vTR1y] = w2px(2.40, 9.20);
+            const [vTR2x, vTR2y] = w2px(2.40, 10.40);
+            drawDimensionLine(ctx, vTR1x, vTR1y, vTR2x, vTR2y, '120 cm', '#34D399', 42, 0);
+
+            const [vRug1x, vRug1y] = w2px(0.85, 10.40);
+            const [vRug2x, vRug2y] = w2px(0.85, 14.10);
+            drawDimensionLine(ctx, vRug1x, vRug1y, vRug2x, vRug2y, 'Tapete: 3,70 m', '#34D399', 62, 0);
+
+            const [vPet1x, vPet1y] = w2px(2.15, 11.75);
+            const [vPet2x, vPet2y] = w2px(2.15, 12.75);
+            drawDimensionLine(ctx, vPet1x, vPet1y, vPet2x, vPet2y, 'Petra: 100 cm', '#38BDF8', 0, 0);
+
+            const [vIld1x, vIld1y] = w2px(0.22, 7.20);
+            const [vIld2x, vIld2y] = w2px(0.22, 7.80);
+            drawDimensionLine(ctx, vIld1x, vIld1y, vIld2x, vIld2y, '60 cm', '#FBBF24', -34, 0);
+
             const [sf1x, sf1y] = w2px(4.85, sofaZMin);
             const [sf2x, sf2y] = w2px(4.85, sofaZMax);
-            drawDimensionLine(ctx, sf1x, sf1y, sf2x, sf2y, `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m`, '#A78BFA', 0);
+            drawDimensionLine(ctx, sf1x, sf1y, sf2x, sf2y, `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m`, '#A78BFA', 0, 0);
 
-            // Comprimento total Móvel TV + Estante
-            const [tv1x, tv1y] = w2px(-0.20, tvZMin);
-            const [tv2x, tv2y] = w2px(-0.20, tvZMax);
-            drawDimensionLine(ctx, tv1x, tv1y, tv2x, tv2y, `TV+Est: ${tvLenM}`, '#FBBF24', 0);
+            const [tv1x, tv1y] = w2px(-0.32, tvZMin);
+            const [tv2x, tv2y] = w2px(-0.32, tvZMax);
+            drawDimensionLine(ctx, tv1x, tv1y, tv2x, tv2y, `TV+Est: ${tvLenM}`, '#FBBF24', -10, 0);
 
             const imgTopUrl = c2d.toDataURL('image/png');
 
-            // --------------------------------------------------------
-            // IMAGEM 2: EYE-LEVEL (1,65 m) — PONTO DE VISTA DA ENTRADA
-            // --------------------------------------------------------
-            const perspCam = new THREE.PerspectiveCamera(56, W / H, 0.1, 60);
-            perspCam.position.set(5.45, 1.65, 7.95);
-            perspCam.lookAt(2.05, 1.02, 11.45);
-            perspCam.updateMatrixWorld();
-            offRenderer.render(scene, perspCam);
-            const imgEntranceUrl = offRenderer.domElement.toDataURL('image/png');
-
-            // --------------------------------------------------------
-            // IMAGEM 3: EYE-LEVEL (1,65 m) — CANTO INFERIOR DIREITO DA SALA
-            // --------------------------------------------------------
-            perspCam.position.set(4.32, 1.65, 14.08);
-            perspCam.lookAt(1.75, 1.02, 10.45);
-            perspCam.updateMatrixWorld();
-            offRenderer.render(scene, perspCam);
-            const imgCornerUrl = offRenderer.domElement.toDataURL('image/png');
-
-            // Limpar luzes temporárias e restaurar estado original
+            // Restaurar iluminação original da cena 3D
             scene.remove(renderLightsGroup);
+            ambientLight.intensity = prevAmb;
+            sunLight.intensity = prevSun;
+            fillLight.intensity = prevFill;
+            nightSpotsGroup.children.forEach((l, idx) => { l.intensity = prevNightIntensities[idx]; });
             scene.environment = prevEnv;
             scene.background = prevBg;
             envRT.dispose();
             offRenderer.dispose();
 
-            const cfgSummary = `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m • Mesa ${tableLenCm} cm • ${currentBookcaseCols} ${currentBookcaseCols === 1 ? 'Coluna' : 'Colunas'} Estante • Candeeiro ${currentFloorLamp === 'arstid' ? 'ÅRSTID' : 'HEKTAR'}`;
-            if (statusEl) statusEl.textContent = `Renders gerados com a configuração atual: ${cfgSummary}`;
+            // --------------------------------------------------------
+            // IMAGENS 2 & 3: RENDERS FOTORREALISTAS DE DESIGN DE INTERIORES (MODO NOTURNO)
+            // Seleciona automaticamente a variante A ou B consoante a configuração escolhida
+            // --------------------------------------------------------
+            let scoreB = 0;
+            if (currentFloorLamp === 'hektar') scoreB++;
+            if (currentSideboardMirror === 'grid') scoreB++;
+            if (currentChairModel === 'skansnas') scoreB++;
+            if (currentBookcaseCols === 1) scoreB++;
+            const useVariantB = (scoreB >= 2);
+
+            const imgEntranceUrl = useVariantB ? 'renders/render_entrada_b.jpg' : 'renders/render_entrada_a.jpg';
+            const imgCornerUrl   = useVariantB ? 'renders/render_canto_b.jpg'   : 'renders/render_canto_a.jpg';
+
+            const cfgSummary = `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m • Mesa ${tableLenCm} cm • ${currentBookcaseCols} ${currentBookcaseCols === 1 ? 'Coluna' : 'Colunas'} • ${currentFloorLamp === 'arstid' ? 'ÅRSTID' : 'HEKTAR'} • ${currentSideboardMirror === 'round' ? 'Espelho Artístico' : 'Espelho 4×3'} • ${currentChairModel === 'aura' ? 'Aura' : 'SKANSNÄS'}`;
+            if (statusEl) statusEl.textContent = `Modo Luz Noturna ativo • Configuração: ${cfgSummary}`;
 
             const renders = [
                 {
-                    title: '1. Vista de Topo com Distâncias (Cotas)',
-                    desc: 'Planta renderizada com as distâncias reais entre paredes, aparador Ildara, mesa Nuveta, Petra, sofá e móvel de TV.',
+                    title: '1. Vista de Topo (Luz Noturna + Cotas H & V)',
+                    desc: 'Planta com iluminação noturna de contraste e todas as medidas horizontais e verticais atualizadas.',
                     url: imgTopUrl,
-                    file: 'Sala_Topo_Distancias.png'
+                    file: 'Sala_Topo_Distancias_Noturno.png'
                 },
                 {
-                    title: '2. Vista Eye-Level (1,65 m) — Entrada',
-                    desc: 'Perspetiva realista ao entrar na sala, abrangendo consola Nireimi, zona de jantar, aparador Ildara e zona de estar.',
+                    title: '2. Render Fotorrealista (1,65 m) — Entrada',
+                    desc: `Simulação profissional de design de interiores em luz noturna (${useVariantB ? 'Variante HEKTAR / 4×3 / SKANSNÄS' : 'Variante ÅRSTID / Espelho Latão / Aura'}).`,
                     url: imgEntranceUrl,
-                    file: 'Sala_EyeLevel_Entrada.png'
+                    file: useVariantB ? 'Sala_Render_Entrada_B.jpg' : 'Sala_Render_Entrada_A.jpg'
                 },
                 {
-                    title: '3. Vista Eye-Level (1,65 m) — Canto Inferior Direito',
-                    desc: 'Perspetiva a partir do canto Sudeste da sala, evidenciando o Sofá Keen, mesa Petra, cadeirões, TV 77S95H e estante.',
+                    title: '3. Render Fotorrealista (1,65 m) — Canto Inferior Direito',
+                    desc: 'Simulação profissional a partir do canto Sudeste em luz noturna com os artigos reais da sala.',
                     url: imgCornerUrl,
-                    file: 'Sala_EyeLevel_Canto_Sudeste.png'
+                    file: useVariantB ? 'Sala_Render_Canto_Sudeste_B.jpg' : 'Sala_Render_Canto_Sudeste_A.jpg'
                 }
             ];
 
