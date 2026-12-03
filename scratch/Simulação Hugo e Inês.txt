@@ -1,0 +1,2878 @@
+--- PAGE 1 ---
+1
+Simulação de Crédito Hipotecário Montepio
+Data da Simulação:
+2026-10-13
+Resumo
+Dados da Simulação
+Produto:Montepio Habitação
+Montante de Financiamento:330 000,00 €
+Finalidade: Aquisição
+Valor de Avaliação: 350 000,00€
+Prazo: 480
+Valor de Aquisição: 330 000,00 €
+Tipo de Taxa: Taxa Mista
+TAEG*:4,6 %
+TAEG*:3,8 %
+TAN**:3,200 %
+sem vendas associadas facultativas
+com vendas associadas facultativas
+Valor do Indexante:
+2,635 %
+Taxa de Base Fixa:
+2,700 %
+Spread Base:
+1,30 %
+Spread Contratado:
+0,50 %
+Devolução de Spread***
+3 260,16 €
+Outros Custos Mensais(1)
+Seguro Multirriscos: 18,35 €
+Comissão de Manutenção da Conta DO: 5,41 €
+Comissão de Disponibilização do Cartão de Débito: 21,84 €
+Proteção Mutualista: 44,25 €
+ou
+Seguro de Vida - PPCH Vida: 38,86 €
+Montante da Prestação Total: 1 219,70 €
+Vendas Associadas Facultativas
+Número de Produtos/ Serviços Associados ao Empréstimo: 4
+*TAEG – Taxa Anual Encargos Efetiva Global
+**TAN – Taxa Anual Nominal
+*** Se aplicável
+(1) Os valores apresentados incluem impostos, quando aplicável.
+Este documento destina-se exclusivamente a resumir algumas das condições simuladas, pelo que não dispensa a leitura da respetiva Ficha
+Informação Normalizada Europeia, disponível para impressão.
+Esta simulação é meramente indicativa, não garantindo por si só a concessão do empréstimo nas condições apresentadas, nem contempla
+eventuais alterações de taxas ou normas.
+
+--- PAGE 2 ---
+2
+Simulação de Crédito Hipotecário Montepio
+Data da Simulação:
+2026-10-13
+Sabia que:
+
+Existem várias Finalidades possíveis para o seu Crédito à Habitação. Veja qual a que melhor se
+adequa à sua situação.
+-
+Habitação Própria Permanente
+-
+Habitação Secundária
+-
+Habitação para Arrendamento
+-
+Multifunções
+
+Existem vários tipos de taxas de juro que poderão ser contratadas.
+-
+Taxa de juro variável - crédito associado aos indexantes Euribor. Poderá haver alteração do valor
+da prestação ao longo do contrato.
+-
+Taxa de juro fixa – componente de taxa fixa disponibilizada pelo Banco Montepio. Não há alteração
+ao valor da prestação.
+-
+Taxa de juro mista (taxa fixa + taxa variável) – componente de taxa fixa disponibilizada pelo Banco
+Montepio. Não há alteração ao valor da prestação. Após este período, o crédito ficará associado ao
+um indexante Euribor, pelo que o valor da prestação poderá ser alterado.
+
+Poderá efetuar o seu crédito com ou sem vendas associadas facultativas
+-
+Com vendas: Tem a possibilidade de subscrever produtos e serviços de uma tabela definida pelo
+Banco Montepio, e obter uma redução ao spread base do seu crédito.
+-
+Sem vendas: Não subscreve produtos e o spread associado ao seu crédito é o spread base.
+
+Onde poderá ter a domiciliação da Conta de Depósito à Ordem associada ao crédito?
+-
+No Banco Montepio
+-
+Em Outra Instituição de Crédito
+
+Poderá escolher a seguradora da sua preferência
+-
+Seguros no Banco Montepio
+-
+Seguros em Outra Instituição de Crédito
+Não há qualquer agravamento ao seu spread caso escolha a contratação dos seguros obrigatórios
+noutra seguradora.
+
+Existem várias formas de prevenir e evitar o incumprimento do seu crédito. Estamos cá para o
+ajudar.
+O atraso ou a falta de pagamento de qualquer uma das obrigações previstas contratualmente poderá
+ter consequências para si. Se vier a ter dificuldades em pagar as prestações, deverá contactar o
+Banco Montepio, a fim de serem estudadas as soluções possíveis.
+
+--- PAGE 3 ---
+3
+ANEXO 1
+PARTE A
+FINE – FICHA DE INFORMAÇÃO NORMALIZADA EUROPEIA
+FINE de Simulação de Crédito à Habitação com Garantia Hipotecária
+Montepio Habitação
+O presente documento foi redigido em 2026-10-13.
+O presente documento foi redigido com base nas informações que nos forneceu até esta data e nas condições atuais dos mercados
+financeiros.
+As informações adiante apresentadas permanecem válidas até 2026-10-13. Após esta data, podem ser alteradas de acordo
+com as condições de mercado.
+O presente documento não constitui uma obrigação de concessão de empréstimo por parte de Caixa Económica Montepio Geral
+(Banco Montepio).
+1.
+Mutuante
+Nome:
+CAIXA ECONÓMICA MONTEPIO GERAL, caixa económica bancária, S.A.
+Número de telefone:
+21 724 16 24, custo de chamada de acordo com o tarifário de telecomunicações contratado para
+rede fixa nacional (atendimento personalizado todos os dias das 08h00 às 00h00)
+Endereço geográfico:
+Rua Castilho, nº 5, 1250-066 Lisboa
+Endereço eletrónico:
+apoio_cliente@montepio.pt
+Endereço do sítio de
+Internet:
+www.bancomontepio.pt
+2.
+Intermediário de Crédito
+Não Aplicável
+3.
+Principais Características do Empréstimo
+Montante e moeda do
+empréstimo a conceder:
+330 000,00 €
+Duração do empréstimo:
+480 meses
+Tipo de empréstimo:
+Crédito Habitação com Garantia Hipotecária
+Finalidade: Aquisição
+Destino Habitação: 1ª Habitação
+Empréstimo reembolsado, desde o início, em 480 prestações mensais constantes de capital e juros.
+Tipo de taxa de juro:
+Taxa de juro mista composta por 24 prestações de taxa de juro fixa seguido de 456 prestações de
+taxa de juro variável.
+Durante o período de taxa fixa, a taxa de juro nominal é constituída pela soma da taxa de base fixa,
+
+--- PAGE 4 ---
+4
+calculada administrativamente pelo Banco Montepio, de 2,700 % para o prazo de 24 meses e de
+um spread ajustado ao risco da operação.
+Durante o período de taxa de juro variável, a taxa de juro nominal resulta da soma de duas
+componentes: o indexante Euribor 3 meses e o spread, conforme descrito na secção "4. Taxa de
+Juro e outros custos".
+O valor do indexante corresponderá à Euribor 3 meses que resulta da média aritmética simples das
+cotações diárias da Euribor 3 meses, na base de 360 dias, do período compreendido entre o
+primeiro e o último dia do mês anterior ao período de contagem de juros, arredondada à milésima.
+Se a quarta casa decimal for igual ou superior a 5, o arredondamento é efetuado por excesso e se
+for inferior, o arredondamento é feito por defeito. O indexante será revisto trimestralmente. Para
+obter mais informações sobre o indexante consultar a página EMMI Euribor em https://www.emmi-
+benchmarks.eu/euribor-org/euribor-rates.html.
+No período de taxa variável a TAN pode variar, face à variação do indexante e/ou ao aumento do
+spread contratado. O indexante é revisto trimestralmente. O spread contratado deixará de ser
+aplicado, se deixar de reunir o número de produtos/serviços previstos nas vendas associadas
+facultativas, com efeitos a partir da revisão seguinte à data da perda das condições que originaram
+a redução ao spread base.
+Montante total a reembolsar
+(MTIC):
+718 527,77 €, que corresponde à soma de 330 000,00 € de montante do crédito com 388 527,77 €
+de custo total do crédito para o consumidor.
+Isto significa que irá pagar 2,18 € por cada 1 € que pediu emprestado.
+O montante total a reembolsar apresentado é indicativo e poderá variar,
+nomeadamente em consequência da alteração da taxa de juro. 
+Garantias exigidas:
+Os empréstimos são garantidos por hipoteca, constituída sobre imóvel a financiar ou sobre outro
+imóvel. Em casos excepcionais, poderão ser exigidas garantias adicionais. Como reforço da
+garantia é condição a celebração de um seguro de vida.
+Valor presumido
+do imóvel para efeitos da
+presente ficha de
+informação:
+350 000,00 €
+O montante máximo do empréstimo disponível em relação ao valor de avaliação do imóvel (valor 
+presumido do imóvel) é de 100 % .
+Isto significa que, considerando o valor presumido do imóvel, o montante do empréstimo a conceder
+pelo Banco Montepio será de 350 000,00 €, pode variar em função do valor de aquisição, em 
+conformidade com a recomendação do Banco de Portugal.
+4.
+Taxa de Juro e Outros Custos
+A taxa anual de encargos efetiva global (TAEG) é o custo total do empréstimo expresso em percentagem anual. A TAEG é indicada
+para o ajudar a comparar as diferentes propostas.
+A TAEG aplicável ao seu
+empréstimo é de:
+4,6 %
+Inclui:
+Taxa de juro (TAN):
+Durante o período de taxa de juro fixa:
+4,000 % resultante da soma da taxa de base fixa de 2,700 % para o prazo 24 Meses e de um
+spread base de 1,300 %.
+
+--- PAGE 5 ---
+5
+Em resultado da contratação facultativa dos produtos e serviços financeiros descritos na Secção "8.
+Obrigações adicionais", de condições promocionais e de outras situações suscetíveis de afetar o
+custo do empréstimo, a TAN será de:
+3,200 % resultante da soma da taxa de base fixa de 2,700 % para o prazo 24 Meses e de um
+spread contratado de 0,500 %.
+Durante o período de taxa fixa de 24 meses, o Banco Montepio irá devolver o valor correspondente
+ao spread contratado.
+137,50 € valor do spread devolvido com o pagamento da primeira prestação.
+3 260,16 € valor total do spread devolvido para o prazo de 24 Meses.
+A devolução é mensal, ocorrendo após a boa cobrança da respetiva prestação e manutenção dos
+produtos subscritos, se aplicável, e na conta à ordem associada à cobrança da mesma.
+Será aplicada a taxa definida pelo Banco Montepio para o período de taxa fixa escolhido.
+Estas taxas são revistas no primeiro dia de cada mês, pelo que será aplicada a taxa definida pelo
+Banco Montepio no mês da aprovação do contrato.
+Durante o período de taxa de juro variável:
+3,935 % resultante da soma do indexante EURIBOR-3 MESES de 2,635 % e do spread base de
+1,300 %.
+Em resultado da contratação facultativa dos produtos e serviços financeiros descritos na Secção "8.
+Obrigações adicionais", de condições promocionais e de outras situações suscetíveis de afetar o
+custo do empréstimo, a TAN será de:
+3,135 % resultante da soma do indexante EURIBOR-3 MESES de 2,635 % e do spread contratado
+de 0,500 %.
+Outras componentes da
+TAEG
+Custos a pagar uma única vez:
+Comissões:
+Comissão de Avaliação: 0,00 € , a pagar ao Banco Montepio, a cobrar no momento da decisão do
+empréstimo, independentemente da contratação do empréstimo.
+Comissão de Estudo de Dossier: 0,00 € (0,00 €, acrescido de 0,00 % de Imposto do Selo) a pagar
+ao Banco Montepio, a cobrar no momento da análise do empréstimo, independentemente da
+contratação do empréstimo.
+Comissão de Contratação: 0,00 € (0,00 €, acrescido de 0,00 % de Imposto do Selo) a pagar ao
+Banco Montepio, a cobrar no momento da análise do empréstimo, independentemente da
+contratação do empréstimo.
+Comissão de Aceitação de Seguro de Vida à Posteriori: 52,00 € (50,00 €, acrescido de 4,00 % de
+Imposto do Selo) a pagar ao Banco Montepio, a cobrar no momento da contratação do empréstimo,
+se aplicável.
+Despesas:
+Depósito do Documento Particular Autenticado: 20,00 €, a pagar ao Instituto dos Registos e
+Notariado, no momento da contratação.
+Emolumentos pelo registo da hipoteca: 450,00 €, a pagar ao Instituto dos Registos e Notariado, no
+momento da contratação.
+Honorários (compra e venda): 571,69 € (464,79 €, acrescido de 23% de IVA), a pagar à Entidade
+responsável pela formalização, no momento da contratação.
+Honorários (cópia certificada DPA): 31,30 € (25,45 €, acrescido de 23% de IVA), a pagar à Entidade
+responsável pela formalização, no momento da contratação.
+
+--- PAGE 6 ---
+6
+Imposto do Selo de Utilização do Crédito: 1 980,00 €, a pagar ao Banco Montepio, a cobrar no
+momento da contratação.
+Registo do Cancelamento de Hipoteca: 50,00€, a pagar ao Instituto dos Registos e Notariado, no
+momento da liquidação do contrato
+Outros custos
+Joia de admissão (MGAM): 9,00 € paga no momento da efetivação do associado à MGAM, se
+subscrição de seguro de vida da MGAM.
+Custos a pagar periodicamente:
+Comissões:
+Comissão de Gestão: 0,00 € (0,00 €, acrescido de 0,00 % de Imposto do Selo) a pagar ao Banco
+Montepio mensalmente.
+Seguro/Proteção Exigidos:
+Valor indicativo correspondendo às condições habitualmente praticadas pela Lusitânia e Montepio
+Geral – Associação Mutualista em situações similares. Pode sempre optar por um segurador da sua
+preferência, desde que o contrato de seguro salvaguarde um nível de garantia equivalente ao do
+contrato proposto pelo mutuante.
+Seguro de vida: 961,47 € valor médio anual a pagar a Lusitania Vida - Companhia de Seguros SA
+ou
+Proteção Mutualista Crédito à Habitação: 1 049,88 € valor médio anual a pagar a Montepio Geral -
+Associação Mutualista (MGAM)
+Seguro Multirriscos: 220,20 € (Cobertura de fenómenos sísmicos + 134,22€) valor médio anual a
+pagar à Lusitania – Companhia de Seguros SA. O valor final do prémio depende de múltiplos
+fatores e está sujeito a análise prévia da Lusitania.
+Outros custos
+Comissão de Manutenção da Conta Depósitos à Ordem a pagar ao Banco Montepio, mensalmente:
+5,41 € (5,20 € + 4,00 % de imposto do selo).
+Comissão de Disponibilização do Cartão Débito Particular (Rede MasterCard) a pagar ao Banco
+Montepio, anualmente: 21,84 € (21,00 € + 4,00 % de imposto do selo).
+Quota Associativa (MGAM): 24,00 € valor anual a pagar à MGAM mensalmente, se subscrição de
+seguro de vida da MGAM.
+Esta TAEG é calculada com base em pressupostos sobre a taxa de juro.
+Devido ao facto de parte do seu empréstimo ser um empréstimo a taxa de juro variável, a TAEG
+real poderá ser diferente desta TAEG, se a taxa de juro do seu empréstimo variar.
+Por exemplo, se a taxa de juro subir para 6,213 % - EURIBOR-3 MESES de 5,113 % e spread de 1,100 %, a TAEG poderá
+aumentar para 6,727 %
+Chama-se a atenção para o facto de esta TAEG ser calculada considerando que a taxa de juro se
+mantém ao nível fixado para o período inicial durante toda a vigência do contrato.
+Dado que, na operação de crédito, será aplicada no primeiro período uma taxa fixa, e posteriormente uma taxa indexada, foi
+considerada, para efeitos de cálculo de TAEG, que, no final do período com TAN fixa, a TAN variável que lhe sucede assume o
+valor que vigora no momento do cálculo da TAEG, com base no valor do indexante acordado, não podendo ser inferior à TAN fixa.
+Certifique-se de que tomou conhecimento de todos os outros impostos e custos associados ao seu empréstimo.
+5.
+Periodicidade e número de prestações
+
+--- PAGE 7 ---
+7
+Periodicidade das
+prestações:
+Mensal
+Número de prestações:
+480
+6.
+Montante de cada prestação
+Montante da prestação
+inicial:
+1 219,70 €
+O montante da prestação acima indicado manter-se-á inalterado durante 24 meses.
+O montante da prestação pode variar, em função da variação do indexante e/ou aumento do spread
+contratado, o qual deixará de ser aplicado, se deixar de reunir o número de produtos/serviços
+previstos nas vendas associadas facultativas, identificados na Seção "8. Obrigações adicionais".
+Os seus rendimentos podem variar. Pondere se continuará a ser capaz de pagar as prestações mensais se o seu rendimento
+diminuir. 
+A taxa de juro deste empréstimo pode variar, o que significa que o montante das suas prestações poderá aumentar ou diminuir. Por
+exemplo, se a taxa de juro subir para 6,213 % (EURIBOR-3 MESES de 5,113 % e spread de 1,100 %), as suas prestações poderão
+aumentar para 1 892,93 €.
+7.
+Quadro de reembolso indicativo
+Consulte o quadro de reembolso do seu empréstimo na Secção “6. Quadros de reembolso” da Informação adicional à FINE
+
+Quadro de reembolso do empréstimo para a taxa nominal na data da simulação - Parte B - Ponto 6 - Plano A
+
+Quadro de reembolso com aumento da TAN para o valor mais elevado do indexante dos últimos 20 anos - Parte B - Ponto 6
+- Plano B
+8.
+Obrigações Adicionais
+O consumidor tem de cumprir as seguintes obrigações, durante toda a vigência do contrato, para beneficiar das condições de
+empréstimo descritas no presente documento.
+Conta
+de
+depósitos
+à
+ordem:
+Abertura e manutenção de
+conta:
+Para solicitar o seu empréstimo é necessário ser cliente do Banco Montepio e ter uma conta de
+depósito à ordem, a qual deverá manter associada ao financiamento solicitado.
+Encargos Anuais de
+manutenção de conta:
+a) Comissão de Manutenção de Conta de Depósito à Ordem, determinada em função do produto de
+conta de depósito à ordem selecionado pelo cliente, de acordo com as condições do mesmo,
+conforme preçário em vigor.
+b) Termos de eventual isenção da Comissão de Manutenção da Conta de Depósito à Ordem
+definidos nas condições Gerais de Abertura de conta.
+Seguros exigidos:
+
+--- PAGE 8 ---
+8
+Seguro de Vida:
+Identificação do seguro:
+Lusitania Vida – Companhia de Seguros SA
+"Plano Proteção ao Crédito à Habitação – PPCH"
+Coberturas mínimas
+exigidas:
+Cobertura de risco de morte e invalidez absoluta e definitiva.
+Outros requisitos exigidos:
+O capital mínimo exigido, para cada uma das pessoas seguras, deverá corresponder ao montante
+máximo do empréstimo e o Banco Montepio deverá vigorar como credora hipotecária irrevogável
+até ao termo do empréstimo. Pagamento dos prémios de seguro através de conta sediada no
+Banco Montepio.
+ou
+Identificação do Seguro:
+Coberturas mínimas
+exigidas:
+Outros requisitos mínimos
+exigidos:
+Montepio Geral - Associação Mutualista (MGAM)
+"Modalidade Mutualista Montepio Proteção - Crédito Habitação"
+Cobertura de risco de morte e invalidez absoluta e definitiva.
+O capital mínimo exigido, para cada uma das pessoas seguras, deverá corresponder ao montante
+máximo do empréstimo e o Banco Montepio deverá vigorar como credora hipotecária irrevogável
+até ao termo do empréstimo. Pagamento dos prémios de seguro através de conta sediada no
+Banco Montepio.
+Seguro
+não
+vida
+-
+Multirriscos:
+Identificação do segurado:
+Lusitania – Companhia de Seguros SA
+"Seguro Proteção Habitação Montepio"
+Coberturas mínimas
+exigidas:
+Proteção Habitação Edifício – Cobertura de danos no respetivo edifício ou fração, incluindo as
+partes comuns.
+Outros requisitos mínimos
+exigidos:
+O capital mínimo exigido deverá corresponder ao valor de reconstrução do respetivo edifício ou
+fração (excluindo o terreno), respeitante a todos os elementos constituintes ou incorporados pelo
+proprietário, incluindo o valor proporcional das partes comuns. O Banco Montepio deverá vigorar
+como credora hipotecária irrevogável até ao termo do empréstimo. Pagamento através de conta
+sediada no Banco Montepio.
+Outras informações:
+O consumidor pode optar pela contratação dos seguros junto de segurador da sua preferência, desde que a apólice contemple as
+coberturas e os requisitos mínimos acima indicados.
+A informação apresentada é meramente indicativa e respeita às condições praticadas pelo segurador relativamente ao empréstimo,
+considerando as coberturas mínimas exigidas e o perfil do cliente.
+A celebração do contrato de crédito está subordinada à contratação de um seguro de vida.
+Em caso de sinistro que se encontre abrangido pela cobertura da apólice de seguro contratada, o capital seguro é pago ao
+mutuante para a antecipação total ou parcial da amortização do contrato de crédito.
+Na vigência do contrato de crédito, o consumidor tem o direito de substituir o contrato de seguro de vida que tenha celebrado como
+
+--- PAGE 9 ---
+9
+garantia daquele contrato de crédito por um novo contrato de seguro de vida, desde que a apólice contemple as coberturas e os
+requisitos mínimos acima indicados. No caso de o seguro de vida ter sido contratado no âmbito de vendas associadas facultativas,
+deve ser ponderado o impacto da substituição desse contrato de seguro no contrato de crédito.
+Se o empréstimo for transferido para outro mutuante, o consumidor tem o direito de dar em garantia o mesmo contrato de seguro
+de vida, nos termos legalmente previstos.
+O mutuante deve informar o segurador em tempo útil acerca da evolução do montante em dívida ao abrigo do contrato de crédito.
+Vendas associadas
+facultativas:
+A aquisição de produtos e serviços financeiros aquando da contratação de um crédito à habitação e
+de outro crédito hipotecário é facultativa. O cliente pode, a qualquer momento da vigência do
+contrato, optar por cancelar os referidos produtos e serviços no Banco Montepio, nos termos
+previstos nos respetivos contratos.
+Produtos e serviços
+associados ao empréstimo:
+Está condicionada à titularidade de uma conta de depósito à ordem associada ao crédito, e à
+subscrição de 4 dos seguintes produtos
+   - Subcrição de seguro PPCH (não MPE)
+- Seguro multirrisco (entre o seguro Proteção Habitação Montepio ou o Montepio Construção
+Segura) 
+   - Domiciliação de Ordenado
+   - Seguro de proteção (um dos seguintes: Acidentes, Automóvel ou Saúde)
+   - Cartão de crédito, com compras iguais ou superiores a 500 euros por semestre
+   - Associado ativo da Montepio Associação Mutualista
+Efeitos financeiros sobre o
+empréstimo:
+A subscrição dos 4 produtos corresponde à redução de 0,8% no spread base.
+Chama-se a atenção para o facto de as condições de empréstimo descritas no presente documento
+(incluindo taxa de juro) poderem ser alteradas se estas obrigações não forem cumpridas.
+Queira tomar nota das possíveis consequências da denúncia numa fase posterior de qualquer dos
+serviços assessórios relativos ao empréstimo:
+Caso não venha a contratar, ou deixe de reunir o número de produtos/ serviços identificados
+anteriormente, o correspondente spread deixará de se aplicar. A validação da detenção dos
+produtos/ serviços subscritos é efetuada mensalmente. A não manutenção dos produtos/ serviços
+implica a perda da redução no spread, passando a aplicar-se o spread base, aumentando o valor
+da prestação mensal. A reposição do spread contratado será efetuada após subscrição dos
+produtos/ serviços em falta, desde que a reposição ocorra nos dois meses seguintes à majoração
+do spread. Enquanto se mantiverem cumulativamente os produtos/serviços financeiros associados
+ao empréstimo, o spread a aplicar ao empréstimo será o spread contratado, definido na Parte A.
+Seção "4. Taxa de juro e outros custos", sem prejuízo do indicado na Parte A. Seção 13.
+Incumprimento dos compromissos associados ao empréstimo.
+Logo que se deixe de se verificar a manutenção cumulativa dos produtos/serviços financeiros acima
+indicados, o spread a aplicar ao empréstimo será o spread base, definido na Parte A. Seção "4.
+Taxa de juro e outros custos", sem prejuízo do indicado na Parte A. Seção 13. Incumprimento dos
+compromissos associados ao empréstimo.
+
+--- PAGE 10 ---
+10
+Lembre-se que se vier a desistir de algum dos produtos e serviços financeiros associados, o
+mutuante poderá deixar de aplicar a redução de custos anteriormente identificada.
+9.
+Reembolso antecipado
+Tem a possibilidade de reembolsar antecipadamente este empréstimo, total ou parcialmente.
+Condições de exercício:
+O consumidor tem o direito de reembolsar antecipadamente, total ou parcialmente, em qualquer
+momento
+da
+vigência
+do
+contrato,
+com
+a
+respetiva
+redução
+do
+custo
+total
+do
+crédito,
+correspondente à redução dos juros e dos encargos relativos ao período remanescente do contrato.
+O reembolso antecipado parcial pode ser efetuado em qualquer momento da vigência do contrato,
+independentemente do montante a reembolsar, desde que efetuado em data coincidente com o
+vencimento das prestações e mediante pré-aviso de 7 dias úteis ao Banco Montepio.
+O reembolso antecipado total pode ser efetuado em qualquer momento da vigência do contrato,
+independentemente do montante a reembolsar mediante pré-aviso de 10 dias úteis em relação à
+data pretendida.
+Custos do reembolso
+antecipado:
+Os reembolsos antecipados parciais ou totais são sujeitas a uma comissão de 0,5% sobre o
+montante amortizado, acrescida de Imposto do Selo. No caso do regime de taxa de juro fixa, a
+comissão é de 2%, se o reembolso ocorrer durante o período de aplicação dessa taxa.
+Estão isentas as situações por motivo de morte, desemprego e deslocação profissional.
+Caso decida reembolsar antecipadamente este empréstimo, queira contactar-nos para determinar o valor exato dos custos do
+reembolso antecipado nesse momento.
+10. Características flexíveis
+É possível transferir este empréstimo para outro mutuante através do reembolso antecipado junto da Caixa Económica Montepio
+Geral (Banco Montepio) e a contratação de um novo empréstimo junto de outro mutuante. Para mais informações sobre as
+condições aplicáveis ao reembolso antecipado, ver Secção “9. Reembolso antecipado”.
+11. Outros direitos do consumidor
+Quando lhe for apresentada uma proposta de empréstimo, terá, no mínimo 30 dias para refletir
+antes de se comprometer a contrair esse empréstimo. Quando tiver recebido uma proposta de
+contrato de um mutuante, não pode aceitá-la antes de passarem 7 dias.
+12. Reclamações
+Se tiver uma reclamação a fazer, queira contactar qualquer Balcão do Banco Montepio, através dos canais telemáticos ou, ainda,
+através do Gabinete do Cliente e Qualidade, cujos contactos são os seguintes: Gabinete do Cliente e Qualidade – Rua Castilho,
+nº5, 3º piso, 1250-066 Lisboa ou através do endereço eletrónico gabinetecliente@montepio.pt.
+Pode
+ainda
+contactar:
+Centro
+de
+Arbitragem
+da
+Universidade
+Católica,
+cujo
+sítio
+eletrónico
+na
+internet
+é
+http://www.fd.lisboa.ucp.pt/, do Centro de Arbitragem de Conflitos de Consumo de Lisboa, cujo sítio eletrónico na internet é
+http://www.centroarbitragemlisboa.pt/ e do Centro de Informação de Consumo e Arbitragem do Porto, cujo site na internet é
+https://www.cicap.pt.
+
+--- PAGE 11 ---
+11
+13. Incumprimento dos compromissos associados ao empréstimo: consequências para o consumidor
+O atraso ou a falta de pagamento das prestações mensal poderá ter consequências para o consumidor. Se vier a ter dificuldades
+em pagar as prestações, queira contactar-nos imediatamente, a fim de estudarmos as soluções possíveis.
+Taxa de juro de mora:
+TAN acrescida de 3,000 %
+Regras de aplicação da taxa
+de juro de mora:
+Atraso ou falta de pagamento da prestação, e enquanto a mesma se mantiver.
+A taxa de juros moratórios incide sobre o capital vencido e não pago. Os juros de mora são
+calculados com base na taxa contratual acrescida de 3% de sobretaxa de mora, aplicada sobre o
+capital da prestação em dívida, multiplicado pelo número de dias de incumprimento numa base de
+360 dias. Sobre este valor incidirá 4% a título de imposto do selo.
+Outros encargos:
+Em caso de incumprimento do contrato será devida, também, uma comissão pela recuperação de
+valores em dívida, a cobrar por cada prestação cujo pagamento não seja feito na data acordada, à
+qual acresce o respetivo imposto à taxa legal em vigor: 4% do valor da prestação, com um valor
+mínimo de 12,00€ e máximo de 150,00€, exceto se a prestação em dívida e não paga for superior a
+50.000,00€, caso em que a comissão será de 0,5% sobre o valor da referida prestação.
+Num mesmo mês, no caso de incumprimento do pagamento de prestações relativas a contratos de
+crédito distintos, mas garantidos por uma mesma garantia, apenas é aplicável a cobrança da
+comissão associada ao incumprimento que ocorrer em primeiro lugar, conforme atualização
+introduzida pela Lei nº 24/2023 de 29 de maio.
+Consequências da falta de
+pagamento:
+O incumprimento no pagamento de três prestações sucessivas, e caso o consumidor, após
+notificação da Caixa Económica Montepio Geral (Banco Montepio), não proceder ao seu
+pagamento no prazo de 30 dias, constitui causa bastante e fundamentada de resolução do contrato
+de crédito. A resolução do contrato significa que a Caixa Económica Montepio Geral (Banco
+Montepio) considera incumprido o contrato, o que implica o vencimento de todas as prestações
+vincendas e comunicação do incidente de crédito às competentes entidades gestoras de centrais
+de riscos de crédito.                                                                                                                               
+Porém, o consumidor tem direito à retoma do contrato no prazo para a oposição à execução ou até
+à venda do imóvel sobre o qual incide a hipoteca, caso não tenha havido lugar a reclamação de
+créditos por outros credores e desde que se verifique o pagamento das prestações vencidas e não
+pagas, bem como os juros de mora e as despesas em que a Caixa Económica Montepio Geral
+(Banco Montepio) tenha incorrido, quando documentalmente justificadas. Caso o consumidor
+exerça o direito à retoma do contrato, considera-se sem efeito a sua resolução, mantendo-se o
+contrato de crédito em vigor nos exatos termos e condições iniciais, com eventuais alterações, não
+se verificando qualquer novação do contrato ou das garantias que asseguram o seu cumprimento.
+A Caixa Económica Montepio Geral (Banco Montepio) apenas está obrigada a aceitar a retoma do
+contrato duas vezes durante a respetiva vigência.
+Em último recurso, pode vir a ficar sem a sua casa se não pagar as
+prestações.
+Se vier a ter dificuldades em pagar as prestações, pode contactar-nos através do balcão da sua
+conta.
+O incumprimento das obrigações adicionais previstas na Secção “8. Obrigações adicionais” poderá
+ter impacto no seu contrato de crédito, nomeadamente no spread da taxa de juro / na taxa de Juro.
+14. Informações adicionais
+O direito aplicável ao contrato de crédito é o direito Português.
+
+--- PAGE 12 ---
+12
+Com a aprovação do empréstimo, ser-lhe-á entregue, a título gratuito, uma cópia da minuta do contrato de crédito a celebrar.
+15. Autoridade de supervisão
+O mutuante é supervisionado pelo Banco de Portugal, cujo endereço geográfico é: Rua do Comércio, n.º 148, 1100-150 Lisboa,
+sendo o endereço do portal do cliente bancário o seguinte: https://www.bportugal.pt/
+
+--- PAGE 13 ---
+13
+PARTE B
+INFORMAÇÃO ADICIONAL À FINE
+1
+Vendas associadas facultativas
+A aquisição de produtos e serviços financeiros é facultativa.
+O consumidor pode desistir separadamente de cada um dos produtos ou serviços financeiros vendidos de forma facultativa:
+cancelando ou anulando os produtos ou serviços.
+Recorda-se que, no caso de desistir de algum dos produtos e serviços financeiros associados, o mutuante poderá deixar de aplicar
+a redução ao spread, nos termos melhor identificados na Secção “8. Obrigações adicionais” da FINE.
+A TAEG a seguir indicada reflete a contratação dos produtos e serviços financeiros que escolheu associar ao seu
+empréstimo.
+Taxa Anual de Encargos Efetiva
+Global (TAEG)
+3,8 %
+2
+Regime especial de garantias
+Caso exista acordo expresso entre o mutuante e o consumidor, podem aplicar-se ao empréstimo as seguintes regras especiais:
+a) Ser apenas constituído seguro de vida do consumidor e de outros intervenientes no contrato de crédito e seguro sobre o
+imóvel, em reforço da garantia de hipoteca.
+b) A venda executiva ou a dação em cumprimento do imóvel na sequência do incumprimento do contrato de crédito, pelo
+consumidor, o exonera integralmente e extingue as respetivas obrigações no âmbito do contrato, independentemente do
+produto da venda executiva ou do valor atribuído ao imóvel para efeitos da dação em cumprimento ou negócio alternativo.
+3.
+Outras situações suscetíveis de afetar o custo do empréstimo
+4.
+Outras informações
+A transmissão do imóvel está sujeita a impostos e outros custos, nomeadamente:
+-
+Imposto do Selo da Compra e Venda: 0,00 €, a pagar no momento da celebração do contrato de crédito,
+se aplicável.
+-
+Depósito do Documento Particular Autenticado: 20,00 €, a pagar ao Instituto dos Registos e Notariado, no
+momento da contratação.
+-
+Emolumentos pelo registo da hipoteca: 450,00 €, a pagar ao Instituto dos Registos e Notariado, no
+momento da contratação.
+-
+Honorários (compra e venda): 571,69 € (464,79 €, acrescido de 23% de IVA), a pagar à Entidade
+responsável pela formalização, no momento da contratação.
+-
+Honorários (cópia certificada DPA): 31,30 € (25,45 €, acrescido de 23% de IVA), a pagar à Entidade
+responsável pela formalização, no momento da contratação.
+Certifique-se que tomou conhecimento dos mesmos.
+
+--- PAGE 14 ---
+14
+Para mais informação sobre os produtos de crédito relativo a imóveis e suas características consultar o endereço do sítio de
+Internet https://www.bancomontepio.pt/particulares.
+Valores meramente indicativos, calculados em função dos dados simulados.
+5.
+Documentação necessária
+Documentação necessária para a aprovação do empréstimo:
+PROPONENTES / FIADORES
+
+Cartão(ões) de Cidadão ou Bilhete(s) de Identidade e Cartão(ões) de Contribuinte (Loja Cidadão)
+
+Declaração da Entidade Patronal (Entidade Patronal)
+
+IRS - última nota liquidação (Repartição Finanças)
+
+IRS - declaração de rendimentos (incluindo todos os anexos) (Repartição Finanças)
+
+Recibos de Vencimento dos últimos 3 meses (Entidade Patronal)
+
+Se estiver dispensado da apresentação da declaração de rendimentos ou possua outros rendimentos:
+
+Certidão das Finanças (Repartição Finanças)
+
+Se for Empresário Nome Individual (ENI):
+
+Resumo da faturação dos últimos 6 meses, declaração de início/ cessação de
+atividade e último balancete analítico (se contabilidade organizada) (Repartição Finanças)
+
+Se pedido ao abrigo do Regime Bonificado a Pessoa com Deficiência
+
+Atestado médico de incapacidade multiuso ou cartão de deficiente das Forças Armadas (Centro Saúde)
+BEM IMÓVEL
+
+Caderneta Predial Urbana (emitida há menos de 1 ano) (Repartição Finanças)
+
+Certidão Registo Predial atualizada (emitida há menos de 6 meses) (Conservatória Registo Predial)
+
+Plantas de localização e plantas do andar ou moradia (Câmara Municipal)
+
+Certificado Energético
+
+Se pedido para Construção:
+
+Projeto aprovado com memória descritiva ou Declaração de viabilidade (Câmara Municipal)
+
+Se pedido para Obras:
+
+Orçamento(s)
+
+Se pedido para Transferência de Contratos OIC:
+
+Escritura do Empréstimo a transferir (Instituição Crédito)
+Documentação necessária para a celebração do contrato:
+Bem imóvel e Intervenientes
+
+Comprovativo da atual situação Matricial - Caderneta Predial (atualizada) (Repartição Finanças)
+
+Certidão do Registo Predial Certificada) (Conservatória Registo Predial)
+
+Licença de Utilização (Câmara Municipal)
+
+Comprovativo do pagamento I.M.T. (Imposto Municipal sobre Transmissões Onerosas de Imóveis) e respetivo Imposto Selo
+(cópia) (Repartição Finanças) 
+
+Elementos identificativos dos intervenientes (compradores / vendedores / fiadores e outros) (Loja Cidadão)
+Nota:
+
+Podem ser solicitados outros documentos que se considerem necessários para análise do pedido de financiamento
+A não prestação de informações ou a não entrega dos documentos solicitados pelo mutuante bem como a prestação de
+informações falsas ou desatualizadas tem como efeito a não concessão do crédito.
+
+--- PAGE 15 ---
+15
+6.
+Quadros de reembolso
+A - Quadro de reembolso do empréstimo
+Os produtos e serviços financeiros que escolheu associar ao seu empréstimo têm um efeito de redução de spread, conforme
+descrito na Secção "8. Obrigações adicionais".
+O total a pagar (coluna 8) corresponde à soma dos juros a pagar (coluna 3), à amortização de capital (coluna 2) (se aplicável), aos
+impostos (coluna 6) e a outros custos (coluna 7). Os custos indicados na coluna «Outros custos» referem-se a comissões,
+despesas, prémios de seguros e outros custos mencionados no ponto “4. Taxa de juro e outros custos”. O capital em dívida (coluna
+5) é o montante do empréstimo por reembolsar após cada prestação.
+Número da
+prestação
+(1)
+Amortização de
+capital
+(2)
+Juros
+(3)
+Prestação
+(4)
+Capital em
+dívida (fim do
+período)
+(5)
+Impostos
+(6)
+Outros
+custos
+(7)
+Total a pagar
+(8)
+Início
+330 000,00 €
+2 094,76 €
+1 010,24 €
+3 105,00 €
+1
+339,70 €
+880,00 €
+1 219,70 €
+329 660,30 €
+0,28 €
+64,16 €
+1 284,14 €
+2
+340,61 €
+879,09 €
+1 219,70 €
+329 319,69 €
+0,28 €
+64,12 €
+1 284,10 €
+3
+341,51 €
+878,19 €
+1 219,70 €
+328 978,18 €
+0,28 €
+64,08 €
+1 284,06 €
+4
+342,42 €
+877,28 €
+1 219,70 €
+328 635,76 €
+0,28 €
+64,03 €
+1 284,01 €
+5
+343,34 €
+876,36 €
+1 219,70 €
+328 292,42 €
+0,28 €
+63,99 €
+1 283,97 €
+6
+344,25 €
+875,45 €
+1 219,70 €
+327 948,17 €
+0,28 €
+63,95 €
+1 283,93 €
+7
+345,17 €
+874,53 €
+1 219,70 €
+327 603,00 €
+0,28 €
+63,92 €
+1 283,90 €
+8
+346,09 €
+873,61 €
+1 219,70 €
+327 256,91 €
+0,28 €
+63,87 €
+1 283,85 €
+9
+347,01 €
+872,69 €
+1 219,70 €
+326 909,90 €
+0,28 €
+63,84 €
+1 283,82 €
+10
+347,94 €
+871,76 €
+1 219,70 €
+326 561,96 €
+0,28 €
+63,79 €
+1 283,77 €
+11
+348,87 €
+870,83 €
+1 219,70 €
+326 213,09 €
+0,28 €
+63,76 €
+1 283,74 €
+12
+349,80 €
+869,90 €
+1 219,70 €
+325 863,29 €
+0,28 €
+63,73 €
+1 283,71 €
+Total Ano 1
+4 136,71 €
+10 499,69 €
+14 636,40 €
+325 863,29 €
+2 098,12 €
+1 777,48 €
+18 512,00 €
+13
+350,73 €
+868,97 €
+1 219,70 €
+325 512,56 €
+0,28 €
+64,08 €
+1 284,06 €
+Total Ano 2
+4 271,05 €
+10 365,35 €
+14 636,40 €
+321 592,24 €
+3,36 €
+766,11 €
+15 405,87 €
+25
+362,12 €
+857,58 €
+1 219,70 €
+321 230,12 €
+0,28 €
+63,93 €
+1 283,91 €
+Total Ano 3
+4 409,74 €
+10 226,66 €
+14 636,40 €
+317 182,50 €
+3,36 €
+764,30 €
+15 404,06 €
+37
+373,88 €
+845,82 €
+1 219,70 €
+316 808,62 €
+0,28 €
+63,79 €
+1 283,77 €
+Total Ano 4
+4 552,95 €
+10 083,45 €
+14 636,40 €
+312 629,55 €
+3,36 €
+762,52 €
+15 402,28 €
+49
+386,02 €
+833,68 €
+1 219,70 €
+312 243,53 €
+0,28 €
+63,78 €
+1 283,76 €
+Total Ano 5
+4 700,81 €
+9 935,59 €
+14 636,40 €
+307 928,74 €
+3,36 €
+762,23 €
+15 401,99 €
+61
+398,56 €
+821,14 €
+1 219,70 €
+307 530,18 €
+0,28 €
+64,14 €
+1 284,12 €
+Total Ano 6
+4 853,46 €
+9 782,94 €
+14 636,40 €
+303 075,28 €
+3,36 €
+766,29 €
+15 406,05 €
+
+--- PAGE 16 ---
+16
+73
+411,50 €
+808,20 €
+1 219,70 €
+302 663,78 €
+0,28 €
+64,97 €
+1 284,95 €
+Total Ano 7
+5 011,08 €
+9 625,32 €
+14 636,40 €
+298 064,20 €
+3,36 €
+776,00 €
+15 415,76 €
+85
+424,86 €
+794,84 €
+1 219,70 €
+297 639,34 €
+0,28 €
+66,26 €
+1 286,24 €
+Total Ano 8
+5 173,80 €
+9 462,60 €
+14 636,40 €
+292 890,40 €
+3,36 €
+791,30 €
+15 431,06 €
+97
+438,66 €
+781,04 €
+1 219,70 €
+292 451,74 €
+0,28 €
+68,05 €
+1 288,03 €
+Total Ano 9
+5 341,80 €
+9 294,60 €
+14 636,40 €
+287 548,60 €
+3,36 €
+812,37 €
+15 452,13 €
+109
+452,90 €
+766,80 €
+1 219,70 €
+287 095,70 €
+0,28 €
+70,34 €
+1 290,32 €
+Total Ano 10
+5 515,27 €
+9 121,13 €
+14 636,40 €
+282 033,33 €
+3,36 €
+839,32 €
+15 479,08 €
+121
+467,61 €
+752,09 €
+1 219,70 €
+281 565,72 €
+0,28 €
+73,13 €
+1 293,11 €
+Total Ano 11
+5 694,36 €
+8 942,04 €
+14 636,40 €
+276 338,97 €
+3,36 €
+872,22 €
+15 511,98 €
+133
+482,80 €
+736,90 €
+1 219,70 €
+275 856,17 €
+0,28 €
+76,40 €
+1 296,38 €
+Total Ano 12
+5 879,29 €
+8 757,11 €
+14 636,40 €
+270 459,68 €
+3,36 €
+910,86 €
+15 550,62 €
+145
+498,47 €
+721,23 €
+1 219,70 €
+269 961,21 €
+0,28 €
+80,14 €
+1 300,12 €
+Total Ano 13
+6 070,20 €
+8 566,20 €
+14 636,40 €
+264 389,48 €
+3,36 €
+955,05 €
+15 594,81 €
+157
+514,66 €
+705,04 €
+1 219,70 €
+263 874,82 €
+0,28 €
+83,97 €
+1 303,95 €
+Total Ano 14
+6 267,32 €
+8 369,08 €
+14 636,40 €
+258 122,16 €
+3,36 €
+1 000,01 €
+15 639,77 €
+169
+531,37 €
+688,33 €
+1 219,70 €
+257 590,79 €
+0,28 €
+87,78 €
+1 307,76 €
+Total Ano 15
+6 470,84 €
+8 165,56 €
+14 636,40 €
+251 651,32 €
+3,36 €
+1 044,85 €
+15 684,61 €
+181
+548,63 €
+671,07 €
+1 219,70 €
+251 102,69 €
+0,28 €
+91,86 €
+1 311,84 €
+Total Ano 16
+6 680,98 €
+7 955,42 €
+14 636,40 €
+244 970,34 €
+3,36 €
+1 092,79 €
+15 732,55 €
+193
+566,45 €
+653,25 €
+1 219,70 €
+244 403,89 €
+0,28 €
+96,19 €
+1 316,17 €
+Total Ano 17
+6 897,93 €
+7 738,47 €
+14 636,40 €
+238 072,41 €
+3,36 €
+1 143,36 €
+15 783,12 €
+205
+584,84 €
+634,86 €
+1 219,70 €
+237 487,57 €
+0,28 €
+100,68 €
+1 320,66 €
+Total Ano 18
+7 121,92 €
+7 514,48 €
+14 636,40 €
+230 950,49 €
+3,36 €
+1 195,80 €
+15 835,56 €
+217
+603,83 €
+615,87 €
+1 219,70 €
+230 346,66 €
+0,28 €
+105,80 €
+1 325,78 €
+Total Ano 19
+7 353,21 €
+7 283,19 €
+14 636,40 €
+223 597,28 €
+3,36 €
+1 255,66 €
+15 895,42 €
+229
+623,44 €
+596,26 €
+1 219,70 €
+222 973,84 €
+0,28 €
+111,58 €
+1 331,56 €
+Total Ano 20
+7 591,99 €
+7 044,41 €
+14 636,40 €
+216 005,29 €
+3,36 €
+1 323,00 €
+15 962,76 €
+241
+643,69 €
+576,01 €
+1 219,70 €
+215 361,60 €
+0,28 €
+117,48 €
+1 337,46 €
+Total Ano 21
+7 838,53 €
+6 797,87 €
+14 636,40 €
+208 166,76 €
+3,36 €
+1 391,43 €
+16 031,19 €
+253
+664,59 €
+555,11 €
+1 219,70 €
+207 502,17 €
+0,28 €
+123,38 €
+1 343,36 €
+Total Ano 22
+8 093,09 €
+6 543,31 €
+14 636,40 €
+200 073,67 €
+3,36 €
+1 459,74 €
+16 099,50 €
+265
+686,17 €
+533,53 €
+1 219,70 €
+199 387,50 €
+0,28 €
+129,38 €
+1 349,36 €
+
+--- PAGE 17 ---
+17
+Total Ano 23
+8 355,89 €
+6 280,51 €
+14 636,40 €
+191 717,78 €
+3,36 €
+1 528,82 €
+16 168,58 €
+277
+708,45 €
+511,25 €
+1 219,70 €
+191 009,33 €
+0,28 €
+136,02 €
+1 356,00 €
+Total Ano 24
+8 627,23 €
+6 009,17 €
+14 636,40 €
+183 090,55 €
+3,36 €
+1 605,05 €
+16 244,81 €
+289
+731,46 €
+488,24 €
+1 219,70 €
+182 359,09 €
+0,28 €
+143,22 €
+1 363,20 €
+Total Ano 25
+8 907,38 €
+5 729,02 €
+14 636,40 €
+174 183,17 €
+3,36 €
+1 687,24 €
+16 327,00 €
+301
+755,21 €
+464,49 €
+1 219,70 €
+173 427,96 €
+0,28 €
+150,43 €
+1 370,41 €
+Total Ano 26
+9 196,63 €
+5 439,77 €
+14 636,40 €
+164 986,54 €
+3,36 €
+1 769,08 €
+16 408,84 €
+313
+779,74 €
+439,96 €
+1 219,70 €
+164 206,80 €
+0,28 €
+157,56 €
+1 377,54 €
+Total Ano 27
+9 495,32 €
+5 141,08 €
+14 636,40 €
+155 491,22 €
+3,36 €
+1 849,10 €
+16 488,86 €
+325
+805,06 €
+414,64 €
+1 219,70 €
+154 686,16 €
+0,28 €
+164,40 €
+1 384,38 €
+Total Ano 28
+9 803,64 €
+4 832,76 €
+14 636,40 €
+145 687,58 €
+3,36 €
+1 924,93 €
+16 564,69 €
+337
+831,20 €
+388,50 €
+1 219,70 €
+144 856,38 €
+0,28 €
+166,98 €
+1 386,96 €
+Total Ano 29
+10 122,00 €
+4 514,40 €
+14 636,40 €
+135 565,58 €
+3,36 €
+1 949,93 €
+16 589,69 €
+349
+858,19 €
+361,51 €
+1 219,70 €
+134 707,39 €
+0,28 €
+165,08 €
+1 385,06 €
+Total Ano 30
+10 450,68 €
+4 185,72 €
+14 636,40 €
+125 114,90 €
+3,36 €
+1 922,02 €
+16 561,78 €
+361
+886,06 €
+333,64 €
+1 219,70 €
+124 228,84 €
+0,28 €
+161,89 €
+1 381,87 €
+Total Ano 31
+10 790,05 €
+3 846,35 €
+14 636,40 €
+114 324,85 €
+3,36 €
+1 878,19 €
+16 517,95 €
+373
+914,83 €
+304,87 €
+1 219,70 €
+113 410,02 €
+0,28 €
+159,22 €
+1 379,20 €
+Total Ano 32
+11 140,45 €
+3 495,95 €
+14 636,40 €
+103 184,40 €
+3,36 €
+1 839,29 €
+16 479,05 €
+385
+944,54 €
+275,16 €
+1 219,70 €
+102 239,86 €
+0,28 €
+157,70 €
+1 377,68 €
+Total Ano 33
+11 502,22 €
+3 134,18 €
+14 636,40 €
+91 682,18 €
+3,36 €
+1 811,70 €
+16 451,46 €
+397
+975,21 €
+244,49 €
+1 219,70 €
+90 706,97 €
+0,28 €
+156,02 €
+1 376,00 €
+Total Ano 34
+11 875,72 €
+2 760,68 €
+14 636,40 €
+79 806,46 €
+3,36 €
+1 779,70 €
+16 419,46 €
+409
+1 006,88 €
+212,82 €
+1 219,70 €
+78 799,58 €
+0,28 €
+152,58 €
+1 372,56 €
+Total Ano 35
+12 261,39 €
+2 375,01 €
+14 636,40 €
+67 545,07 €
+3,36 €
+1 724,05 €
+16 363,81 €
+421
+1 039,58 €
+180,12 €
+1 219,70 €
+66 505,49 €
+0,28 €
+145,77 €
+1 365,75 €
+Total Ano 36
+12 659,55 €
+1 976,85 €
+14 636,40 €
+54 885,52 €
+3,36 €
+1 625,71 €
+16 265,47 €
+433
+1 073,34 €
+146,36 €
+1 219,70 €
+53 812,18 €
+0,28 €
+134,72 €
+1 354,70 €
+Total Ano 37
+13 070,68 €
+1 565,72 €
+14 636,40 €
+41 814,84 €
+3,36 €
+1 474,23 €
+16 113,99 €
+445
+1 108,19 €
+111,51 €
+1 219,70 €
+40 706,65 €
+0,28 €
+118,47 €
+1 338,45 €
+Total Ano 38
+13 495,11 €
+1 141,29 €
+14 636,40 €
+28 319,73 €
+3,36 €
+1 257,21 €
+15 896,97 €
+457
+1 144,18 €
+75,52 €
+1 219,70 €
+27 175,55 €
+0,28 €
+95,80 €
+1 315,78 €
+Total Ano 39
+13 933,34 €
+703,06 €
+14 636,40 €
+14 386,39 €
+3,36 €
+959,91 €
+15 599,67 €
+
+--- PAGE 18 ---
+18
+469
+1 181,34 €
+38,36 €
+1 219,70 €
+13 205,05 €
+0,28 €
+65,29 €
+1 285,27 €
+Última Prestação
+1 217,03 €
+3,25 €
+1 220,28 €
+0,00 €
+0,28 €
+78,70 €
+1 299,26 €
+Último Ano
+14 386,39 €
+250,59 €
+14 636,98 €
+0,00 €
+3,36 €
+614,79 €
+15 255,13 €
+Total Global
+330 000,00 €
+255 456,58 €
+585 456,58 €
+0,00 €
+2 229,16 €
+51 663,64 €
+639 349,38 €
+Os montantes apresentados em Itálico neste quadro de reembolso podem sofrer alterações. Na revisão do indexante podem existir alterações 
+pelo facto do mesmo sofrer variação.
+B - Quadro de reembolso com aumento da TAN considerando o valor mais elevado do indexante dos últimos 20 anos e
+sem o efeito financeiro das vendas associadas.
+O presente quadro de reembolso reflete o impacto sobre o quadro "A - Quadro de reembolso do empréstimo", considerando o valor
+mais elevado do indexante dos últimos 20 anos, correspondente a 5,113 % e da não contratação e manutenção dos produtos e
+serviços que escolheu associar ao seu empréstimo.
+O total a pagar (coluna 8) corresponde à soma dos juros a pagar (coluna 3), à amortização de capital (coluna 2) (se aplicável), aos
+impostos (coluna 6) e a outros custos (coluna 7). Os custos indicados na coluna «Outros custos» referem-se a comissões,
+despesas, prémios de seguros e outros custos mencionados no ponto “4. Taxa de juro e outros custos”. O capital em dívida (coluna
+5) é o montante do empréstimo por reembolsar após cada prestação.
+Número da
+prestação
+(1)
+Amortização de
+capital
+(2)
+Juros
+(3)
+Prestação
+(4)
+Capital em
+dívida (fim do
+período) (5)
+Impostos
+(6)
+Outros
+custos (7)
+Total a pagar
+(8)
+Início
+330 000,00 €
+2 094,76 €
+1 010,24 €
+3 105,00 €
+1
+279,20 €
+1 100,00 €
+1 379,20 €
+329 720,80 €
+0,28 €
+64,16 €
+1 443,64 €
+2
+280,13 €
+1 099,07 €
+1 379,20 €
+329 440,67 €
+0,28 €
+64,13 €
+1 443,61 €
+3
+281,06 €
+1 098,14 €
+1 379,20 €
+329 159,61 €
+0,28 €
+64,10 €
+1 443,58 €
+4
+282,00 €
+1 097,20 €
+1 379,20 €
+328 877,61 €
+0,28 €
+64,07 €
+1 443,55 €
+5
+282,94 €
+1 096,26 €
+1 379,20 €
+328 594,67 €
+0,28 €
+64,02 €
+1 443,50 €
+6
+283,88 €
+1 095,32 €
+1 379,20 €
+328 310,79 €
+0,28 €
+63,98 €
+1 443,46 €
+7
+284,83 €
+1 094,37 €
+1 379,20 €
+328 025,96 €
+0,28 €
+63,95 €
+1 443,43 €
+8
+285,78 €
+1 093,42 €
+1 379,20 €
+327 740,18 €
+0,28 €
+63,92 €
+1 443,40 €
+9
+286,73 €
+1 092,47 €
+1 379,20 €
+327 453,45 €
+0,28 €
+63,89 €
+1 443,37 €
+10
+287,69 €
+1 091,51 €
+1 379,20 €
+327 165,76 €
+0,28 €
+63,86 €
+1 443,34 €
+11
+288,65 €
+1 090,55 €
+1 379,20 €
+326 877,11 €
+0,28 €
+63,82 €
+1 443,30 €
+12
+289,61 €
+1 089,59 €
+1 379,20 €
+326 587,50 €
+0,28 €
+63,81 €
+1 443,29 €
+Total Ano 1
+3 412,50 €
+13 137,90 €
+16 550,40 €
+326 587,50 €
+2 098,12 €
+1 777,95 €
+20 426,47 €
+13
+290,58 €
+1 088,62 €
+1 379,20 €
+326 296,92 €
+0,28 €
+64,16 €
+1 443,64 €
+Total Ano 2
+3 551,55 €
+12 998,85 €
+16 550,40 €
+323 035,95 €
+3,36 €
+767,63 €
+17 321,39 €
+25
+166,57 €
+1 726,36 €
+1 892,93 €
+322 869,38 €
+0,28 €
+64,11 €
+1 957,32 €
+Total Ano 3
+2 058,68 €
+20 656,48 €
+22 715,16 €
+320 977,27 €
+3,36 €
+767,94 €
+23 486,46 €
+37
+177,57 €
+1 715,36 €
+1 892,93 €
+320 799,70 €
+0,28 €
+64,25 €
+1 957,46 €
+
+--- PAGE 19 ---
+19
+Total Ano 4
+2 194,65 €
+20 520,51 €
+22 715,16 €
+318 782,62 €
+3,36 €
+769,63 €
+23 488,15 €
+49
+189,30 €
+1 703,63 €
+1 892,93 €
+318 593,32 €
+0,28 €
+64,54 €
+1 957,75 €
+Total Ano 5
+2 339,59 €
+20 375,57 €
+22 715,16 €
+316 443,03 €
+3,36 €
+772,89 €
+23 491,41 €
+61
+201,81 €
+1 691,12 €
+1 892,93 €
+316 241,22 €
+0,28 €
+65,20 €
+1 958,41 €
+Total Ano 6
+2 494,13 €
+20 221,03 €
+22 715,16 €
+313 948,90 €
+3,36 €
+780,80 €
+23 499,32 €
+73
+215,13 €
+1 677,80 €
+1 892,93 €
+313 733,77 €
+0,28 €
+66,39 €
+1 959,60 €
+Total Ano 7
+2 658,87 €
+20 056,29 €
+22 715,16 €
+311 290,03 €
+3,36 €
+794,80 €
+23 513,32 €
+85
+229,34 €
+1 663,59 €
+1 892,93 €
+311 060,69 €
+0,28 €
+68,08 €
+1 961,29 €
+Total Ano 8
+2 834,47 €
+19 880,69 €
+22 715,16 €
+308 455,56 €
+3,36 €
+814,86 €
+23 533,38 €
+97
+244,49 €
+1 648,44 €
+1 892,93 €
+308 211,07 €
+0,28 €
+70,33 €
+1 963,54 €
+Total Ano 9
+3 021,71 €
+19 693,45 €
+22 715,16 €
+305 433,85 €
+3,36 €
+841,49 €
+23 560,01 €
+109
+260,64 €
+1 632,29 €
+1 892,93 €
+305 173,21 €
+0,28 €
+73,14 €
+1 966,35 €
+Total Ano 10
+3 221,27 €
+19 493,89 €
+22 715,16 €
+302 212,58 €
+3,36 €
+874,89 €
+23 593,41 €
+121
+277,86 €
+1 615,07 €
+1 892,93 €
+301 934,72 €
+0,28 €
+76,55 €
+1 969,76 €
+Total Ano 11
+3 434,03 €
+19 281,13 €
+22 715,16 €
+298 778,55 €
+3,36 €
+915,45 €
+23 633,97 €
+133
+296,21 €
+1 596,72 €
+1 892,93 €
+298 482,34 €
+0,28 €
+80,55 €
+1 973,76 €
+Total Ano 12
+3 660,84 €
+19 054,32 €
+22 715,16 €
+295 117,71 €
+3,36 €
+962,92 €
+23 681,44 €
+145
+315,77 €
+1 577,16 €
+1 892,93 €
+294 801,94 €
+0,28 €
+85,14 €
+1 978,35 €
+Total Ano 13
+3 902,66 €
+18 812,50 €
+22 715,16 €
+291 215,05 €
+3,36 €
+1 017,44 €
+23 735,96 €
+157
+336,63 €
+1 556,30 €
+1 892,93 €
+290 878,42 €
+0,28 €
+89,92 €
+1 983,13 €
+Total Ano 14
+4 160,41 €
+18 554,75 €
+22 715,16 €
+287 054,64 €
+3,36 €
+1 074,03 €
+23 792,55 €
+169
+358,86 €
+1 534,07 €
+1 892,93 €
+286 695,78 €
+0,28 €
+94,78 €
+1 987,99 €
+Total Ano 15
+4 435,20 €
+18 279,96 €
+22 715,16 €
+282 619,44 €
+3,36 €
+1 131,61 €
+23 850,13 €
+181
+382,56 €
+1 510,37 €
+1 892,93 €
+282 236,88 €
+0,28 €
+100,06 €
+1 993,27 €
+Total Ano 16
+4 728,14 €
+17 987,02 €
+22 715,16 €
+277 891,30 €
+3,36 €
+1 193,97 €
+23 912,49 €
+193
+407,83 €
+1 485,10 €
+1 892,93 €
+277 483,47 €
+0,28 €
+105,71 €
+1 998,92 €
+Total Ano 17
+5 040,44 €
+17 674,72 €
+22 715,16 €
+272 850,86 €
+3,36 €
+1 260,66 €
+23 979,18 €
+205
+434,77 €
+1 458,16 €
+1 892,93 €
+272 416,09 €
+0,28 €
+111,68 €
+2 004,89 €
+Total Ano 18
+5 373,35 €
+17 341,81 €
+22 715,16 €
+267 477,51 €
+3,36 €
+1 330,98 €
+24 049,50 €
+217
+463,49 €
+1 429,44 €
+1 892,93 €
+267 014,02 €
+0,28 €
+118,53 €
+2 011,74 €
+Total Ano 19
+5 728,25 €
+16 986,91 €
+22 715,16 €
+261 749,26 €
+3,36 €
+1 411,61 €
+24 130,13 €
+229
+494,10 €
+1 398,83 €
+1 892,93 €
+261 255,16 €
+0,28 €
+126,30 €
+2 019,51 €
+Total Ano 20
+6 106,59 €
+16 608,57 €
+22 715,16 €
+255 642,67 €
+3,36 €
+1 502,87 €
+24 221,39 €
+241
+526,73 €
+1 366,20 €
+1 892,93 €
+255 115,94 €
+0,28 €
+134,38 €
+2 027,59 €
+
+--- PAGE 20 ---
+20
+Total Ano 21
+6 509,94 €
+16 205,22 €
+22 715,16 €
+249 132,73 €
+3,36 €
+1 597,58 €
+24 316,10 €
+253
+561,52 €
+1 331,41 €
+1 892,93 €
+248 571,21 €
+0,28 €
+142,68 €
+2 035,89 €
+Total Ano 22
+6 939,89 €
+15 775,27 €
+22 715,16 €
+242 192,84 €
+3,36 €
+1 694,44 €
+24 412,96 €
+265
+598,61 €
+1 294,32 €
+1 892,93 €
+241 594,23 €
+0,28 €
+151,29 €
+2 044,50 €
+Total Ano 23
+7 398,29 €
+15 316,87 €
+22 715,16 €
+234 794,55 €
+3,36 €
+1 794,62 €
+24 513,14 €
+277
+638,15 €
+1 254,78 €
+1 892,93 €
+234 156,40 €
+0,28 €
+160,91 €
+2 054,12 €
+Total Ano 24
+7 886,93 €
+14 828,23 €
+22 715,16 €
+226 907,62 €
+3,36 €
+1 906,04 €
+24 624,56 €
+289
+680,30 €
+1 212,63 €
+1 892,93 €
+226 227,32 €
+0,28 €
+171,43 €
+2 064,64 €
+Total Ano 25
+8 407,86 €
+14 307,30 €
+22 715,16 €
+218 499,76 €
+3,36 €
+2 027,78 €
+24 746,30 €
+301
+725,23 €
+1 167,70 €
+1 892,93 €
+217 774,53 €
+0,28 €
+182,27 €
+2 075,48 €
+Total Ano 26
+8 963,18 €
+13 751,98 €
+22 715,16 €
+209 536,58 €
+3,36 €
+2 152,26 €
+24 870,78 €
+313
+773,13 €
+1 119,80 €
+1 892,93 €
+208 763,45 €
+0,28 €
+193,28 €
+2 086,49 €
+Total Ano 27
+9 555,18 €
+13 159,98 €
+22 715,16 €
+199 981,40 €
+3,36 €
+2 277,63 €
+24 996,15 €
+325
+824,20 €
+1 068,73 €
+1 892,93 €
+199 157,20 €
+0,28 €
+204,20 €
+2 097,41 €
+Total Ano 28
+10 186,32 €
+12 528,84 €
+22 715,16 €
+189 795,08 €
+3,36 €
+2 401,00 €
+25 119,52 €
+337
+878,63 €
+1 014,30 €
+1 892,93 €
+188 916,45 €
+0,28 €
+209,86 €
+2 103,07 €
+Total Ano 29
+10 859,10 €
+11 856,06 €
+22 715,16 €
+178 935,98 €
+3,36 €
+2 460,95 €
+25 179,47 €
+349
+936,67 €
+956,26 €
+1 892,93 €
+177 999,31 €
+0,28 €
+209,79 €
+2 103,00 €
+Total Ano 30
+11 576,30 €
+11 138,86 €
+22 715,16 €
+167 359,68 €
+3,36 €
+2 452,64 €
+25 171,16 €
+361
+998,53 €
+894,40 €
+1 892,93 €
+166 361,15 €
+0,28 €
+208,00 €
+2 101,21 €
+Total Ano 31
+12 340,94 €
+10 374,22 €
+22 715,16 €
+155 018,74 €
+3,36 €
+2 422,80 €
+25 141,32 €
+373
+1 064,48 €
+828,45 €
+1 892,93 €
+153 954,26 €
+0,28 €
+206,88 €
+2 100,09 €
+Total Ano 32
+13 156,02 €
+9 559,14 €
+22 715,16 €
+141 862,72 €
+3,36 €
+2 398,88 €
+25 117,40 €
+385
+1 134,79 €
+758,14 €
+1 892,93 €
+140 727,93 €
+0,28 €
+207,33 €
+2 100,54 €
+Total Ano 33
+14 024,98 €
+8 690,18 €
+22 715,16 €
+127 837,74 €
+3,36 €
+2 390,15 €
+25 108,67 €
+397
+1 209,74 €
+683,19 €
+1 892,93 €
+126 628,00 €
+0,28 €
+207,58 €
+2 100,79 €
+Total Ano 34
+14 951,31 €
+7 763,85 €
+22 715,16 €
+112 886,43 €
+3,36 €
+2 375,00 €
+25 093,52 €
+409
+1 289,65 €
+603,28 €
+1 892,93 €
+111 596,78 €
+0,28 €
+205,33 €
+2 098,54 €
+Total Ano 35
+15 938,86 €
+6 776,30 €
+22 715,16 €
+96 947,57 €
+3,36 €
+2 325,83 €
+25 044,35 €
+421
+1 374,83 €
+518,10 €
+1 892,93 €
+95 572,74 €
+0,28 €
+198,21 €
+2 091,42 €
+Total Ano 36
+16 991,58 €
+5 723,58 €
+22 715,16 €
+79 955,99 €
+3,36 €
+2 213,66 €
+24 932,18 €
+433
+1 465,63 €
+427,30 €
+1 892,93 €
+78 490,36 €
+0,28 €
+184,72 €
+2 077,93 €
+Total Ano 37
+18 113,86 €
+4 601,30 €
+22 715,16 €
+61 842,13 €
+3,36 €
+2 020,23 €
+24 738,75 €
+445
+1 562,44 €
+330,49 €
+1 892,93 €
+60 279,69 €
+0,28 €
+163,09 €
+2 056,30 €
+
+--- PAGE 21 ---
+21
+Total Ano 38
+19 310,26 €
+3 404,90 €
+22 715,16 €
+42 531,87 €
+3,36 €
+1 723,21 €
+24 441,73 €
+457
+1 665,63 €
+227,30 €
+1 892,93 €
+40 866,24 €
+0,28 €
+131,17 €
+2 024,38 €
+Total Ano 39
+20 585,67 €
+2 129,49 €
+22 715,16 €
+21 946,20 €
+3,36 €
+1 295,47 €
+24 013,99 €
+469
+1 775,65 €
+117,28 €
+1 892,93 €
+20 170,55 €
+0,28 €
+86,30 €
+1 979,51 €
+Última Prestação
+1 883,70 €
+10,07 €
+1 893,77 €
+0,00 €
+0,28 €
+80,56 €
+1 974,61 €
+Último Ano
+21 946,20 €
+769,80 €
+22 716,00 €
+0,00 €
+3,36 €
+754,03 €
+23 473,39 €
+Total Global
+330 000,00 €
+566 277,72 €
+896 277,72 €
+0,00 €
+2 229,16 €
+61 448,62 €
+959 955,50 €
+Os montantes apresentados em Itálico neste quadro de reembolso podem sofrer alterações. Na revisão do indexante podem existir alterações 
+pelo facto do mesmo sofrer variação.
+
+--- PAGE 22 ---
+22
+Ficha Geral de Informação sobre Crédito Hipotecário
+1. MUTUANTE
+me: CAIXA ECONÓMICA MONTEPIO GERAL, caixa económica bancária, S.A.
+Endereço geográfico: Rua Castilho, nº 5, 1250-066 Lisboa
+Número de telefone: 21 724 16 24, custo de chamada de acordo com o tarifário de telecomunicações contratado para rede fixa
+nacional (atendimento personalizado todos os dias das 08h00 às 00h00)
+Endereço eletrónico: apoio_cliente@montepio.pt
+Endereço do sítio de internet: www.bancomontepio.pt
+2. FINALIDADES
+
+Crédito à habitação com garantia hipotecária – destinado a aquisição, construção, realização de obras ou transferência de
+outras Instituições de Crédito referentes a habitação própria permanente, secundária ou arrendamento; 
+
+Crédito à habitação sem garantia hipotecária – pagamento de sinal devido no âmbito de imóvel para as finalidades supra
+mencionadas; 
+
+Contratos de Locação Financeira de Bens Imóveis – destinado a aquisição de habitação própria permanente, secundária
+ou arrendamento;
+
+Crédito hipotecário – outras finalidades: o que não podendo ser enquadrado nas categorias anteriores seja garantido por
+hipoteca. 
+3.
+GARANTIAS
+
+Os empréstimos são garantidos por primeira hipoteca sobre o imóvel a adquirir, construir, conservar ou beneficiar.
+
+Poderão ser exigidas garantias adicionais que o Banco Montepio considere adequadas ao risco do empréstimo,
+nomeadamente: a prestação de garantias pessoais de terceiros, sob a forma de fiança, prestação de penhor de aplicações
+financeiras, garantias bancárias ou hipoteca sobre outro imóvel.
+4. TIPOS DE EMPRÉSTIMOS E PRAZOS
+HABITAÇÃO E 
+MULTIFUNÇÕES
+Prazo mínimo: 5 anos.
+Prazo máximo:
+•
+40 anos, para mutuários com idade inferior ou igual a 30 anos;
+•
+37 anos, para mutuários com idade superior a 30 anos e inferior ou igual a 35 anos;
+•
+35 anos, para mutuários com idade superior a 35 anos.
+A idade de qualquer dos mutuários, na data da celebração do contrato, adicionada ao prazo do
+contrato, deverá ser inferior ou igual a 77 anos ou a 80 anos, se finalidade transferência de OIC.
+HABITAÇÃO
+(pessoa com deficiência)
+Prazo mínimo: 5 anos.
+Prazo máximo: 50 anos, desde que a idade dos titulares no final do prazo não ultrapasse os 75
+anos.
+Deficientes das Forças Armadas - 35 anos, desde que a idade dos titulares no final do prazo
+não ultrapasse os 65 anos.
+SINAL
+O prazo do contrato deverá coincidir com o previsto para a realização da escritura, não podendo
+exceder os 2 ou 3 anos.
+LEASING IMOBILIÁRIO
+Prazo mínimo: 5 anos.
+Prazo máximo: 30 anos.
+5. REGIMES DE TAXA DE JURO
+No cálculo dos juros das operações de Crédito à Habitação é adotada a convenção 30/360, correspondendo a um mês de 30
+dias e a um ano de 360 dias.
+TAXA DE JURO VARIÁVEL:
+A taxa de juro nominal é constituída pela soma do indexante Euribor (3, 6 ou 12 meses) e de um spread determinado em
+função da classe risco do cliente. A metodologia de cálculo é a seguinte:
+• Indexante: Média aritmética simples das taxas diárias Euribor na base de 360 dias, do período compreendido entre o
+primeiro e o último dia do mês anterior ao período de contagem de juros, arredondada para a milésima. Se a quarta casa
+decimal for igual ou superior a 5, o arredondamento é efetuado por excesso e se for inferior, o arredondamento é efetuado por
+defeito.
+• Spread: Resulta de vários fatores, como por exemplo, o montante do empréstimo e o valor da avaliação do imóvel e pode ser
+reduzido em função do relacionamento do Cliente com o Banco Montepio.
+
+--- PAGE 23 ---
+23
+O cálculo da Euribor é da responsabilidade da European Banking Federation.
+No regime de taxa de juro variável, o valor da prestação diminui quando ocorre uma descida da média da Euribor. Do mesmo
+modo, quando se verifica uma subida, o valor da prestação também aumenta.
+A revisão do indexante é efetuada em conformidade com o prazo do indexante.
+TAXA FIXA:
+Durante o período de taxa fixa, o qual pode ser de 2, 5, 7, 10, 15, 25 e 30 anos, a taxa de juro nominal é constituída pela soma
+da taxa de base fixa e de um spread. A metodologia de cálculo é a seguinte:
+• Taxa de base fixa: Taxa definida administrativamente, pelo Banco Montepio, para o prazo de taxa fixa selecionado.
+• Spread: idêntico ao aplicável no regime de taxa de juro variável.
+TAXA DE JURO MISTA:
+Taxa fixa durante o período inicial do financiamento, seguida de taxa variável.
+6. PERIODICIDADE E MODALIDADES DE REEMBOLSO
+
+Os créditos são reembolsados em prestações mensais constantes de capital e juros. O seu valor mantém-se constante
+quando não ocorrem alterações das condições contratuais, nomeadamente da taxa de juro, do prazo, do capital e da
+bonificação atribuída, caso exista. 
+
+No Crédito Sinal é aplicado um período de carência de capital. As prestações são mensais e sucessivas de juros sobre o
+capital em dívida, sendo o crédito reembolsado integralmente na data de vencimento por contrapartida do crédito
+destinado à aquisição de habitação.
+
+Nos créditos com período de utilização (Créditos à Construção e Obras) as prestações são mensais e sucessivas de juros
+sobre o capital em dívida. Terminado este período, o crédito será reembolsado em prestações mensais constantes de
+capital e juros.
+7. CUSTO DE UM EMPRÉSTIMO À HABITAÇÃO
+O custo de um Crédito à Habitação corresponde aos juros calculados através da aplicação da taxa de juro referida no ponto 5.
+e aos custos indicados no ponto 8. A especificação dos respetivos valores consta da Simulação de Crédito à Habitação, que
+faz parte integrante desta Ficha Geral de Informação sobre Crédito Hipotecário.
+8. CUSTOS RELACIONADOS COM O PROCESSO DE CRÉDITO
+CUSTOS ADMINISTRATIVOS:
+Cobrados independentemente da proposta ser ou não aprovada:
+•
+Comissão de Avaliação: 0,00 €. Acresce IS à taxa legal.
+•
+Comissão de Estudo de Dossier: 0,00 €. Acresce IS à taxa legal.
+•
+Comissão de Fiança: 0,00 €. Acresce IS à taxa legal. (aplicável nos casos em que existe fiadores).
+Cobrados apenas no caso do contrato ser realizado:
+•
+Comissão de Contratação: 0,00 €. Acresce IS à taxa legal.
+Caso os Clientes desistam da contratação do financiamento ou não venham a celebrar o contrato de crédito aprovado por 
+motivo que lhes seja imputável, e tendo o Banco já procedido à avaliação do imóvel a hipotecar, os Clientes ficam obrigados 
+ao pagamento das Comissões de Dossier e de Avaliação, nos montantes previstos no Preçário do Banco.
+DEVIDOS AO LONGO DO EMPRÉSTIMO:
+•
+Prémios de Seguros: Seguro Multirriscos e Seguro de Vida (o valor destes encargos varia em função de alguns 
+parâmetros, nomeadamente do montante do empréstimo / valor da aquisição / idade dos proponentes).
+CUSTOS DE NATUREZA LEGAL (VALORES INDICATIVOS):
+•
+Registos de Aquisição e de Hipoteca 
+(1)
+•
+Escritura / Título de Compra e Venda 
+(1)
+•
+Documento Particular Autenticado / Escritura de Mútuo e Hipoteca / Título de Mútuo e Hipoteca (Casa Pronta) 
+(1)
+•
+Imposto Municipal sobre as Transmissões 
+(1)
+•
+Reconhecimento de assinatura do Termo de Cancelamento de Hipoteca
+ (1)
+•
+Registo do Cancelamento da Hipoteca
+ (1)
+•
+Imposto do Selo de Abertura de Crédito / Imposto do Selo da Compra e Venda (a cobrar no momento da 
+formalização do crédito) 
+(1)
+•
+Imposto Municipal sobre Transmissões (cobrado na Repartição de Finanças respetiva) 
+(1)
+(1)
+se aplicável
+9. AMORTIZAÇÕES ANTECIPADAS
+
+Podem ser efetuadas amortizações antecipadas total ou parcialmente, por qualquer valor. As amortizações parciais
+devem ser solicitadas com uma antecedência mínima de 7 dias úteis em relação à data de vencimento da prestação
+seguinte, sendo de 10 dias úteis em relação à data pretendida para efetuar o pagamento nas amortizações totais. 
+
+As amortizações antecipadas parciais ou totais são sujeitas a uma comissão de 0,5% sobre o montante amortizado,
+acrescida de Imposto do Selo (no caso do regime de taxa de juro fixa, aquele valor é de 2% durante o período de
+aplicação dessa taxa).
+
+--- PAGE 24 ---
+24
+
+Estão isentas as situações por motivo de morte, desemprego e deslocação profissional.
+
+A comissão não é aplicável, até 31 de dezembro de 2025, a contratos abrangidos pelo DL74-A/2017, de habitação própria
+permanente, finalidade aquisição e construção, com taxa variável, conforme previsto no DL 80-A/2022.
+10. AVALIAÇÃO DO IMÓVEL
+
+A avaliação do imóvel financiado ou dado em garantia é obrigatoriamente realizada por um avaliador independente e
+habilitado para o efeito através de registo na Comissão do Mercado de Valores Mobiliários, nos termos da legislação
+aplicável. 
+
+A avaliação tem um custo associado conforme indicado no Ponto 8.
+11. AVALIAÇÃO DA SOLVABILIDADE
+Para efeitos da avaliação da capacidade e propensão de o consumidor cumprir as obrigações decorrentes de um contrato de
+crédito, será solicitada a informação considerada necessária e suficiente para a respetiva análise, bem como os documentos
+indispensáveis à comprovação da veracidade e atualidade dessas informações constantes da Ficha de Informação
+Normalizada Europeia (FINE). A não prestação destas informações ou documentos, bem como a prestação de informações
+falsas ou desatualizadas poderá ter como consequência a não concessão do crédito.
+12. VENDAS ASSOCIADAS FACULTATIVAS
+O consumidor pode facultativamente subscrever produtos/serviços para usufruir de reduções ao spread base. Para usufruir de
+reduções por via da subscrição de produtos/serviços, terá de subscrever e manter no mínimo 2 produtos de vinculação, a que
+corresponderá uma redução de 0,2%. Se subscrever 4 ou mais produtos terá uma redução máxima de 0,4%. O número de
+produtos que selecionar à partida, será validado durante todo o empréstimo, sendo possível alterar os produtos inicialmente
+contratados por outros que constem da grelha de vinculação em vigor, desde que mantenha o número mínimo definido no
+contrato.
+13. SERVIÇOS ACESSÓRIOS OBRIGATÓRIOS
+•
+Conta de Depósitos à Ordem: a abertura e manutenção de conta de depósitos à ordem, por parte dos mutuários
+durante toda a vigência do financiamento.
+O cliente pode optar pela abertura e manutenção de conta de depósito à ordem junto de Instituição de Crédito da sua
+preferência.
+•
+Seguro de Vida: subscrição obrigatória, para todos os mutuários, de um seguro de vida com a cobertura de morte e
+invalidez absoluta e definitiva.
+•
+Seguro não Vida - Multiriscos: subscrição obrigatória, com as seguintes coberturas mínimas:
+o
+Incêndio, Raio e Explosão
+o
+Tempestades
+o
+Inundações
+o
+Danos por água
+o
+Pesquisa de avarias
+o
+Furto ou Roubo
+o
+Responsabilidade Civil Proprietário
+o
+Demolição e Remoção de escombros
+o
+Queda de aeronaves
+o
+Choque ou impacto de veículos terrestres
+o
+Derrame acidental de óleo
+o
+Quebra acidental de vidros, espelhos fixos, tampos de pedra e louças sanitárias
+o
+Queda ou quebra de antenas
+o
+Queda ou quebra de painéis solares
+o
+Queda acidental e arvores
+o
+Assistência ao Lar
+o
+Greves, tumultos e alterações de ordem pública
+o
+Atos de vandalismo ou maliciosos
+o
+Aluimento de terras
+As coberturas devem garantir os danos no respetivo edifico ou fração, incluindo as partes comuns. O capital mínimo exigido
+deverá corresponder ao valor de reconstrução do respetivo edifício ou fração (excluindo o terreno).
+É obrigatória a manutenção destes seguros durante toda a vigência do financiamento.
+A apólice de seguro deve referir o Banco Montepio como credor hipotecário irrevogável.
+O Cliente pode optar pela contratação dos seguros junto do segurador da sua preferência, desde que a apólice contemple as
+coberturas e requisitos acima indicados.
+14. EFEITOS DO INCUMPRIMENTO
+
+--- PAGE 25 ---
+25
+O atraso ou a falta de pagamento de qualquer uma das obrigações previstas contratualmente poderá ter consequências para
+o Cliente. Se vier a ter dificuldades em pagar as prestações, deverá contactar o Banco Montepio, a fim de serem estudadas as
+soluções possíveis.
+Regras de aplicação da Mora: Em caso de mora no reembolso de qualquer das prestações do capital acordadas, ou das que
+resultem de uma eventual alteração do plano de reembolso estabelecido, os Clientes obrigam-se a pagar, juros moratórios
+sobre o respetivo montante e durante o tempo em que a mora ou o incumprimento se verificar, calculados mediante aplicação
+da taxa de juro remuneratória em vigor à data da constituição da mora acrescida da sobretaxa anual máxima legalmente
+permitida, que atualmente é de três pontos percentuais.
+Em caso de mora no pagamento de qualquer prestação de juros remuneratórios vencidos e não pagos, o Banco Montepio
+poderá, sem dependência de outras formalidades, capitalizar os juros correspondentes a períodos mínimos de um mês.
+Os juros moratórios previstos atrás referidos, incidirão também sobre os juros remuneratórios capitalizados.
+Encargos: Comissão de Recuperação de Valores em Dívida: 4% do montante de cada prestação vencida e não paga, com os
+limites mínimo de 12 Eur e máximo de 150 Eur, ou, sendo a prestação de valor superior a 50000 Eur, correspondente a 0,5%
+do seu montante. Acresce imposto do selo à taxa legal em vigor.
+Num mesmo mês, no caso de incumprimento do pagamento de prestações relativas a contratos de crédito distintos, mas
+garantidos por uma mesma garantia, apenas é aplicável a cobrança da comissão associada ao incumprimento que ocorrer em
+primeiro lugar, conforme atualização introduzida pela Lei nº 24/2023 de 29 de maio.
+Consequências da falta de pagamento: O Banco Montepio poderá pôr termo imediato ao contrato de financiamento, e
+considerar imediatamente exigível, acrescido de juros remuneratórios e moratórios devidos, se se encontrarem vencidas e não
+pagas pelo menos três prestações pecuniárias sucessivas e, após prévia interpelação escrita para cumprimento, os Clientes
+não regularizem as situações de mora ou incumprimento verificadas até à data de vencimento da primeira prestação
+pecuniária subsequentemente à data de receção da interpelação para cumprimento.
+O Banco poderá exigir judicialmente a totalidade dos valores em divida executando, se for o caso, a hipoteca sobre o imóvel
+dado em garantia e procedendo à venda judicial do mesmo, perdendo, neste caso os mutuários a sua habitação.
+Em situação de incumprimento de pagamento das prestações o Banco comunicará a situação de incumprimento à Central de
+Responsabilidades de Financiamento do Banco de Portugal.
+15. EXEMPLO REPRESENTATIVO
+TAEG de 4,9% para um exemplo de financiamento com uma Taxa Anual Nominal (TAN) Variável de 4,213%, que resulta da
+adição do spread de 1,50% ao indexante Euribor a 6 meses de setembro de 2026 (2,713% - média aritmética simples das
+cotações diárias da Euribor 6 meses do mês anterior, na base de 360 dias arredondada à milésima) – 360 prestações
+mensais de 489,78€. O Montante Total Imputado ao Consumidor é de 186.816,99€. 
+Exemplo de financiamento de 100.000,00€, a 30 anos, para 2 titulares de 30 anos, e rácio de financiamento/garantia de
+80%, destinado à aquisição de habitação própria permanente. Comissões e Despesas no início da vigência: 1.808,31€;
+Comissões durante a vigência (mensal): 5,41€ de comissão de manutenção de Conta Depósito à Ordem; (anual):
+18,20€ de comissão de disponibilização do Cartão de Débito; Prémios de seguro: Multirriscos (anual): 78,60€; Seguro
+de Vida (valor médio mensal): 17,82€
+ 
+TAEG de 4,2%, considerando a subscrição facultativa de produtos/serviços*, para um exemplo de financiamento com
+uma Taxa Anual Nominal (TAN) Variável de 3,413%, que resulta da adição do spread de 0,70% ao indexante Euribor a 6
+meses de setembro de 2026 (2,713% - média aritmética simples das cotações diárias da Euribor 6 meses do mês anterior, na
+base de 360 dias arredondada à milésima) - 360 prestações mensais de 444,20€. O Montante Total Imputado ao
+Consumidor é de 172.716,21€.
+ 
+Exemplo de financiamento de 100.000,00€, a 30 anos, para 2 titulares de 30 anos, e rácio de financiamento/garantia de
+80%, destinado à aquisição de habitação própria permanente. Comissões e Despesas no início da vigência: 1.808,31€;
+Comissões durante a vigência (mensal): 5,41€ de comissão de manutenção de Conta Depósito à Ordem; (anual):
+21,84€ de comissão de disponibilização do Cartão de Débito; Prémios de seguro: Multirriscos (anual): 78,60€; Seguro
+de Vida (valor médio mensal): 16,92€.
+ 
+*Estes valores pressupõem a subscrição facultativa de quatro dos seguintes produtos/serviços: Conta Ordenado; Cartão de
+Crédito com utilização mínima 500€/semestre (TAEG máxima de 18,0%)
+(1); Seguro Vida PPCH (subscrito na Lusitania
+Vida Seguros)
+(2); Seguro Proteção Habitação (subscrito na Lusitania Seguros)
+(2); Seguro Proteção (subscrito na Lusitania
+Seguros e/ou Lusitania Vida Seguros): auto, acidentes ou saúde
+ (2); Cliente associado do Montepio Associação Mutualista.
+(1) Exemplo para o Cartão Gold:
+TAEG: 18,0%.
+TAN 11,000%.
+Comissão anual de disponibilização de cartão de crédito no valor de 60,00€. A comissão indicada corresponde ao
+pagamento de 12 mensalidades, cobradas antecipadamente. A cobrança da primeira comissão mensal é efetuada após a
+adesão ao cartão e as seguintes são cobradas nos 30 dias subsequentes. TAEG calculada para um limite de crédito de
+1,500€ e prazo de reembolso de 12 meses.
+
+--- PAGE 26 ---
+26
+(2) Não dispensa a consulta da informação pré-contratual e contratual legalmente exigida.
+Possibilidade de contratar o Seguro de Vida e o Seguro Multirriscos em outra Seguradora, desde que a apólice contemple as
+coberturas e requisitos mínimos exigidos pelo Banco Montepio. 
+Base cálculo dos juros 30/360.
+A taxa de juro variável aplicada pode assumir valor negativo em função da evolução do respetivo indexante.
+Os contratos de empréstimos serão garantidos por hipoteca de imóvel.
+Crédito sujeito à aprovação casuística do Banco.
+TAEG calculada de acordo com o Decreto-Lei 74-A/2017.
+Os valores das comissões encontram-se afixados no Preçário do Banco devidamente publicitados em todos os Balcões.
+16. INFORMAÇÕES COMPLEMENTARES
+A CAIXA ECONÓMICA MONTEPIO GERAL, caixa económica bancária, S.A., com sede na Rua Castilho, nº 5, 1250-066
+Lisboa, apresentada sob a designação comercial de Banco Montepio, encontra-se registada na Autoridade de Supervisão de
+Seguros e Fundos de Pensões (ASF), desde 21/01/2019, com o n.º de mediador 419501349, na categoria de Agente de
+Seguros.
+O Banco Montepio está autorizado a exercer a atividade de mediação de contratos, em regime de exclusividade, no Ramo de
+Seguros de Vida e Operações de Capitalização em nome e por conta da Lusitania Vida, Companhia de Seguros, S.A., no
+Ramo de Não Vida em nome e por conta da Lusitania, Companhia de Seguros, S.A., bem como na atividade de mediação de
+Fundos de Pensões, em regime de exclusividade, geridos pela Futuro – Sociedade Gestora de Fundos de Pensões, S.A..
+Para efeitos de prestação de assistência aos contratos e operações de seguros, o Banco Montepio procede à prestação de
+informações, à receção de participações de sinistros e reclamações, podendo ainda celebrar contratos em nome e por conta
+da Lusitania Vida, Companhia de Seguros, S.A., e da Lusitania, Companhia de Seguros, S.A., não lhe cabendo receber
+prémios ou assumir a cobertura dos riscos contratados. O Banco Montepio não presta atualmente aos seus clientes serviço de
+aconselhamento.
+Aos Clientes assiste o direito de solicitar informação sobre a remuneração que o Mediador – Banco Montepio – recebe pela
+prestação do serviço de mediação aplicável ao seguro, bem como o direito de apresentar reclamações ou pedidos de
+informação relativos à atividade do Banco Montepio enquanto Agente de Seguros, na Autoridade de Supervisão de Seguros e
+Fundos de Pensões - Av. da República nº 76, 1600-205 Lisboa, ou através de www.asf.com.pt.
+Sem prejuízo da possibilidade de recurso aos Tribunais Judiciais, em caso de litígio emergente da atividade de mediação de
+seguros,
+os
+Clientes
+podem
+recorrer
+a
+entidades
+de
+Resolução
+Alternativa
+de
+Litígios.
+Saiba
+mais
+em:
+https://www.bancomontepio.pt/resolucao-alternativa-conflitos-consumo.
+O Banco Montepio, enquanto membro da Federação Hipotecária Europeia, aderiu ao Código de Conduta Voluntário do Crédito
+à Habitação, celebrado entre Associações Europeias de Consumidores e Associações Europeias do Setor do Crédito, sob a
+égide da Comissão Europeia e do Banco de Portugal e disponível aos Clientes em todos os nossos Balcões.
+A informação presente neste documento está de acordo com as exigências constantes no Acordo Europeu sobre o Código de
+Conduta Voluntário e com a Diretiva do Crédito Hipotecário transporta para o direito português (DL nº 74-A/2017 de 23 de
+junho).
+O Banco Montepio prossegue uma política de transparência e rigor da informação prestada aos seus Clientes, a qual vem
+sendo cumprida desde a sua fundação no ano de 1844. 
+
+--- PAGE 27 ---
+27
+Qual a garantia da
+Apólice?
+⯈Sempre que de uma situação de DOENÇA ou ACIDENTE, resulte a Morte ou a
+Invalidez, a Seguradora pagará ao Beneficiário designado o Capital Seguro à data
+do acontecimento. A Pessoa Segura será considerada no Estado de Invalidez,
+dependendo da cobertura contratada.
+a) Invalidez Absoluta e Definitiva 85% - A Pessoa Segura será considerada
+no estado de Invalidez Absoluta e Definitiva quando, em consequência de
+doença ou acidente, se encontrar definitivamente portadora de uma
+incapacidade física e/ou psíquica, irreversível, suscetível de constatação
+médica, de grau igual ou superior a 85%, segundo a Tabela Nacional de
+Incapacidades (Anexo I do Decreto-Lei n.º 352/2007, de 23 de Outubro) e
+com impossibilidade de desempenhar qualquer atividade lucrativa.
+b) Invalidez Total e Permanente 66% - A Pessoa Segura será considerada
+inválida total e permanentemente quando, em consequência de doença ou
+acidente, se encontrar definitivamente portadora de uma incapacidade
+física e/ou psíquica, irreversível, suscetível de constatação médica, de grau
+igual ou superior a 66%, segundo a Tabela Nacional de Incapacidades
+(Anexo I do Decreto-Lei n.º 352/2007, de 23 de Outubro) e com
+impossibilidade de desempenhar a sua profissão ou qualquer outra função
+remunerada que corresponda aos seus conhecimentos, capacidades ou
+competências.
+Será tida em consideração a Tabela Nacional de Incapacidades com a redação
+em vigor à data da ocorrência ou suposta ocorrência do sinistro.
+Quem são as
+Pessoas Seguras?
+⯈Os Mutuários/Fiadores do Crédito à Habitação identificados na Proposta de
+Subscrição e Apólice de Seguro.
+⯈A Apólice pode ser subscrita por uma ou duas Pessoas Seguras, quando
+intervenientes na qualidade de Mutuários/Fiadores.
+Condições de
+Subscrição
+⯈Serem Clientes da Caixa Económica Montepio Geral, Caixa Económica
+Bancária, S. A. (Banco Montepio) e, simultaneamente, proponentes/fiadores de
+um contrato de Crédito à Habitação.
+⯈Terem menos de 66 anos de idade na data do início da apólice de seguro.
+⯈As pessoas a segurar deverão preencher a Proposta de Adesão, o Questionário
+Médico, declarar que tomaram conhecimento da Lei do Esquecimento, realizar os
+exames clínicos exigidos pela Seguradora, de acordo com o QUADRO DE
+ELEMENTOS CLÍNICOS ANEXO, ou outros que venham a ser solicitados. A
+aceitação do Seguro carece sempre de confirmação da Seguradora.
+Aceitação do
+Seguro
+⯈A Seguradora só estará em condições de se pronunciar sobre a aceitação dos
+riscos propostos após análise de toda a informação clínica necessária à sua
+decisão. A comunicação escrita abrangerá todos os Mutuários/Fiadores
+identificados na Proposta de Seguro.
+Início e Duração do
+Seguro
+⯈O início do Seguro será sempre comunicado aos Mutuários/Fiadores por escrito.
+⯈A duração do contrato de seguro corresponde à do contrato de crédito, sem
+prejuízo das especificações que constem, designadamente, das Condições
+Particulares.
+⯈Mediante pedido escrito de cessação por parte do Tomador do Seguro,
+previamente autorizado pelo Banco Montepio.
+⯈Por extinção do contrato de Crédito à Habitação: por vencimento, pagamento
+PLANO DE PROTEÇÃO AO CRÉDITO À HABITAÇÃO
+INFORMAÇÕES  PRÉ-CONTRATUAIS
+
+--- PAGE 28 ---
+28
+Quando cessam as
+Garantias Seguras?
+antecipado.
+⯈ Por ocorrência do sinistro coberto pelo presente seguro.
+⯈Relativamente à cobertura de INVALIDEZ ABSOLUTA E DEFINITIVA, esta
+cessa, relativamente a cada uma das Pessoas Seguras, aos 70 anos de idade.
+⯈Relativamente à cobertura de INVALIDEZ TOTAL E PERMANENTE, esta
+cessa, relativamente a cada uma das Pessoas Seguras, aos 66 anos de idade,
+momento a partir do qual passa a vigorar automaticamente a cobertura de
+Invalidez Absoluta e Definitiva.
+⯈Quando qualquer uma das Pessoas Seguras atingir a data aniversário de 80
+anos.
+⯈Por vontade expressa do Banco Montepio caso este seja o único Beneficiário do
+Contrato.
+⯈O contrato pode ser livremente resolvido pelo Tomador do Seguro, pessoa
+singular, no prazo de trinta dias após a data de receção da apólice, mediante
+comunicação escrita, podendo a Seguradora ter direito aos custos de
+desinvestimento que comprovadamente tiver suportado.
+Exclusões
+⯈Ficam excluídos deste contrato os riscos de Morte e Invalidez quando estes
+sejam decorrentes de:
+- Suicídio ou tentativa de suicídio ocorrido durante o primeiro ano após a data
+início da cobertura, atos de guerra, terrorismo, levantamento militar, riscos
+atómicos, corridas ou competições de velocidade, viagens de exploração e
+deslocação em aeronaves militares ou omissões dolosas do Tomador ou Pessoa
+Segura.
+Reposição em Vigor
+⯈O Mutuário/Fiador tem a faculdade de repor o contrato de seguro em vigor,
+mediante pedido escrito à Seguradora e no prazo máximo de 3 meses a contar da
+data de cessação.
+Idade Atuarial
+⯈A Idade Atuarial é calculada pela diferença entre o ano da data de início ou da
+data de renovação da apólice e a data de nascimento. Se na data de início ou de
+renovação do seguro, a Pessoa Segura estiver a menos de seis meses do seu
+aniversário, contar-se-á mais um ano.
+Custo do Seguro
+⯈No início de cada anuidade do seguro, o PRÉMIO mensal será calculado de
+acordo com a idade atuarial do(s) Mutuário(s) e com o capital em dívida. Em caso
+de celebração de contrato com duas pessoas seguras, o prémio final
+corresponderá à soma dos dois Prémios individuais da qual é deduzida 20% (vinte
+por cento). O capital em dívida é indicado no início de cada ano pelo Banco
+Montepio, salvo se houver outra indicação específica durante a anuidade. A
+atualização do prémio será efetuada no mês seguinte à data comunicação da
+alteração de capital, sendo os efeitos da atualização reportados à data de cada
+alteração do montante em dívida e creditados ou restituídos os montantes
+insuficientemente ou indevidamente pagos pelo Tomador.
+⯈O pagamento é feito mensalmente por débito em CONTA CONTRATO sem
+qualquer encargo de fracionamento.
+⯈A falta de pagamento ou a revogação do pagamento do prémio conferem à
+Seguradora o direito à resolução do contrato, cessando toda e qualquer garantia
+do mesmo.
+
+--- PAGE 29 ---
+29
+Pagamento de
+Indemnizações /
+Capital Seguro
+⯈O Capital Seguro corresponde, em cada momento, ao capital em dívida do
+contrato de Crédito à Habitação, pressupondo a sua correta informação do capital
+inicial e o cumprimento atempado das prestações pelo Mutuário.
+⯈Sempre que o financiamento seja faseado, de acordo com a evolução da
+habitação em construção, o Capital Seguro deverá corresponder ao capital
+libertado.
+⯈O Mutuário/Fiador ou quem o represente, deverá pagar pontualmente as suas
+mensalidades ao Banco Montepio, enquanto o sinistro estiver a ser instruído ou
+analisado.
+⯈Sendo o Banco Montepio Beneficiário Irrevogável do presente seguro, o Capital
+Seguro equivalente ao montante do capital em dívida é diretamente pago ao
+mesmo, sem prejuízo da possibilidade de pagamento do valor do capital seguro
+que exceda o montante do capital em dívida aos beneficiários designados no
+contrato por opção do Tomador.
+Transmissão
+⯈O Tomador do Seguro, não sendo Pessoa Segura, pode transmitir a sua
+posição contratual a um terceiro, que, em tal caso, se tornará titular dos direitos e
+deveres que correspondiam ao primeiro.
+Relatório de
+Solvência
+⯈O Relatório sobre a Solvência e a Situação Financeira, conforme definido no
+artigo 83.º da Lei n.º 147/2015, de 9 de setembro, pode ser consultado no sítio
+eletrónico da Seguradora, em www.lusitaniavida.pt.
+Reclamações
+⯈A Seguradora responderá no prazo máximo de vinte dias úteis ou trinta dias
+úteis (nos casos de maior complexidade) às reclamações que lhe sejam
+apresentadas por escrito, podendo estas ser efetuadas através do endereço
+reclamacoes@lusitaniavida.pt. 
+Caso não fique devidamente esclarecido, pode recorrer ao Provedor do Cliente da
+Seguradora 
+através 
+do 
+endereço 
+provedordocliente@lusitaniavida.pt,
+independentemente de poder apresentar igualmente uma reclamação à ASF –
+Autoridade de Supervisão de Seguros e Fundos de Pensões. Para mais
+informações, consulte o Regulamento de Funcionamento aplicável à Gestão de
+Reclamações e o Estatuto e Regulamento do Provedor do Cliente, disponíveis em
+www.lusitaniavida.pt.
+Regime Fiscal
+⯈Ao contrato aplica-se o regime fiscal previsto na lei.
+Lei Aplicável
+⯈Salvo convenção em contrário, a Lei aplicável ao contrato de Seguro é a Lei
+Portuguesa.
+Grelha de Formalidades Clínicas
+CAPITAL
+IDADE ATUARIAL DA PESSOA SEGURA (anos)
+18 - 34
+35 - 49
+50 - 64
+≥ 65
+  [ 0€ - 100.000€ ]
+A
+A
+A
+A
+ ] 100.000€ - 350.000€ ]
+A
+A
+A
+C
+  ] 350.001€ - 500.000€ ]
+B
+C
+C
+D
+  ] 500.001€ - 1.000.000€ ]
+C
+D
+D
+D
+  > 1.000.001€
+D
+D
+D
+D
+
+--- PAGE 30 ---
+30
+Tipo de Exames Clínicos
+Código
+Exames
+A
+Questionário Médico (em papel ou em formato digital, eventualmente com apoio de uma
+tele-entrevista)
+B
+Tipo A + Consulta médica + Análise química e microscópica de urina ("Urina II")
+C
+Tipo B + Análise de sangue: Hemograma completo, creatinina, triglicéridos, hemoglobina
+glicosada, colesterol total, colesterol com fração HDL, transaminases GPT, exame GGT
++ marcadores de hepatite B (Hbs Ag e Hbe Ag) + hepatite C (Ac anti VHC) + ECG em
+repouso
+D
+Tipo B + Análise de sangue: Hemograma completo, creatinina, triglicéridos, hemoglobina
+glicosada, colesterol total, colesterol com fração HDL, transaminases GPT, exame GGT
++ marcadores de hepatite B (Hbs Ag e Hbe Ag) + hepatite C (Ac anti VHC) + Ergometria
+(prova de esforço) + PSA (Homens > 50 anos) / Mamografia (Mulheres > 45 anos).
+ NOTA: A serologia HIV será sempre realizada para "capitais seguros superiores a 500.000€".
+Adicionalmente, a Seguradora poderá solicitar informações sobre a pessoa a segurar, sempre que
+o  capital total em risco seja superior a € 500.000,00.
+IMPORTANTE
+* A Pessoa a Segurar deve aguardar que a Seguradora, ou a Prestadora de Serviços
+Clínicos por ela designada, lhe comunique por escrito a solicitar o tipo de exames a efetuar
+e/ ou o local onde se deve dirigir para realização dos mesmos.
+* A Seguradora pode solicitar outros exames sempre que a análise do Questionário Médico o torne
+necessário.
+* O custo dos exames  médicos é suportado pela Seguradora, salvo informação em contrário.
+* A pessoa segura pode aceder aos exames médicos realizados.
+Sede: Avenida 5 de Outubro, n.º 206, 1050-065 Lisboa PORTUGAL
+Tel. 213 814 860 (chamada para rede fixa nacional)
+bancasseguros@lusitaniavida.pt l lusitaniavida.pt
+Matriculada no Registo Comercial de Lisboa sob o nº 66.030 Capital Social 20.000.000 Euros l NIPC: 501 845 208
+

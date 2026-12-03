@@ -1,0 +1,2927 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparador de Eletrodomésticos & Melhores Preços | Nova Casa</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .badge-q-p { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+    .badge-top { background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%); }
+    .badge-eco { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+    .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scrollbar::-webkit-scrollbar-track { background: #f1f5f9; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans min-h-screen flex flex-col">
+
+  <!-- TOPO / CABEÇALHO -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm backdrop-blur-md bg-white/95">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="p-2 bg-indigo-600 text-white rounded-lg shadow-sm font-bold text-lg">🏠</span>
+          <div>
+            <h1 class="text-xl font-bold tracking-tight text-slate-900 flex items-center gap-2">
+              Nova Casa <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">Guia & Comparador com Imagens</span>
+            </h1>
+            <p class="text-xs text-slate-500">Modelos Selecionados & Análise Comparativa Especial | Pré-visualização com fotos oficiais e links para lojas em Portugal</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra de Ações Rápidas -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+        <button onclick="openOledComparisonModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-violet-50 text-violet-900 hover:bg-violet-100 border border-violet-300 transition shadow-sm active:scale-95">
+          <span>📺 TVs: OLED 2026 (LG vs Samsung)</span>
+        </button>
+        <button onclick="openFridgeComparisonModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-sky-50 text-sky-900 hover:bg-sky-100 border border-sky-300 transition shadow-sm active:scale-95">
+          <span>❄️ Frigoríficos: Comparativo Top 6</span>
+        </button>
+        <button onclick="openOvenComparisonModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-50 text-rose-900 hover:bg-rose-100 border border-rose-300 transition shadow-sm active:scale-95">
+          <span>🔥 Fornos: Pirolítico vs Vapor</span>
+        </button>
+        <button onclick="openBshHobModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-50 text-amber-900 hover:bg-amber-100 border border-amber-300 transition shadow-sm active:scale-95">
+          <span>🍳 Placas Bosch vs Siemens</span>
+        </button>
+        <button onclick="togglePackDrawer()" class="relative inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm transition active:scale-95">
+          <span>🛒 O Meu Pack</span>
+          <span id="pack-counter" class="bg-white text-indigo-700 text-xs px-2 py-0.5 rounded-full font-bold">0 / 4</span>
+          <span id="pack-total-badge" class="hidden sm:inline-block font-mono bg-indigo-700 px-2 py-0.5 rounded text-xs">0 €</span>
+        </button>
+        <button onclick="openTipsModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200 transition">
+          💡 Dicas de Poupança
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full">
+
+    <!-- BANNER DE CONTEXTO DO APARTAMENTO COM PRESETS -->
+    <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white rounded-2xl p-5 mb-6 shadow-md border border-slate-800 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+      <div class="space-y-1">
+        <div class="flex items-center gap-2 text-indigo-300 text-xs font-semibold tracking-wider uppercase">
+          <span>📍 Especificações da Habitação (Solaris T3)</span>
+        </div>
+        <h2 class="text-lg font-bold text-white">Equipamentos Dimensionados para a sua Planta</h2>
+        <p class="text-sm text-slate-300 max-w-3xl">
+          <strong>Sala (34 m²):</strong> TV recomendada de <strong>65"</strong> (distância ao sofá ~3 m). | 
+          <strong>Cozinha:</strong> Móvel standard de <strong>60 cm</strong> para Forno + Placa e nicho de <strong>Livre Instalação</strong> para Frigorífico Combinado No Frost (ruído ≤ 35 dB).
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <button onclick="applyPreset('balanced')" class="px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-medium hover:bg-emerald-500/30 transition">
+          ⚡ Pack Mais Vendido (~2.050€)
+        </button>
+        <button onclick="applyPreset('premium')" class="px-3 py-1.5 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-xs font-medium hover:bg-indigo-500/30 transition">
+          ✨ Pack Top Cinema (~3.300€)
+        </button>
+        <button onclick="applyPreset('design')" class="px-3 py-1.5 rounded-lg bg-blue-500/20 text-blue-300 border border-blue-500/30 text-xs font-medium hover:bg-blue-500/30 transition">
+          💎 Pack Design Samsung/Siemens (~2.600€)
+        </button>
+        <button onclick="applyPreset('economy')" class="px-3 py-1.5 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-medium hover:bg-amber-500/30 transition">
+          💰 Pack Poupança (~1.450€)
+        </button>
+      </div>
+    </div>
+
+    <!-- NAVEGAÇÃO POR ABAS DE CATEGORIA -->
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-slate-200 pb-4 mb-6">
+      <!-- Abas de Categorias -->
+      <div class="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0 custom-scrollbar">
+        <button onclick="setCategory('all')" id="tab-all" class="category-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition whitespace-nowrap bg-indigo-600 text-white shadow-sm">
+          Todos os Artigos (43)
+        </button>
+        <button onclick="setCategory('tv')" id="tab-tv" class="category-tab px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition whitespace-nowrap">
+          📺 Televisões (12)
+        </button>
+        <button onclick="setCategory('oven')" id="tab-oven" class="category-tab px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition whitespace-nowrap">
+          🔥 Fornos Encastrados (10)
+        </button>
+        <button onclick="setCategory('hob')" id="tab-hob" class="category-tab px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition whitespace-nowrap">
+          🍳 Placas de Indução (9)
+        </button>
+        <button onclick="setCategory('fridge')" id="tab-fridge" class="category-tab px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition whitespace-nowrap">
+          ❄️ Frigoríficos No Frost (12)
+        </button>
+      </div>
+
+      <!-- Filtro por Perfil / Pesquisa -->
+      <div class="flex items-center gap-2">
+        <div class="relative w-full sm:w-48">
+          <input type="text" id="search-input" oninput="filterItems()" placeholder="Pesquisar modelo..." class="w-full pl-8 pr-3 py-1.5 text-xs rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white shadow-sm">
+          <span class="absolute left-2.5 top-2 text-slate-400 text-xs">🔍</span>
+        </div>
+        <select id="tier-filter" onchange="filterItems()" class="text-xs px-2.5 py-1.5 rounded-xl border border-slate-300 bg-white text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 shadow-sm font-medium">
+          <option value="all">Todas as Gamas</option>
+          <option value="qp">Melhor Relação Q/P</option>
+          <option value="top">Topo de Gama / Premium</option>
+          <option value="eco">Económico Inteligente</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- BANNER DE DESTAQUE: ANÁLISE COMPARATIVA OLED 2026 -->
+    <div id="oled-comparison-banner" class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-violet-50 via-purple-50 to-indigo-50 border border-violet-300 text-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-start gap-3">
+        <span class="p-2.5 bg-violet-600 text-white rounded-xl text-lg shadow-sm">📺</span>
+        <div>
+          <div class="flex items-center gap-2">
+            <h3 class="font-bold text-slate-900 text-sm">Dossiê Especial OLED 2026: LG B6/C6/G6 vs Samsung S83H/S85F (65")</h3>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-200 text-violet-900 uppercase">Dossiê Técnico</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl">
+            Comparativo detalhado entre os 5 modelos: <strong>LG OLED65B65LA</strong> (No Glare 98.3%, 120Hz), <strong>LG OLED65C64LA</strong> (OLED evo α11, 165Hz), <strong>LG OLED65G64LW</strong> (Gallery MLA, 165Hz), <strong>Samsung S83H</strong> (Glare-free, AI Companion) e <strong>Samsung S85F</strong> (Super Preço).
+          </p>
+        </div>
+      </div>
+      <div class="shrink-0 flex items-center gap-2">
+        <button onclick="openOledComparisonModal()" class="w-full md:w-auto px-4 py-2 bg-violet-600 hover:bg-violet-700 text-white text-xs font-semibold rounded-xl shadow-sm transition flex items-center justify-center gap-1.5 active:scale-95">
+          <span>🔍 Ver Comparativo OLED 2026</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- BANNER DE DESTAQUE: ANÁLISE COMPARATIVA PLACAS BOSCH & SIEMENS -->
+    <div id="hob-comparison-banner" class="hidden mb-6 p-4 rounded-2xl bg-gradient-to-r from-amber-50 via-orange-50 to-amber-50 border border-amber-300 text-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-start gap-3">
+        <span class="p-2.5 bg-amber-500 text-white rounded-xl text-lg shadow-sm">🍳</span>
+        <div>
+          <div class="flex items-center gap-2">
+            <h3 class="font-bold text-slate-900 text-sm">Análise Comparativa: Bosch Série 4 vs Série 6 vs Siemens iQ</h3>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-200 text-amber-900 uppercase">Dossiê Técnico</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl">
+            Comparativo entre os modelos <strong>PIE61RBB5E</strong>, <strong>PIE631HC1E</strong>, <strong>PVS631HC1E</strong>, <strong>PVQ631HC1E</strong>, <strong>PIX631HC1E</strong> e <strong>Siemens EX63RHEC1E</strong>: Zonas Fixas vs CombiZone vs FlexInduction, controlos DirectSelect/touchSlider, sensores PerfectFry Plus e Wi-Fi Home Connect.
+          </p>
+        </div>
+      </div>
+      <div class="shrink-0 flex items-center gap-2">
+        <button onclick="openBshHobModal()" class="w-full md:w-auto px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold rounded-xl shadow-sm transition flex items-center justify-center gap-1.5 active:scale-95">
+          <span>🔍 Abrir Comparativo Completo</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- BANNER DE DESTAQUE: ANÁLISE COMPARATIVA FORNOS -->
+    <div id="oven-comparison-banner" class="hidden mb-6 p-4 rounded-2xl bg-gradient-to-r from-rose-50 via-orange-50 to-rose-50 border border-rose-300 text-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-start gap-3">
+        <span class="p-2.5 bg-rose-500 text-white rounded-xl text-lg shadow-sm">🔥</span>
+        <div>
+          <div class="flex items-center gap-2">
+            <h3 class="font-bold text-slate-900 text-sm">Guia Técnico: Fornos Pirolíticos vs Vapor vs Hidrolíticos</h3>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-200 text-rose-900 uppercase">Dossiê Técnico</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl">
+            Comparativo detalhado entre <strong>Bosch HBA572EB3</strong> (Air Fry), <strong>Samsung NV7B4550VAK</strong> (Dual Cook 76L), <strong>Whirlpool OMSK58RU1SB</strong> (Steam+), <strong>Teka HLB 8301 BK</strong> (Apenas Hidro), <strong>Bosch HQA534EB3</strong> (Vapor) e <strong>AEG GU5PB41FSB</strong> (SurroundCook A++).
+          </p>
+        </div>
+      </div>
+      <div class="shrink-0 flex items-center gap-2">
+        <button onclick="openOvenComparisonModal()" class="w-full md:w-auto px-4 py-2 bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold rounded-xl shadow-sm transition flex items-center justify-center gap-1.5 active:scale-95">
+          <span>🔍 Ver Análise de Fornos</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- BANNER DE DESTAQUE: ANÁLISE COMPARATIVA FRIGORÍFICOS -->
+    <div id="fridge-comparison-banner" class="hidden mb-6 p-4 rounded-2xl bg-gradient-to-r from-sky-50 via-cyan-50 to-sky-50 border border-sky-300 text-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-start gap-3">
+        <span class="p-2.5 bg-sky-500 text-white rounded-xl text-lg shadow-sm">❄️</span>
+        <div>
+          <div class="flex items-center gap-2">
+            <h3 class="font-bold text-slate-900 text-sm">Dossiê Técnico: Frigoríficos Americanos & MultiPortas (Análise dos 6 Modelos)</h3>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-sky-200 text-sky-900 uppercase">Dossiê Especial</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl">
+            Comparativo entre <strong>Haier HCR79F18CHMB</strong> (French Door 4P Classe C Depósito), <strong>Samsung RF48A401EM9</strong> (Inox 488L), <strong>Samsung RF59C70TES9</strong> (Inox 649L), <strong>Siemens KF96DPXEA</strong> (Black Inox Canalizado), <strong>Bosch KGP86AXB0N</strong> (Combinado XXL Classe B) e <strong>LG GSLE91MBAC</strong> (Side-by-Side Classe C UVnano).
+          </p>
+        </div>
+      </div>
+      <div class="shrink-0 flex items-center gap-2">
+        <button onclick="openFridgeComparisonModal()" class="w-full md:w-auto px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold rounded-xl shadow-sm transition flex items-center justify-center gap-1.5 active:scale-95">
+          <span>🔍 Ver Análise dos 6 Frigoríficos</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- GRELHA DE PRODUTOS -->
+    <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Inserido dinamicamente via JS -->
+    </div>
+
+    <!-- ESTADO VAZIO -->
+    <div id="empty-state" class="hidden text-center py-16 bg-white rounded-2xl border border-dashed border-slate-300 my-6">
+      <div class="text-4xl mb-2">🔎</div>
+      <h3 class="text-base font-semibold text-slate-800">Nenhum equipamento encontrado</h3>
+      <p class="text-xs text-slate-500 mt-1">Experimente ajustar o termo de pesquisa ou o filtro de categoria.</p>
+    </div>
+
+  </main>
+
+  <!-- GAVETA LATERAL DO PACK DO UTILIZADOR (DRAWER) -->
+  <div id="pack-drawer-backdrop" onclick="togglePackDrawer()" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <div id="pack-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Topo da Gaveta -->
+    <div class="p-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div>
+        <h3 class="font-bold text-slate-900 flex items-center gap-2">
+          <span>🛒 O Meu Pack para a Casa</span>
+        </h3>
+        <p class="text-xs text-slate-500">Selecione 1 produto de cada categoria</p>
+      </div>
+      <button onclick="togglePackDrawer()" class="p-2 text-slate-400 hover:text-slate-600 rounded-lg hover:bg-slate-200/60 transition">✕</button>
+    </div>
+
+    <!-- Slots do Pack -->
+    <div class="flex-1 overflow-y-auto p-4 space-y-3 custom-scrollbar">
+      
+      <!-- Slot TV -->
+      <div id="slot-tv" class="p-3.5 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition shadow-sm">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-1">
+          <span>📺 1. Televisão</span>
+          <span id="slot-tv-status" class="text-amber-600 font-normal">Pendente</span>
+        </div>
+        <div id="slot-tv-content" class="text-sm font-medium text-slate-800">
+          <span class="text-slate-400 text-xs italic">Nenhum modelo selecionado</span>
+        </div>
+      </div>
+
+      <!-- Slot Forno -->
+      <div id="slot-oven" class="p-3.5 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition shadow-sm">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-1">
+          <span>🔥 2. Forno Encastrado</span>
+          <span id="slot-oven-status" class="text-amber-600 font-normal">Pendente</span>
+        </div>
+        <div id="slot-oven-content" class="text-sm font-medium text-slate-800">
+          <span class="text-slate-400 text-xs italic">Nenhum modelo selecionado</span>
+        </div>
+      </div>
+
+      <!-- Slot Placa -->
+      <div id="slot-hob" class="p-3.5 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition shadow-sm">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-1">
+          <span>🍳 3. Placa de Indução</span>
+          <span id="slot-hob-status" class="text-amber-600 font-normal">Pendente</span>
+        </div>
+        <div id="slot-hob-content" class="text-sm font-medium text-slate-800">
+          <span class="text-slate-400 text-xs italic">Nenhum modelo selecionado</span>
+        </div>
+      </div>
+
+      <!-- Slot Frigorífico -->
+      <div id="slot-fridge" class="p-3.5 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition shadow-sm">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-1">
+          <span>❄️ 4. Frigorífico Combinado</span>
+          <span id="slot-fridge-status" class="text-amber-600 font-normal">Pendente</span>
+        </div>
+        <div id="slot-fridge-content" class="text-sm font-medium text-slate-800">
+          <span class="text-slate-400 text-xs italic">Nenhum modelo selecionado</span>
+        </div>
+      </div>
+
+      <!-- Dica Rápida no Pack -->
+      <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-100 text-xs text-indigo-900 space-y-1">
+        <div class="font-bold flex items-center gap-1.5">
+          <span>💡 Dica de Conjunto</span>
+        </div>
+        <p>Ao comprar a placa e o forno da mesma marca (ex: <strong>Balay</strong>, <strong>Bosch</strong> ou <strong>Siemens</strong>), garante perfeita uniformidade estética no aço inoxidável e vidro preto e pode solicitar descontos de pack nas lojas físicas.</p>
+      </div>
+
+    </div>
+
+    <!-- Rodapé da Gaveta com Total -->
+    <div class="p-4 border-t border-slate-200 bg-slate-50 space-y-3">
+      <div class="flex items-center justify-between">
+        <span class="text-sm font-semibold text-slate-600">Total Estimado:</span>
+        <div class="text-right">
+          <span id="pack-total-price" class="text-xl font-extrabold text-indigo-700">0 €</span>
+          <p class="text-[11px] text-slate-500">Média de preços no mercado português</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2">
+        <button onclick="copyPackSummary()" class="px-3 py-2 rounded-xl text-xs font-semibold border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 transition flex items-center justify-center gap-1">
+          📋 Copiar Resumo
+        </button>
+        <button onclick="clearPack()" class="px-3 py-2 rounded-xl text-xs font-semibold border border-red-200 bg-red-50 hover:bg-red-100 text-red-700 transition flex items-center justify-center gap-1">
+          🗑️ Limpar Pack
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE VISUALIZAÇÃO AMPLIADA DE IMAGEM -->
+  <div id="image-modal-backdrop" onclick="closeImageModal()" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden"></div>
+  <div id="image-modal" class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-xl bg-white rounded-2xl shadow-2xl z-50 hidden p-6 overflow-hidden">
+    <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+      <h3 id="image-modal-title" class="text-sm font-bold text-slate-900 truncate">Pré-visualização do Produto</h3>
+      <button onclick="closeImageModal()" class="text-slate-400 hover:text-slate-600 text-lg">✕</button>
+    </div>
+    <div class="my-4 flex items-center justify-center bg-slate-50 rounded-xl p-4 max-h-[60vh] overflow-hidden">
+      <img id="image-modal-src" src="" alt="Produto ampliado" class="max-h-[50vh] max-w-full object-contain">
+    </div>
+    <div class="text-right">
+      <button onclick="closeImageModal()" class="px-4 py-2 bg-slate-100 text-slate-700 rounded-xl text-xs font-semibold hover:bg-slate-200 transition">
+        Fechar
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL DE DICAS DE POUPANÇA E LOJAS -->
+  <div id="tips-modal-backdrop" onclick="closeTipsModal()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden"></div>
+  <div id="tips-modal" class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl bg-white rounded-2xl shadow-2xl z-50 hidden p-6 max-h-[90vh] overflow-y-auto custom-scrollbar">
+    <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+      <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+        <span>💡 Estratégias para Comprar ao Melhor Preço em Portugal</span>
+      </h3>
+      <button onclick="closeTipsModal()" class="text-slate-400 hover:text-slate-600 text-lg">✕</button>
+    </div>
+
+    <div class="mt-4 space-y-4 text-xs text-slate-600 leading-relaxed">
+      <div class="p-3 bg-amber-50 border border-amber-200 rounded-xl">
+        <h4 class="font-bold text-amber-900 text-sm mb-1">1. Atenção aos Portes de Grandes Eletrodomésticos</h4>
+        <p>Um frigorífico pesa cerca de 70 a 80 kg e o forno cerca de 35 kg. Lojas online muito baratas podem cobrar <strong>30€ a 60€ de portes</strong> ou descarregar apenas na berma do prédio. Lojas como a <strong>Worten</strong>, <strong>Rádio Popular</strong> ou <strong>El Corte Inglés</strong> frequentemente incluem a entrega no andar com dois técnicos e a recolha do velho sem custos em campanhas.</p>
+      </div>
+
+      <div class="p-3 bg-indigo-50 border border-indigo-200 rounded-xl">
+        <h4 class="font-bold text-indigo-900 text-sm mb-1">2. Política de Igualação de Preço (Price Match)</h4>
+        <p>A Worten e a Rádio Popular igualam o preço de lojas concorrentes físicas com stock imediato (ex: se encontrar um forno 50€ mais barato na Castro Electrónica ou MediaMarkt). Apresente o link na loja e exija a igualação de preço para manter as facilidades de entrega e assistência local.</p>
+      </div>
+
+      <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-xl">
+        <h4 class="font-bold text-emerald-900 text-sm mb-1">3. Amazon Espanha com Keepa</h4>
+        <p>Instale a extensão <strong>Keepa</strong> no seu navegador antes de comprar na Amazon.es. Ela mostra se o preço atual está num pico ou no mínimo histórico. Em televisores e placas de indução, as descidas pontuais chegam aos 20% a 30% face ao retalho português.</p>
+      </div>
+
+      <div class="p-3 bg-slate-100 rounded-xl">
+        <h4 class="font-bold text-slate-800 text-sm mb-1">4. Requisitos Técnicos para a Nova Casa</h4>
+        <ul class="list-disc list-inside space-y-1 text-slate-600 mt-1">
+          <li><strong>Potência Elétrica (EDP):</strong> A placa de indução consome até 7.4 kW em potência máxima. Para ligar placa, forno e climatização sem disparar o quadro, certifique-se de contratar <strong>6,9 kVA</strong> (ou 10,35 kVA caso tenha bomba de calor potente).</li>
+          <li><strong>Sentido da Porta do Frigorífico:</strong> Confirme para que lado a porta deve abrir para dar acesso direto à bancada da cozinha. Os modelos da LG, Bosch e Samsung permitem inverter o sentido das portas na montagem.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-5 text-right">
+      <button onclick="closeTipsModal()" class="px-4 py-2 bg-indigo-600 text-white rounded-xl text-xs font-semibold hover:bg-indigo-700 transition">
+        Entendido, fechar
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL DE ANÁLISE COMPARATIVA DE PLACAS BOSCH & SIEMENS -->
+  <div id="bsh-hob-modal-backdrop" onclick="closeBshHobModal()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden"></div>
+  <div id="bsh-hob-modal" class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl bg-white rounded-2xl shadow-2xl z-50 hidden p-6 max-h-[92vh] overflow-y-auto custom-scrollbar">
+    <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+      <div class="flex items-center gap-3">
+        <span class="p-2.5 bg-amber-500 text-white rounded-xl text-lg shadow-sm">🍳</span>
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+            Placas de Indução BSH (60 cm): Bosch Série 4 vs Série 6 vs Siemens iQ
+          </h3>
+          <p class="text-xs text-slate-500">Análise técnica detalhada dos modelos PIE61RBB5E, PIE631HC1E, PVS631HC1E, PVQ631HC1E, PIX631HC1E e Siemens EX63RHEC1E</p>
+        </div>
+      </div>
+      <button onclick="closeBshHobModal()" class="text-slate-400 hover:text-slate-600 text-xl font-bold p-1">✕</button>
+    </div>
+
+    <!-- CONTEÚDO DO MODAL -->
+    <div class="mt-5 space-y-6 text-xs text-slate-700 leading-relaxed">
+      
+      <!-- 1. TABELA COMPARATIVA GERAL -->
+      <div>
+        <h4 class="font-bold text-slate-900 text-sm mb-2 flex items-center gap-1.5">
+          <span>📊 1. Tabela Comparativa Resumida</span>
+        </h4>
+        <div class="overflow-x-auto border border-slate-200 rounded-xl shadow-sm">
+          <table class="w-full text-left border-collapse text-[11px]">
+            <thead class="bg-slate-100 text-slate-700 uppercase font-bold text-[10px] tracking-wider border-b border-slate-200">
+              <tr>
+                <th class="p-3">Modelo</th>
+                <th class="p-3">Gama / Marca</th>
+                <th class="p-3">Configuração de Zonas</th>
+                <th class="p-3">Painel Controlo</th>
+                <th class="p-3">Sensor Fritura</th>
+                <th class="p-3">Home Connect</th>
+                <th class="p-3">Preço Médio</th>
+                <th class="p-3 text-center">Lojas</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">PIE61RBB5E</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-semibold">Bosch Série 4</span></td>
+                <td class="p-3">4 Zonas Redondas Fixas (Sem flexibilidade)</td>
+                <td class="p-3">TouchSelect (+ / -)</td>
+                <td class="p-3 text-slate-400">❌ Não tem</td>
+                <td class="p-3 text-slate-400">❌ Não</td>
+                <td class="p-3 font-semibold text-emerald-700">~330€ - 390€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+PIE61RBB5E" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100 mr-1">KK</a>
+                  <a href="https://www.worten.pt/search?query=Bosch+PIE61RBB5E" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100">Worten</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">PIE631HC1E</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">Bosch Série 6</span></td>
+                <td class="p-3">4 Zonas Redondas Fixas (Sem flexibilidade)</td>
+                <td class="p-3 font-semibold text-blue-700">DirectSelect+ (Régua)</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ PerfectFry Plus</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ Sim (Wi-Fi)</td>
+                <td class="p-3 font-semibold text-slate-800">~430€ - 520€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+PIE631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100 mr-1">KK</a>
+                  <a href="https://www.worten.pt/search?query=Bosch+PIE631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100">Worten</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">PVS631HC1E</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">Bosch Série 6</span></td>
+                <td class="p-3 font-semibold text-indigo-700">1 CombiZone (Esquerda) + 2 Redondas</td>
+                <td class="p-3 font-semibold text-blue-700">DirectSelect+ (Régua)</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ PerfectFry Plus</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ Sim (Wi-Fi)</td>
+                <td class="p-3 font-semibold text-slate-800">~480€ - 580€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+PVS631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100 mr-1">KK</a>
+                  <a href="https://www.worten.pt/search?query=Bosch+PVS631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100">Worten</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">PVQ631HC1E</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">Bosch Série 6</span></td>
+                <td class="p-3 font-semibold text-indigo-700">2 CombiZones (Esq. e Dir. combináveis)</td>
+                <td class="p-3 font-semibold text-blue-700">DirectSelect</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ PerfectFry Plus</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ Sim (Wi-Fi)</td>
+                <td class="p-3 font-semibold text-slate-800">~530€ - 640€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+PVQ631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100 mr-1">KK</a>
+                  <a href="https://www.worten.pt/search?query=Bosch+PVQ631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100">Worten</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50 bg-amber-50/40">
+                <td class="p-3 font-bold text-slate-900">PIX631HC1E</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">Bosch Série 6</span></td>
+                <td class="p-3 font-bold text-amber-900">1 FlexInduction Real (Esq.) + 2 Redondas</td>
+                <td class="p-3 font-semibold text-blue-700">DirectSelect+ (Régua)</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ PerfectFry Plus</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ Sim (Wi-Fi)</td>
+                <td class="p-3 font-semibold text-amber-900">~570€ - 690€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+PIX631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100 mr-1">KK</a>
+                  <a href="https://www.worten.pt/search?query=Bosch+PIX631HC1E" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100">Worten</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50 bg-indigo-50/40">
+                <td class="p-3 font-bold text-slate-900">EX63RHEC1E</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">Siemens iQ</span></td>
+                <td class="p-3 font-bold text-indigo-900">1 flexInduction Real (Esq.) + 2 Redondas</td>
+                <td class="p-3 font-semibold text-indigo-700">touchSlider (Deslizante)</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ fryingSensor Pro</td>
+                <td class="p-3 text-emerald-700 font-semibold">✔️ Sim (Wi-Fi)</td>
+                <td class="p-3 font-semibold text-indigo-900">~590€ - 720€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.kuantokusta.pt/search?q=Siemens+EX63RHEC1E" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100 mr-1">KK</a>
+                  <a href="https://www.worten.pt/search?query=Siemens+EX63RHEC1E" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100">Worten</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2. VANTAGENS COMUNS DA SÉRIE 6 VS SÉRIE 4 -->
+      <div class="p-4 bg-indigo-50 border border-indigo-200 rounded-xl space-y-3">
+        <div class="flex items-center gap-2">
+          <span class="text-base">🚀</span>
+          <h4 class="font-bold text-indigo-950 text-sm">Todos os modelos da Série 6 têm vantagens face à Série 4?</h4>
+        </div>
+        <p class="text-indigo-900">
+          <strong>Sim, absolutamente todos!</strong> Os 4 modelos Série 6 (<strong>PIE631HC1E</strong>, <strong>PVS631HC1E</strong>, <strong>PVQ631HC1E</strong> e <strong>PIX631HC1E</strong>) partilham a mesma geração de ponta (código <strong>`HC1E`</strong>), apresentando melhorias fundamentais face ao modelo Série 4 (<strong>PIE61RBB5E</strong>):
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[11px] pt-1">
+          <div class="p-3 bg-white rounded-xl border border-indigo-100 shadow-2xs">
+            <strong class="text-indigo-950 block mb-1">1. Controlo DirectSelect / DirectSelect+</strong>
+            Régua com seleção numérica direta de 1 a 9 com apenas 1 toque. Na Série 4 é necessário clicar repetidamente em `+` e `-` para alterar a potência.
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-indigo-100 shadow-2xs">
+            <strong class="text-indigo-950 block mb-1">2. Sensor de Fritura PerfectFry Plus</strong>
+            Mede e mantém a temperatura real da frigideira em até 11 patamares (evita que o azeite se queime ou degrade e garante frituras e grelhados uniformes). A Série 4 não possui este sensor.
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-indigo-100 shadow-2xs">
+            <strong class="text-indigo-950 block mb-1">3. Conectividade Wi-Fi Home Connect (Letra "H")</strong>
+            Permite receber avisos de fim de confeção no telemóvel e ativa o <em>Smart Hood Automatic</em> (o exaustor liga-se e regula a extração sozinho conforme o vapor da placa). A Série 4 é 100% offline.
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-indigo-100 shadow-2xs">
+            <strong class="text-indigo-950 block mb-1">4. Acabamento Biselado Frontal (Letra "C")</strong>
+            Corte em bisel chanfrado na frente do vidro cerâmico, criando uma transição suave e muito mais moderna na bancada em pedra face ao corte reto simples da Série 4.
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. ENTENDER A DIFERENÇA DAS ZONAS (COMBIZONE VS FLEXINDUCTION) -->
+      <div class="space-y-3">
+        <h4 class="font-bold text-slate-900 text-sm flex items-center gap-1.5">
+          <span>🧩 2. Zonas Fixas vs CombiZone vs FlexInduction: Qual a Diferença Prática?</span>
+        </h4>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-[11px]">
+          <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-1.5">
+            <div class="font-bold text-slate-800 flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>
+              Zonas Redondas Fixas (PIE)
+            </div>
+            <p class="text-slate-600">
+              Quatro focos circulares tradicionais independentes (14,5 cm a 21 cm). Não se unem. Ideal para quem utiliza apenas tachos e panelas redondas tradicionais.
+            </p>
+            <div class="text-[10px] text-slate-500 font-semibold">Modelos: PIE61RBB5E e PIE631HC1E</div>
+          </div>
+
+          <div class="p-3 bg-blue-50 border border-blue-200 rounded-xl space-y-1.5">
+            <div class="font-bold text-blue-900 flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>
+              CombiZone (PVS e PVQ)
+            </div>
+            <p class="text-blue-800">
+              Liga duas bobinas circulares estándar com a mesma potência. Cria uma zona comprida excelente para assadeiras ou grelhadores de ferro fundido retangulares (mantém um ligeiro espaço neutro central).
+            </p>
+            <div class="text-[10px] text-blue-600 font-semibold">Modelos: PVS631HC1E (1 zona) e PVQ631HC1E (2 zonas)</div>
+          </div>
+
+          <div class="p-3 bg-amber-50 border border-amber-200 rounded-xl space-y-1.5">
+            <div class="font-bold text-amber-900 flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-600"></span>
+              FlexInduction Real (PIX e EX)
+            </div>
+            <p class="text-amber-800">
+              Tecnologia de topo: sob o vidro existem múltiplos indutores ovais/retangulares contínuos. Deteta a forma e posição de qualquer recipiente em qualquer ponto da área flexível, com calor uniforme e arrasto livre (PowerTransfer).
+            </p>
+            <div class="text-[10px] text-amber-700 font-semibold">Modelos: Bosch PIX631HC1E e Siemens EX63RHEC1E</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. BOSCH VS SIEMENS (BSH GROUP) -->
+      <div class="p-3.5 bg-slate-100 rounded-xl space-y-2 border border-slate-200">
+        <h4 class="font-bold text-slate-900 text-xs flex items-center gap-1.5">
+          <span>⚖️ 3. Bosch DirectSelect vs Siemens touchSlider</span>
+        </h4>
+        <p class="text-slate-600 text-[11px]">
+          Ambas as marcas são concebidas e produzidas pelo mesmo fabricante (Grupo BSH), garantindo a mesma fiabilidade de componentes e motores de indução. A diferença reside na interface e na harmonia de design com a cozinha:
+        </p>
+        <ul class="list-disc list-inside space-y-1 text-slate-600 text-[11px]">
+          <li><strong>Bosch (DirectSelect / DirectSelect+):</strong> Régua com os números explícitos (1 a 9). Muito intuitiva e prática para carregar de imediato na potência pretendida.</li>
+          <li><strong>Siemens (touchSlider):</strong> Barra táctil horizontal onde se desliza o dedo suavemente até à intensidade desejada. Design mais minimalista, combinando na perfeição com os fornos Siemens iQ500 / iQ700.</li>
+        </ul>
+      </div>
+
+      <!-- 5. VEREDITO & RECOMENDAÇÃO DE ESCOLHA -->
+      <div class="p-4 bg-emerald-50 border border-emerald-200 rounded-xl">
+        <h4 class="font-bold text-emerald-950 text-sm mb-1.5">💡 4. Qual Escolher para a Nova Casa?</h4>
+        <div class="space-y-1.5 text-[11px] text-emerald-900">
+          <p>• <strong>Melhor Relação Custo / Benefício Geral:</strong> A <strong>Bosch PVS631HC1E (~480€)</strong>. Oferece todas as vantagens da Série 6 (DirectSelect+, PerfectFry Plus, Wi-Fi) e a CombiZone já permite usar grelhadores compridos sem o custo acrescido da FlexInduction.</p>
+          <p>• <strong>Máxima Flexibilidade e Versatilidade Total:</strong> A <strong>Bosch PIX631HC1E (~570€)</strong> ou a <strong>Siemens EX63RHEC1E (~590€)</strong> (especialmente se optar por forno Siemens), que oferecem FlexInduction verdadeira contínua.</p>
+          <p>• <strong>Opção Económica Básica:</strong> A <strong>Bosch PIE61RBB5E (~330€)</strong> caso pretenda apenas tachos redondos normais e comandos simples.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTÕES DE FECHO / ACÇÃO -->
+    <div class="mt-6 pt-3 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span class="text-[11px] text-slate-500">Corte standard de bancada para todos os modelos: 560 mm largura × 490-500 mm profundidade</span>
+      <button onclick="closeBshHobModal()" class="w-full sm:w-auto px-5 py-2 bg-indigo-600 text-white rounded-xl text-xs font-semibold hover:bg-indigo-700 transition">
+        Fechar Comparativo
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL DE ANÁLISE COMPARATIVA DE FORNOS -->
+  <div id="oven-comparison-modal-backdrop" onclick="closeOvenComparisonModal()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden"></div>
+  <div id="oven-comparison-modal" class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl bg-white rounded-2xl shadow-2xl z-50 hidden p-6 max-h-[92vh] overflow-y-auto custom-scrollbar">
+    <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+      <div class="flex items-center gap-3">
+        <span class="p-2.5 bg-rose-500 text-white rounded-xl text-lg shadow-sm">🔥</span>
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+            Fornos de Encastrar (60 cm): Pirolíticos vs Vapor vs Hidrolíticos
+          </h3>
+          <p class="text-xs text-slate-500">Análise técnica detalhada: Bosch HBA572EB3, Samsung NV7B4550VAK, Whirlpool OMSK58RU1SB, Teka HLB 8301 BK, Bosch HQA534EB3 e AEG GU5PB41FSB</p>
+        </div>
+      </div>
+      <button onclick="closeOvenComparisonModal()" class="text-slate-400 hover:text-slate-600 text-xl font-bold p-1">✕</button>
+    </div>
+
+    <!-- CONTEÚDO DO MODAL -->
+    <div class="mt-5 space-y-6 text-xs text-slate-700 leading-relaxed">
+      
+      <!-- 1. TABELA COMPARATIVA GERAL -->
+      <div>
+        <h4 class="font-bold text-slate-900 text-sm mb-2 flex items-center gap-1.5">
+          <span>📊 1. Tabela Comparativa Resumida dos 6 Modelos</span>
+        </h4>
+        <div class="overflow-x-auto border border-slate-200 rounded-xl shadow-sm">
+          <table class="w-full text-left border-collapse text-[11px]">
+            <thead class="bg-slate-100 text-slate-700 uppercase font-bold text-[10px] tracking-wider border-b border-slate-200">
+              <tr>
+                <th class="p-3">Modelo</th>
+                <th class="p-3">Marca / Linha</th>
+                <th class="p-3">Capacidade</th>
+                <th class="p-3">Limpeza</th>
+                <th class="p-3">Destaque Tecnológico</th>
+                <th class="p-3">Eficiência</th>
+                <th class="p-3">Preço Médio</th>
+                <th class="p-3 text-center">Lojas</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <!-- Bosch HBA572EB3 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">Bosch HBA572EB3</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">Série 4</span></td>
+                <td class="p-3 font-semibold">71 Litros</td>
+                <td class="p-3 text-emerald-700 font-bold">✔️ Pirolítico + Hidro</td>
+                <td class="p-3 font-semibold text-rose-700">Função Air Fry + Ar 3D + AutoPilot 10</td>
+                <td class="p-3">Classe A+</td>
+                <td class="p-3 font-semibold text-slate-800">~450€ - 540€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/forno-bosch-hba572eb3-71-l-59-4-cm-hidro-pirolitico-preto-8601871" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+HBA572EB3" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Samsung NV7B4550VAK -->
+              <tr class="hover:bg-slate-50 bg-indigo-50/40">
+                <td class="p-3 font-bold text-slate-900">Samsung NV7B4550VAK</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">Bespoke Series 4</span></td>
+                <td class="p-3 font-bold text-indigo-900">76 L (Maior!)</td>
+                <td class="p-3 text-emerald-700 font-bold">✔️ Pirolítico + Vapor</td>
+                <td class="p-3 font-bold text-indigo-800">Dual Cook Flex (2 Fornos em 1) + Wi-Fi</td>
+                <td class="p-3">Classe A+</td>
+                <td class="p-3 font-semibold text-indigo-900">~550€ - 680€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/forno-samsung-nv7b4550vak-outlet-grade-b-76-l-59-6-cm-hidro-e-pirolitico-preto-8200963" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Samsung+NV7B4550VAK" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Whirlpool OMSK58RU1SB -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">Whirlpool OMSK58RU1SB</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-semibold">Whirlpool</span></td>
+                <td class="p-3 font-semibold">71 Litros</td>
+                <td class="p-3 text-emerald-700 font-bold">✔️ Pirolítico + Hidro</td>
+                <td class="p-3 font-semibold text-sky-700">Steam+ (Vapor Suave) + Cook3 (3 níveis)</td>
+                <td class="p-3">Classe A+</td>
+                <td class="p-3 font-semibold text-emerald-700">~380€ - 460€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/forno-whirlpool-omsk58ru1sb-71-l-59-cm-hidro-e-pirolitico-preto-7748768" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Whirlpool+OMSK58RU1SB" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Teka HLB 8301 BK -->
+              <tr class="hover:bg-slate-50 bg-amber-50/30">
+                <td class="p-3 font-bold text-slate-900">Teka HLB 8301 BK</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-semibold">Teka</span></td>
+                <td class="p-3 font-semibold">70 Litros</td>
+                <td class="p-3 text-amber-700 font-bold">⚠️ APENAS Hidrolítico</td>
+                <td class="p-3 text-slate-600">Hydroclean PRO (Sem Pirólise / Básico)</td>
+                <td class="p-3">Classe A+</td>
+                <td class="p-3 font-semibold text-emerald-700">~250€ - 310€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/forno-teka-hlb-8301-bk-70-l-59-5-cm-hidrolitico-preto-8094087" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Teka+HLB+8301+BK" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Bosch HQA534EB3 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">Bosch HQA534EB3</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">Série 4 Vapor</span></td>
+                <td class="p-3 font-semibold">71 Litros</td>
+                <td class="p-3 text-slate-600 font-semibold">EcoClean (Traseira) + Hidro</td>
+                <td class="p-3 font-bold text-sky-800">Hotair Steam (Injeção de Vapor Ativa)</td>
+                <td class="p-3">Classe A+</td>
+                <td class="p-3 font-semibold text-slate-800">~420€ - 490€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/forno-a-vapor-bosch-hqa534eb3-71-l-48-cm-hidrolitico-preto-8169008" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+HQA534EB3" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- AEG GU5PB41FSB -->
+              <tr class="hover:bg-slate-50 bg-emerald-50/40">
+                <td class="p-3 font-bold text-slate-900">AEG GU5PB41FSB</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-semibold">Série 5000</span></td>
+                <td class="p-3 font-semibold">72 Litros</td>
+                <td class="p-3 text-emerald-700 font-bold">✔️ Pirolítico Pyroluxe</td>
+                <td class="p-3 font-bold text-emerald-800">SurroundCook (Anel Térmico) + 45 Receitas</td>
+                <td class="p-3 text-emerald-700 font-bold">Classe A++ (Top)</td>
+                <td class="p-3 font-semibold text-slate-800">~490€ - 590€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/forno-aeg-gu5pb41fsb-multifuncoes-surroundcook-r-72-l-59-4-cm-pirolitico-8415247" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=AEG+GU5PB41FSB" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2. A DIFERENÇA CRUCIAL DE LIMPEZA -->
+      <div class="p-4 bg-amber-50 border border-amber-200 rounded-xl space-y-2.5">
+        <div class="flex items-center gap-2">
+          <span class="text-base">⚠️</span>
+          <h4 class="font-bold text-amber-950 text-sm">Atenção ao Tipo de Limpeza: Pirolítico vs Hidrolítico vs Catalítico</h4>
+        </div>
+        <p class="text-amber-900 leading-relaxed text-[11px]">
+          Esta é a diferença que mais afeta a qualidade de vida diária na cozinha. Nem todos os fornos deste lote se limpam sozinhos:
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-[11px] pt-1">
+          <div class="p-3 bg-white rounded-xl border border-amber-200 shadow-2xs space-y-1">
+            <strong class="text-emerald-900 block flex items-center gap-1">
+              <span>🔥 1. Fornos Pirolíticos (Recomendado)</span>
+            </strong>
+            <p class="text-slate-600">
+              Aquecem a quase <strong>500 °C</strong>. Carbonizam todas as gorduras, molhos e queimados, transformando-os em cinzas brancas. No fim, basta passar um pano húmido. Têm portas reforçadas com <strong>3 a 4 vidros</strong> (porta fria ao toque).
+            </p>
+            <div class="text-[10px] font-semibold text-emerald-700">Modelos: Bosch HBA572, Samsung NV7B4550, Whirlpool OMSK58 e AEG GU5PB41</div>
+          </div>
+
+          <div class="p-3 bg-white rounded-xl border border-amber-200 shadow-2xs space-y-1">
+            <strong class="text-amber-900 block flex items-center gap-1">
+              <span>💧 2. Forno Apenas Hidrolítico</span>
+            </strong>
+            <p class="text-slate-600">
+              Coloca-se água no fundo e o forno gera vapor a <strong>~90 °C</strong>. <strong>Não decompõe gordura queimada</strong>; apenas amolece sujidade fresca. Assados de carne continuam a exigir esfregão e produtos químicos abrasivos. Porta de apenas 2 vidros.
+            </p>
+            <div class="text-[10px] font-semibold text-amber-800">Modelo: Teka HLB 8301 BK (o mais barato, mas exige limpeza braçal)</div>
+          </div>
+
+          <div class="p-3 bg-white rounded-xl border border-amber-200 shadow-2xs space-y-1">
+            <strong class="text-blue-900 block flex items-center gap-1">
+              <span>🛡️ 3. Catalítico (EcoClean) + Hidro</span>
+            </strong>
+            <p class="text-slate-600">
+              Possui painel cerâmico especial na parede traseira que absorve e oxida gorduras automaticamente durante a cozedura. No entanto, as paredes laterais, teto e chão continuam a necessitar de limpeza manual com o apoio do vapor.
+            </p>
+            <div class="text-[10px] font-semibold text-blue-800">Modelo: Bosch HQA534EB3 (privilegiou a injeção de vapor)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. DESTAQUES TECNOLÓGICOS EXCLUSIVOS -->
+      <div class="space-y-3">
+        <h4 class="font-bold text-slate-900 text-sm flex items-center gap-1.5">
+          <span>✨ 2. Tecnologias Únicas em Destaque</span>
+        </h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[11px]">
+          
+          <!-- Samsung Dual Cook -->
+          <div class="p-3 bg-indigo-50 border border-indigo-200 rounded-xl space-y-1.5">
+            <div class="font-bold text-indigo-950 flex items-center justify-between">
+              <span class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+                Samsung Dual Cook Flex (76 L)
+              </span>
+              <span class="px-2 py-0.5 rounded bg-indigo-200 text-indigo-900 text-[10px] font-bold">Mais Versátil</span>
+            </div>
+            <p class="text-indigo-900">
+              A porta abre-se inteira ou apenas na metade superior através de uma maçaneta articulada. Com a divisória interna, permite cozinhar <strong>dois pratos em simultâneo com temperaturas e tempos independentes</strong> (ex: peixe e bolo sem mistura de cheiros). Para pratos pequenos, pode usar só a cavidade superior, poupando até 40% de energia e tempo de aquecimento.
+            </p>
+          </div>
+
+          <!-- Bosch Air Fry -->
+          <div class="p-3 bg-rose-50 border border-rose-200 rounded-xl space-y-1.5">
+            <div class="font-bold text-rose-950 flex items-center justify-between">
+              <span class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-600"></span>
+                Bosch HBA572EB3 com Air Fry
+              </span>
+              <span class="px-2 py-0.5 rounded bg-rose-200 text-rose-900 text-[10px] font-bold">Air Fry Integrada</span>
+            </div>
+            <p class="text-rose-900">
+              Inclui tabuleiro especial em grelha perfurada e fluxo de ar de convecção super rápido dedicado a <strong>fritura por ar quente (Air Fry)</strong>. Permite fazer batatas fritas, salgados e legumes crocantes em grande volume para toda a família sem sujar a bancada com uma fritadeira extra.
+            </p>
+          </div>
+
+          <!-- Assistentes de Vapor -->
+          <div class="p-3 bg-sky-50 border border-sky-200 rounded-xl space-y-1.5">
+            <div class="font-bold text-sky-950 flex items-center justify-between">
+              <span class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-sky-600"></span>
+                Vapor: Bosch Hotair Steam vs Whirlpool Steam+
+              </span>
+              <span class="px-2 py-0.5 rounded bg-sky-200 text-sky-900 text-[10px] font-bold">Vapor Suave</span>
+            </div>
+            <p class="text-sky-900">
+              O <strong>Bosch HQA534EB3</strong> tem depósito de água frontal para injeção programada de vapor (Hotair Steam), excelente para padaria e assados sumarentos. O <strong>Whirlpool OMSK58RU1SB</strong> traz o sistema Steam+ Gentle Steam associado à pirólise completa, combinando o melhor do vapor com a limpeza a 500 °C.
+            </p>
+          </div>
+
+          <!-- AEG SurroundCook -->
+          <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-xl space-y-1.5">
+            <div class="font-bold text-emerald-950 flex items-center justify-between">
+              <span class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+                AEG SurroundCook: Eficiência Classe A++
+              </span>
+              <span class="px-2 py-0.5 rounded bg-emerald-200 text-emerald-900 text-[10px] font-bold">Máxima Poupança</span>
+            </div>
+            <p class="text-emerald-900">
+              Sistema térmico com anel de resistência adicional envolvente à ventoinha, garantindo que os <strong>72 Litros</strong> de volume recebem exatamente a mesma temperatura em qualquer tabuleiro. É o único com classificação energética máxima <strong>Classe A++</strong> e 45 receitas pré-programadas de assistência.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 4. VEREDITO & RECOMENDAÇÃO DE ESCOLHA -->
+      <div class="p-4 bg-slate-100 border border-slate-300 rounded-xl space-y-2">
+        <h4 class="font-bold text-slate-900 text-xs flex items-center gap-1.5">
+          <span>🎯 3. Veredito: Qual o Melhor Forno para a sua Nova Casa?</span>
+        </h4>
+        <div class="space-y-1.5 text-[11px] text-slate-700">
+          <p>• <strong>Opção Mais Completa & Versátil:</strong> <strong>Samsung NV7B4550VAK (~580€)</strong>. O sistema Dual Cook Flex (2 cavidades independentes), capacidade colossal de 76L, pirólise, vapor e conectividade Wi-Fi tornam-no o forno mais polivalente do mercado.</p>
+          <p>• <strong>Melhor Relação Preço / Prestígio / Limpeza:</strong> <strong>Bosch HBA572EB3 (~450€)</strong>. Traz autolimpeza pirolítica completa, função Air Fry com tabuleiro incluído e a fiabilidade de engenharia do Grupo Bosch.</p>
+          <p>• <strong>Melhor Custo / Benefício com Pirólise + Vapor:</strong> <strong>Whirlpool OMSK58RU1SB (~390€)</strong>. Consegue reunir pirólise total, sistema Steam+ e guias telescópicas abaixo dos 420€.</p>
+          <p>• <strong>Para Amantes de Pastelaria e Baixo Consumo:</strong> <strong>AEG GU5PB41FSB (~520€)</strong>, campeão em uniformidade de cozedura e eficiência energética A++.</p>
+          <p>• <strong>Evitar (salvo se orçamento muito restrito):</strong> <strong>Teka HLB 8301 BK</strong>, por não ter pirólise (vai exigir limpeza manual frequente da gordura acumulada).</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTÕES DE FECHO / ACÇÃO -->
+    <div class="mt-6 pt-3 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span class="text-[11px] text-slate-500">Dimensões standard de nicho: 60 cm altura × 56 cm largura × 55 cm profundidade</span>
+      <button onclick="closeOvenComparisonModal()" class="w-full sm:w-auto px-5 py-2 bg-rose-600 text-white rounded-xl text-xs font-semibold hover:bg-rose-700 transition">
+        Fechar Comparativo
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL DE ANÁLISE COMPARATIVA DE FRIGORÍFICOS -->
+  <div id="fridge-comparison-modal-backdrop" onclick="closeFridgeComparisonModal()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden"></div>
+  <div id="fridge-comparison-modal" class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl bg-white rounded-2xl shadow-2xl z-50 hidden p-6 max-h-[92vh] overflow-y-auto custom-scrollbar">
+    <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+      <div class="flex items-center gap-3">
+        <span class="p-2.5 bg-sky-500 text-white rounded-xl text-lg shadow-sm">❄️</span>
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+            Frigoríficos Americanos & MultiPortas: Análise dos 6 Modelos
+          </h3>
+          <p class="text-xs text-slate-500">Haier HCR79F18CHMB, Samsung RF48A401EM9, Samsung RF59C70TES9, Siemens KF96DPXEA, Bosch KGP86AXB0N e LG GSLE91MBAC</p>
+        </div>
+      </div>
+      <button onclick="closeFridgeComparisonModal()" class="text-slate-400 hover:text-slate-600 text-xl font-bold p-1">✕</button>
+    </div>
+
+    <!-- CONTEÚDO DO MODAL -->
+    <div class="mt-5 space-y-6 text-xs text-slate-700 leading-relaxed">
+      
+      <!-- 1. TABELA COMPARATIVA GERAL -->
+      <div>
+        <h4 class="font-bold text-slate-900 text-sm mb-2 flex items-center gap-1.5">
+          <span>📊 1. Tabela Comparativa Resumida dos 6 Modelos</span>
+        </h4>
+        <div class="overflow-x-auto border border-slate-200 rounded-xl shadow-sm">
+          <table class="w-full text-left border-collapse text-[11px]">
+            <thead class="bg-slate-100 text-slate-700 uppercase font-bold text-[10px] tracking-wider border-b border-slate-200">
+              <tr>
+                <th class="p-3">Modelo</th>
+                <th class="p-3">Tipologia / Formato</th>
+                <th class="p-3">Dimensões (A×L×P)</th>
+                <th class="p-3">Capacidade</th>
+                <th class="p-3">Eficiência Energética</th>
+                <th class="p-3">Dispensador (Água/Gelo)</th>
+                <th class="p-3">Ruído</th>
+                <th class="p-3">Preço Worten</th>
+                <th class="p-3 text-center">Links</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <!-- Haier HCR79F18CHMB -->
+              <tr class="hover:bg-slate-50 bg-emerald-50/40">
+                <td class="p-3 font-bold text-slate-900">Haier HCR79F18CHMB</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-semibold">French Door (4 Portas)</span></td>
+                <td class="p-3">182,5 × 90,5 × 73,8 cm</td>
+                <td class="p-3 font-bold text-emerald-900">700 L (413+287)</td>
+                <td class="p-3 font-bold text-emerald-700">✔️ Classe C (238 kWh)</td>
+                <td class="p-3 text-emerald-700 font-bold">✔️ Depósito Interno (Água + Gelo Cubos e Picado)</td>
+                <td class="p-3 font-semibold">35 dB (B)</td>
+                <td class="p-3 font-bold text-slate-900">~1.799€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/frigorifico-americano-haier-fd-4-portas-hcr79f18chmb-no-frost-182-5-cm-700-l-preto-8988297" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Haier+HCR79F18CHMB" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Samsung RF48A401EM9 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">Samsung RF48A401EM9</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">French Door (4 Portas)</span></td>
+                <td class="p-3">179,3 × 83,3 × 74,0 cm</td>
+                <td class="p-3">488 L (329+159)</td>
+                <td class="p-3 text-amber-700 font-medium">Classe E (298 kWh)</td>
+                <td class="p-3 text-amber-700 font-medium">⚠️ Apenas Água na porta (Gelo manual interno)</td>
+                <td class="p-3">41 dB (C)</td>
+                <td class="p-3 font-semibold text-emerald-700">~1.199€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/frigorifico-americano-samsung-rf48a401em9-no-frost-179-3-cm-488-l-inox-7817202" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Samsung+RF48A401EM9" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Samsung RF59C70TES9 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">Samsung RF59C70TES9</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold">French Door (4 Portas)</span></td>
+                <td class="p-3">177,9 × 91,2 × 72,3 cm</td>
+                <td class="p-3 font-semibold">649 L (390+259)</td>
+                <td class="p-3 text-amber-700 font-medium">Classe E (362 kWh)</td>
+                <td class="p-3 text-slate-500">❌ Sem dispensador (Portas Lisas / Gelo manual)</td>
+                <td class="p-3">36 dB (C)</td>
+                <td class="p-3 font-semibold">~1.505€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/frigorifico-americano-samsung-rf59c70tes9-no-frost-178-cm-649-l-inox-8379730" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Samsung+RF59C70TES9" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Siemens KF96DPXEA -->
+              <tr class="hover:bg-slate-50 bg-slate-50">
+                <td class="p-3 font-bold text-slate-900">Siemens KF96DPXEA</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">French Door MultiDoor</span></td>
+                <td class="p-3">183,0 × 90,5 × 73,1 cm</td>
+                <td class="p-3">574 L (375+199)</td>
+                <td class="p-3 text-amber-700 font-medium">Classe E (327 kWh)</td>
+                <td class="p-3 text-rose-700 font-bold">⚠️ Requer Canalização Fixa (Água + Gelo 5kg/dia)</td>
+                <td class="p-3">39 dB (C)</td>
+                <td class="p-3 font-semibold">~1.839€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/frigorifico-americano-siemens-kf96dpxea-no-frost-183-cm-574-l-inox-8389026" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Siemens+KF96DPXEA" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- Bosch KGP86AXB0N -->
+              <tr class="hover:bg-slate-50 bg-amber-50/30">
+                <td class="p-3 font-bold text-slate-900">Bosch KGP86AXB0N</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-200 text-slate-800 font-semibold">Combinado XXL (2 Portas)</span></td>
+                <td class="p-3 font-medium text-rose-800">186,0 × 86,0 × 81,0 cm (P: 81cm!)</td>
+                <td class="p-3 font-semibold">621 L (419+202)</td>
+                <td class="p-3 font-bold text-emerald-800">⭐ Classe B (172 kWh)</td>
+                <td class="p-3 text-slate-500">❌ Sem dispensador de água ou gelo</td>
+                <td class="p-3 font-semibold">35 dB (B)</td>
+                <td class="p-3 font-semibold">~1.902€</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/frigorifico-combinado-bosch-kgp86axb0n-no-frost-186-cm-631-l-preto-8642814" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=Bosch+KGP86AXB0N" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+              <!-- LG GSLE91MBAC -->
+              <tr class="hover:bg-slate-50 bg-sky-50/40">
+                <td class="p-3 font-bold text-slate-900">LG GSLE91MBAC</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-sky-100 text-sky-800 font-semibold">Side-by-Side (2 Portas verticais)</span></td>
+                <td class="p-3">179,0 × 91,3 × 73,5 cm</td>
+                <td class="p-3 font-semibold">628 L (407+221)</td>
+                <td class="p-3 font-bold text-emerald-700">✔️ Classe C (224 kWh)</td>
+                <td class="p-3 text-emerald-700 font-bold">✔️ Depósito 4,3L (Água + Gelo Cubos/Picado) + UVnano</td>
+                <td class="p-3 font-bold text-sky-800">34 dB (B) - Mais silencioso!</td>
+                <td class="p-3 font-semibold text-sky-900">~1.611€ (Outlet ~1.100€)</td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.worten.pt/produtos/frigorifico-americano-lg-gsle91mbac-uvnano-doorcooling-outlet-grade-b-no-frost-179-cm-628-l-cinzento-9009951" target="_blank" class="px-2 py-0.5 rounded bg-red-50 text-red-700 font-bold hover:bg-red-100 mr-1">Worten</a>
+                  <a href="https://www.kuantokusta.pt/search?q=LG+GSLE91MBAC" target="_blank" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold hover:bg-indigo-100">KK</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2. CHECKLIST DE CRITÉRIOS DO PROJETO -->
+      <div>
+        <h4 class="font-bold text-slate-900 text-sm mb-2 flex items-center gap-1.5">
+          <span>🎯 2. Avaliação Rigorosa face aos Critérios Definidos</span>
+        </h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[11px]">
+          <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 space-y-1">
+            <span class="font-bold text-emerald-900 flex items-center gap-1.5">
+              <span>🏆 1. Haier HCR79F18CHMB</span>
+              <span class="px-1.5 py-0.2 bg-emerald-600 text-white rounded text-[10px]">100% Compatível</span>
+            </span>
+            <p>• <strong>Classe Energética:</strong> Classe C (Cumpre com 238 kWh/ano).</p>
+            <p>• <strong>Capacidade:</strong> 700 L (> 420 L).</p>
+            <p>• <strong>Dispensador:</strong> Água fresca, cubos de gelo e gelo picado com <strong>depósito interior</strong> (sem canalização).</p>
+            <p>• <strong>Formato & Dimensões:</strong> French Door 4 portas (frigorífico em cima com 2 portas), 182,5 cm altura (< 200 cm), 90,5 cm largura (> 75 cm).</p>
+            <p>• <strong>Cor:</strong> Preto Mate (*Matt Black*).</p>
+          </div>
+
+          <div class="p-3 rounded-xl bg-sky-50 border border-sky-200 space-y-1">
+            <span class="font-bold text-sky-900 flex items-center gap-1.5">
+              <span>🥈 2. LG GSLE91MBAC</span>
+              <span class="px-1.5 py-0.2 bg-sky-600 text-white rounded text-[10px]">Altamente Compatível (Side-by-Side)</span>
+            </span>
+            <p>• <strong>Classe Energética:</strong> Classe C (Cumpre com 224 kWh/ano).</p>
+            <p>• <strong>Capacidade:</strong> 628 L (> 420 L) e ruído recorde de 34 dB.</p>
+            <p>• <strong>Dispensador:</strong> Água e gelo completo com <strong>depósito de 4,3L</strong> e UVnano.</p>
+            <p>• <strong>Formato:</strong> Side-by-Side vertical (largura 91,3 cm > 75 cm). Não é French Door de frigorífico superior, mas cumpre a largura.</p>
+            <p>• <strong>Cor:</strong> Cinzento Inox (Prime Silver).</p>
+          </div>
+
+          <div class="p-3 rounded-xl bg-amber-50 border border-amber-200 space-y-1">
+            <span class="font-bold text-amber-900 flex items-center gap-1.5">
+              <span>⚠️ 3. Siemens KF96DPXEA (iQ700)</span>
+              <span class="px-1.5 py-0.2 bg-amber-600 text-white rounded text-[10px]">Incompatível no Abastecimento</span>
+            </span>
+            <p>• <strong>Canalização Obrigatória:</strong> <strong>Não tem depósito</strong>. Exige canalização de água na parede.</p>
+            <p>• <strong>Classe Energética:</strong> Classe E (327 kWh/ano - não atinge Classe C).</p>
+            <p>• <strong>Destaque:</strong> Acabamento Black Inox soberbo e gavetas hyperFresh <0ºC>.</p>
+          </div>
+
+          <div class="p-3 rounded-xl bg-amber-50 border border-amber-200 space-y-1">
+            <span class="font-bold text-amber-900 flex items-center gap-1.5">
+              <span>⚠️ 4. Bosch KGP86AXB0N (Série 8)</span>
+              <span class="px-1.5 py-0.2 bg-amber-600 text-white rounded text-[10px]">Sem Dispensador / Profundo</span>
+            </span>
+            <p>• <strong>Classe Energética:</strong> <strong>Classe B (172 kWh/ano)</strong> — o mais eficiente do mercado.</p>
+            <p>• <strong>Dispensador:</strong> <strong>Não tem dispensador</strong> de água nem de gelo.</p>
+            <p>• <strong>Dimensões:</strong> Profundidade de 81 cm (sobressai 21 cm face a bancadas de 60 cm).</p>
+          </div>
+
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+            <span class="font-bold text-slate-800">5. Samsung RF48A401EM9</span>
+            <p>• <strong>Dispensador de Gelo:</strong> Não tem gelo pela porta (apenas água no exterior e gelo manual no congelador).</p>
+            <p>• <strong>Classe:</strong> Classe E (298 kWh/ano). Vantagem: Formato mais estreito (83,3 cm) e económico (~1.199€).</p>
+          </div>
+
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+            <span class="font-bold text-slate-800">6. Samsung RF59C70TES9</span>
+            <p>• <strong>Dispensador:</strong> Não tem dispensador exterior (portas lisas e limpas).</p>
+            <p>• <strong>Classe:</strong> Classe E (362 kWh/ano). Vantagem: Volume enorme de 649L e estética minimalista.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. VEREDITO E RECOMENDAÇÃO -->
+      <div class="p-4 rounded-xl bg-slate-900 text-white space-y-3 shadow-md">
+        <h4 class="font-bold text-indigo-300 text-sm flex items-center gap-2">
+          <span>💡 Veredito Final para a Nova Casa</span>
+        </h4>
+        <div class="space-y-2 text-xs text-slate-200 leading-relaxed">
+          <p>
+            🥇 <strong>A Escolha Perfeita (Cumpre 100% dos requisitos):</strong> <strong>Haier HCR79F18CHMB (~1.799€)</strong>.<br>
+            É o único modelo que junta o formato <strong>French Door de 4 portas com frigorífico na parte superior</strong>, acabamento <strong>Preto Mate</strong>, dispensador de <strong>água + cubos de gelo + gelo picado alimentado por depósito interior (sem canalização)</strong> e a raríssima <strong>Classe C de eficiência energética</strong> (consumo de apenas 238 kWh/ano para 700L de volume!).
+          </p>
+          <p>
+            🥈 <strong>A Melhor Alternativa Side-by-Side:</strong> <strong>LG GSLE91MBAC (~1.611€ / Outlet Grade B ~1.100€)</strong>.<br>
+            Se aceitar o formato americano tradicional Side-by-Side (duas portas verticais, com largura de 91,3 cm), o LG oferece Classe C (224 kWh/ano), dispensador com depósito de 4,3L, proteção antibacteriana UVnano e o funcionamento mais silencioso do mercado (34 dB).
+          </p>
+          <p>
+            ⚠️ <strong>Atenção Crucial aos Restantes Modelos:</strong><br>
+            • O <strong>Siemens KF96DPXEA</strong> é um equipamento topo de gama deslumbrante em Black Inox, mas <strong>requer ligação direta à canalização</strong> de água na parede.<br>
+            • O <strong>Bosch KGP86AXB0N</strong> atinge a fantástica <strong>Classe B</strong> com apenas 172 kWh/ano, mas é um combinado de 2 portas clássico <strong>sem qualquer dispensador</strong> e com profundidade elevada de 81 cm.<br>
+            • Os <strong>Samsung RF48 e RF59</strong> situam-se na <strong>Classe E</strong>, não oferecendo dispensador de gelo exterior.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MODAL DE ANÁLISE COMPARATIVA DE TELEVISÕES OLED 2026 -->
+  <div id="oled-comparison-modal-backdrop" onclick="closeOledComparisonModal()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden"></div>
+  <div id="oled-comparison-modal" class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-5xl bg-white rounded-2xl shadow-2xl z-50 hidden p-6 max-h-[92vh] overflow-y-auto custom-scrollbar">
+    <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+      <div class="flex items-center gap-3">
+        <span class="p-2.5 bg-violet-600 text-white rounded-xl text-lg shadow-sm">📺</span>
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+            Televisões OLED 65": Comparativo Detalhado (Gama 2026)
+            <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-violet-100 text-violet-800">Dossiê Técnico</span>
+          </h3>
+          <p class="text-xs text-slate-500">LG OLED65B65LA, LG OLED65C64LA, LG OLED65G64LW, Samsung S83H e Samsung S85F | Avaliação Especial para Sala Ampla (34 m²)</p>
+        </div>
+      </div>
+      <button onclick="closeOledComparisonModal()" class="text-slate-400 hover:text-slate-600 text-xl font-bold p-1">✕</button>
+    </div>
+
+    <!-- CONTEÚDO DO MODAL -->
+    <div class="mt-5 space-y-6 text-xs text-slate-700 leading-relaxed">
+      
+      <!-- 1. TABELA COMPARATIVA GERAL -->
+      <div>
+        <h4 class="font-bold text-slate-900 text-sm mb-2 flex items-center gap-1.5">
+          <span>📊 1. Matriz Comparativa Resumida dos 5 Modelos</span>
+        </h4>
+        <div class="overflow-x-auto border border-slate-200 rounded-xl shadow-sm">
+          <table class="w-full text-left border-collapse text-[11px]">
+            <thead class="bg-slate-100 text-slate-700 uppercase font-bold text-[10px] tracking-wider border-b border-slate-200">
+              <tr>
+                <th class="p-3">Modelo</th>
+                <th class="p-3">Painel / Tecnologia</th>
+                <th class="p-3">Processador IA</th>
+                <th class="p-3">Taxa / VRR</th>
+                <th class="p-3">Tratamento Anti-Reflexo</th>
+                <th class="p-3">HDR & Áudio</th>
+                <th class="p-3">Sistema & Suporte</th>
+                <th class="p-3">Preço Médio</th>
+                <th class="p-3">Vs Orçamento (1.600€)</th>
+                <th class="p-3 text-center">Amazon.es</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <!-- LG B65LA -->
+              <tr class="hover:bg-slate-50 bg-violet-50/30">
+                <td class="p-3 font-bold text-slate-900">LG OLED65B65LA</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-violet-100 text-violet-800 font-semibold">OLED 4K Puro</span></td>
+                <td class="p-3 font-medium">α8 AI Gen3</td>
+                <td class="p-3 font-semibold">120Hz VRR</td>
+                <td class="p-3 text-emerald-700 font-bold">No Glare 98.3%</td>
+                <td class="p-3 font-semibold text-indigo-700">Dolby Vision + Atmos</td>
+                <td class="p-3">webOS 26 (Updates até 2030)</td>
+                <td class="p-3 font-bold text-slate-900">~1.350€</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold">✔️ -250€ Sobram</span></td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.amazon.es/-/en/LG-OLED65B65LA-Processor-Vision-Assistant/dp/B0GYPYSKH1" target="_blank" class="px-2.5 py-1 rounded bg-amber-500 text-white font-bold hover:bg-amber-600 transition shadow-xs">Amazon</a>
+                </td>
+              </tr>
+              <!-- LG C64LA -->
+              <tr class="hover:bg-slate-50 bg-indigo-50/40">
+                <td class="p-3 font-bold text-slate-900">LG OLED65C64LA</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">OLED evo Brightness Booster</span></td>
+                <td class="p-3 font-bold text-indigo-700">α11 AI Gen3 (Topo)</td>
+                <td class="p-3 font-bold text-indigo-900">165Hz VRR</td>
+                <td class="p-3 text-emerald-700 font-bold">No Glare 98.9%</td>
+                <td class="p-3 font-semibold text-indigo-700">Dolby Vision + Atmos</td>
+                <td class="p-3">webOS 26 (Updates até 2030)</td>
+                <td class="p-3 font-bold text-slate-900">~1.690€</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-bold">⚡ +90€ (No Limite)</span></td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.amazon.es/-/en/LG-OLED65C64LA-Smart-Glare-98-9/dp/B0GYPPV3G2" target="_blank" class="px-2.5 py-1 rounded bg-amber-500 text-white font-bold hover:bg-amber-600 transition shadow-xs">Amazon</a>
+                </td>
+              </tr>
+              <!-- Samsung S83H -->
+              <tr class="hover:bg-slate-50 bg-sky-50/30">
+                <td class="p-3 font-bold text-slate-900">Samsung OLED S83H</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-sky-100 text-sky-800 font-semibold">OLED HDR Pantone</span></td>
+                <td class="p-3 font-medium">Vision AI NQ4 Gen2</td>
+                <td class="p-3 font-semibold">120Hz/144Hz VRR</td>
+                <td class="p-3 text-emerald-700 font-bold">Glare-Free Display</td>
+                <td class="p-3 text-amber-700 font-medium">HDR10+ (Sem Dolby Vision)</td>
+                <td class="p-3">Tizen OS + Gaming Hub</td>
+                <td class="p-3 font-bold text-slate-900">~1.269€</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold">✔️ -330€ Sobram</span></td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.amazon.es/-/en/Samsung-OLED-TV-S83H-Smart/dp/B0GL2KFQP6" target="_blank" class="px-2.5 py-1 rounded bg-amber-500 text-white font-bold hover:bg-amber-600 transition shadow-xs">Amazon</a>
+                </td>
+              </tr>
+              <!-- LG G64LW -->
+              <tr class="hover:bg-slate-50 bg-purple-50/20">
+                <td class="p-3 font-bold text-slate-900">LG OLED65G64LW</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 font-semibold">OLED evo Gallery MLA</span></td>
+                <td class="p-3 font-bold text-purple-700">α11 AI Gen3 (Topo)</td>
+                <td class="p-3 font-bold text-purple-900">165Hz VRR</td>
+                <td class="p-3 text-purple-800 font-bold">Reflection Free Premium</td>
+                <td class="p-3 font-semibold text-indigo-700">Dolby Vision + Atmos</td>
+                <td class="p-3">webOS 26 (Garantia Painel 5 Anos)</td>
+                <td class="p-3 font-bold text-slate-900">~2.240€</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-bold">💎 +640€ (Flagship)</span></td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.amazon.es/-/en/LG-OLED65G64LW-Processor-Reflection-Premium/dp/B0GYPYSKGW" target="_blank" class="px-2.5 py-1 rounded bg-amber-500 text-white font-bold hover:bg-amber-600 transition shadow-xs">Amazon</a>
+                </td>
+              </tr>
+              <!-- Samsung S85F -->
+              <tr class="hover:bg-slate-50 bg-emerald-50/30">
+                <td class="p-3 font-bold text-slate-900">Samsung OLED S85F</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-semibold">OLED 4K Pantone</span></td>
+                <td class="p-3 font-medium">Vision AI Processor</td>
+                <td class="p-3 font-semibold">120Hz VRR</td>
+                <td class="p-3 font-medium">Anti-Reflection Standard</td>
+                <td class="p-3 text-amber-700 font-medium">HDR10+ (Sem Dolby Vision)</td>
+                <td class="p-3">Tizen OS + Samsung TV Plus</td>
+                <td class="p-3 font-bold text-emerald-700">~1.090€</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold">💰 -510€ (Poupança Máxima)</span></td>
+                <td class="p-3 text-center whitespace-nowrap">
+                  <a href="https://www.amazon.es/-/en/Samsung-Vision-Colors-Certified-Pantone/dp/B0F2FNVQ73" target="_blank" class="px-2.5 py-1 rounded bg-amber-500 text-white font-bold hover:bg-amber-600 transition shadow-xs">Amazon</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2. ANÁLISE DETALHADA MODELO A MODELO -->
+      <div class="space-y-4">
+        <h4 class="font-bold text-slate-900 text-sm flex items-center gap-1.5">
+          <span>🔍 2. Análise Detalhada dos 5 Modelos</span>
+        </h4>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Card LG B65LA -->
+          <div class="p-4 rounded-xl border border-violet-200 bg-violet-50/20 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-slate-900 text-xs">LG OLED65B65LA (2026)</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-violet-100 text-violet-800">Melhor Equilíbrio até 1.600€</span>
+            </div>
+            <p class="text-[11px] text-slate-600">
+              • <strong>Preço Médio:</strong> ~1.350€ (PVP original ~1.999€, poupa ~250€ do orçamento).<br>
+              • <strong>Painel & Brilho:</strong> 33 milhões de pontos de luz auto-emissores com subpixel branco. Tratamento <em>No Glare 98.3%</em> que dissipa eficazmente luz natural da sala.<br>
+              • <strong>Processamento:</strong> α8 AI Gen3 com aceleração inteligente e integração Gemini. Suporta <strong>Dolby Vision</strong> e <strong>Dolby Atmos</strong> nativos.<br>
+              • <strong>Longevidade:</strong> Programa <em>webOS Re:New</em> com 5 atualizações garantidas de sistema até 2030 e 7 camadas de segurança <em>LG Shield</em>.<br>
+              • <strong>Jogos:</strong> 120Hz VRR, 0.1ms, G-Sync, AMD FreeSync Premium e comando Magic Remote com ponteiro sem fios.
+            </p>
+          </div>
+
+          <!-- Card LG C64LA -->
+          <div class="p-4 rounded-xl border border-indigo-200 bg-indigo-50/20 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-slate-900 text-xs">LG OLED65C64LA (2026)</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-100 text-indigo-800">O Salto Tecnológico (165Hz & α11)</span>
+            </div>
+            <p class="text-[11px] text-slate-600">
+              • <strong>Preço Médio:</strong> ~1.690€ (em campanhas Amazon/promo desce para ~1.550€ - 1.620€).<br>
+              • <strong>Processador Topo de Gama α11 AI Gen3:</strong> Pela primeira vez na história da LG, o processador mais potente da marca (anteriormente exclusivo da caríssima série Gallery G) passa a equipar a série C.<br>
+              • <strong>Fluidez Extrema:</strong> Salto histórico para <strong>165Hz VRR</strong>, superando qualquer outra TV concorrente em jogos de PC e consolas.<br>
+              • <strong>Brilho & Reflexos:</strong> Painel <em>OLED evo</em> com <em>Brightness Booster</em> e tecnologia <em>No Glare 98.9%</em> (elimina quase a totalidade dos reflexos da varanda).
+            </p>
+          </div>
+
+          <!-- Card Samsung S83H -->
+          <div class="p-4 rounded-xl border border-sky-200 bg-sky-50/20 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-slate-900 text-xs">Samsung OLED TV S83H 65" (2026)</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-sky-100 text-sky-800">Ecrã Glare-Free & Gaming Pack</span>
+            </div>
+            <p class="text-[11px] text-slate-600">
+              • <strong>Preço Médio:</strong> ~1.269€ (com campanhas de cashback/promoção pode atingir ~1.150€).<br>
+              • <strong>Ecrã Glare-Free Revolucionário:</strong> Tratamento mate/semi-mate avançado que absorve a luz solar lateral da sala sem reflexos espelhados.<br>
+              • <strong>IA & Cores:</strong> Processador <em>Vision AI Companion</em> com cores 100% certificadas Pantone.<br>
+              • <strong>Samsung Gaming Hub:</strong> Permite jogar jogos Xbox Game Pass na nuvem diretamente com um comando bluetooth, sem necessitar de consola física.<br>
+              • <strong>Atenção:</strong> Como qualquer Samsung, não suporta Dolby Vision (utiliza HDR10 e HDR10+).
+            </p>
+          </div>
+
+          <!-- Card LG G64LW -->
+          <div class="p-4 rounded-xl border border-purple-200 bg-purple-50/20 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-slate-900 text-xs">LG OLED65G64LW Gallery (2026)</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-purple-100 text-purple-800">O Expoente Máximo Sem Limite de Orçamento</span>
+            </div>
+            <p class="text-[11px] text-slate-600">
+              • <strong>Preço Médio:</strong> ~2.240€ (ultrapassa o orçamento de 1.600€ em cerca de 640€).<br>
+              • <strong>Tecnologia MLA (Micro Lens Array):</strong> O painel OLED mais luminoso do mundo com dissipador de grafeno integrado e <em>Brightness Booster Max</em>.<br>
+              • <strong>Gallery Design em Dark Grey Titan:</strong> Desenvolvida para ficar totalmente encostada à parede como uma tela artística, sem folgas.<br>
+              • <strong>Garantia de 5 Anos:</strong> Cobertura total de fábrica no painel contra qualquer retenção ou burn-in.<br>
+              • <strong>165Hz VRR & α11 AI Gen3:</strong> Desempenho e calibração de nível de estúdio cinematográfico.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card Samsung S85F -->
+        <div class="p-4 rounded-xl border border-emerald-200 bg-emerald-50/20 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-slate-900 text-xs">Samsung TV 65 Inch OLED S85F 4K</span>
+            <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-800">O Destruidor de Preços OLED</span>
+          </div>
+          <p class="text-[11px] text-slate-600">
+            • <strong>Preço Médio:</strong> ~1.090€ (em grandes promoções já surgiu a 999€!).<br>
+            • <strong>A Estratégia de Poupança Inteligente:</strong> Ao custar apenas ~1.090€, sobram mais de **500€ do seu teto de 1.600€**. Esse montante permite adquirir uma barra de som topo de gama Dolby Atmos (ex: Samsung Q-Series com subwoofer sem fios), preenchendo a acústica dos 34 m² da sala.<br>
+            • <strong>Especificações:</strong> 120Hz VRR, Vision AI, cores certificadas PANTONE e serviço Samsung TV Plus com centenas de canais grátis.<br>
+            • <strong>Ponto fraco:</strong> Filtro anti-reflexos mais convencional face ao Glare-Free da S83H e ausência de Dolby Vision.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3. CONFRONTO DIRETO POR CENÁRIO NA SALA SOLARIS -->
+      <div>
+        <h4 class="font-bold text-slate-900 text-sm mb-2 flex items-center gap-1.5">
+          <span>⚖️ 3. Confronto Direto nos Fatores Críticos da Sua Sala (34 m² / Sul)</span>
+        </h4>
+        <div class="space-y-2.5 bg-slate-50 p-4 rounded-xl border border-slate-200 text-[11px]">
+          <div>
+            <strong class="text-slate-900">1. Luminosidade e Reflexos da Varanda (Fachada Sul/Poente):</strong>
+            <p class="text-slate-600 mt-0.5">
+              A <strong>Samsung S83H (Glare-Free)</strong> e a <strong>LG C64LA (No Glare 98.9%)</strong> são as mais preparadas para anular reflexos de janelas durante o dia. A <strong>LG G64LW</strong> é a mais brilhante graças à matriz MLA.
+            </p>
+          </div>
+          <div>
+            <strong class="text-slate-900">2. Cinema e Streaming (Netflix, Disney+, Apple TV+, Prime Video):</strong>
+            <p class="text-slate-600 mt-0.5">
+              A <strong>LG B65LA e LG C64LA vencem de forma categórica</strong> por incluírem <strong>Dolby Vision</strong>. Como os principais estúdios de Hollywood masterizam em Dolby Vision, as Samsung (limitadas a HDR10+) não conseguem fazer ajuste dinâmico cena-a-cena nestas plataformas.
+            </p>
+          </div>
+          <div>
+            <strong class="text-slate-900">3. Gaming, Consolas e Fluidez:</strong>
+            <p class="text-slate-600 mt-0.5">
+              A <strong>LG C64LA e G64LW</strong> batem o recorde do mercado com <strong>165Hz VRR</strong> e 4 portas HDMI 2.1 a 48Gbps. Por outro lado, para quem não tem consola e quer jogar imediatamente, o <strong>Samsung Gaming Hub (S83H/S85F)</strong> oferece Xbox Cloud Gaming direto na TV.
+            </p>
+          </div>
+          <div>
+            <strong class="text-slate-900">4. Suporte de Software a Longo Prazo:</strong>
+            <p class="text-slate-600 mt-0.5">
+              A LG compromete-se contratualmente com <strong>5 anos de renovações do webOS (até 2030)</strong> no programa <em>Re:New</em>, mantendo a TV sempre com as funcionalidades mais recentes.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. RECOMENDAÇÃO FINAL E VEREDICTO DE COMPRA -->
+      <div class="p-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-700 text-white space-y-2">
+        <h4 class="font-bold text-sm flex items-center gap-2">
+          <span>🏆 Veredicto de Compra para o Seu Orçamento (1.600 €)</span>
+        </h4>
+        <div class="text-[11px] space-y-1.5 leading-relaxed text-violet-100">
+          <p>• <strong>A Melhor Escolha Global (Dentro do Orçamento):</strong> <strong>LG OLED65B65LA (~1.350€)</strong>. Respeita o teto de 1.600€ com folga de 250€, traz Dolby Vision para cinema de topo, 98.3% sem reflexos, 4x HDMI 2.1 e webOS atualizado até 2030.</p>
+          <p>• <strong>O Melhor Salto se Puder Esticar ~90€ a 100€:</strong> <strong>LG OLED65C64LA (~1.650€ - 1.690€)</strong>. O processador topo de gama <strong>α11 AI Gen3</strong>, o painel OLED evo mais luminoso e a taxa inédita de <strong>165Hz VRR</strong> fazem dela a melhor TV do mercado na sua categoria.</p>
+          <p>• <strong>Se a Prioridade Absoluta For Eliminar Reflexos da Varanda:</strong> <strong>Samsung OLED S83H (~1.269€)</strong> pelo incrível ecrã Glare-Free Display.</p>
+          <p>• <strong>A Estratégia Mais Inteligente para a Sala Ampla (TV + Sistema de Som):</strong> <strong>Samsung OLED S85F (~1.090€)</strong> + <strong>Soundbar Dolby Atmos Dedicada (~500€)</strong>. Numa sala de 34 m², o ganho acústico compensa largamente qualquer ligeira diferença de painel.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTÕES DE FECHO / ACÇÃO -->
+    <div class="mt-6 pt-3 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span class="text-[11px] text-slate-500">Modelos de 2026 analisados a partir dos links oficiais Amazon.es | Compatíveis com suporte VESA standard</span>
+      <button onclick="closeOledComparisonModal()" class="w-full sm:w-auto px-5 py-2 bg-violet-600 text-white rounded-xl text-xs font-semibold hover:bg-violet-700 transition">
+        Fechar Comparativo
+      </button>
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-white border-t border-slate-200 py-6 mt-12 text-center text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>Guia Interativo de Eletrodomésticos para a Nova Casa. Imagens oficiais de produto e comparador de preços em Portugal via KuantoKusta, Worten, Amazon.es e retalho especializado.</p>
+    </div>
+  </footer>
+
+  <!-- DADOS DOS 25 PRODUTOS & LÓGICA JAVASCRIPT -->
+  <script>
+    const PRODUCTS = [
+      // TELEVISÕES (12 modelos - Gama 2026 e Referências de Mercado)
+      {
+        id: 'tv-lg-oled-b65',
+        category: 'tv',
+        tier: 'qp',
+        tierLabel: 'OLED AI 2026 / Q-P',
+        badgeClass: 'badge-q-p',
+        title: 'LG OLED65B65LA 4K No Glare 98.3% (2026) 65"',
+        subtitle: 'OLED AI 120Hz | Processador α8 AI Gen3 | WebOS 26',
+        image: 'imagens_eletrodomesticos/tv-lg-oled-b6.jpg',
+        priceRange: '1.250€ - 1.450€',
+        priceAvg: 1350,
+        energy: 'Classe F',
+        specs: [
+          'Tratamento Anti-glare Pro que reduz 98.3% dos reflexos de luz natural',
+          'Processador α8 AI Gen3 com aceleração inteligente e integração Gemini',
+          '33 milhões de pontos auto-emissores com preto absoluto e contraste infinito',
+          'webOS 26 com 5 anos de renovações garantidas até 2030 e proteção LG Shield',
+          '120Hz VRR com G-Sync, AMD FreeSync Premium e comando Magic Remote incluído'
+        ],
+        why: 'O melhor equilíbrio de preço até 1.600€: Dolby Vision para cinema, 4x HDMI 2.1 e sistema garantido até 2030.',
+        links: {
+          amazon: 'https://www.amazon.es/-/en/LG-OLED65B65LA-Processor-Vision-Assistant/dp/B0GYPYSKH1',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('LG OLED65B65LA'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('LG OLED 65 B6')
+        }
+      },
+      {
+        id: 'tv-lg-oled-c64',
+        category: 'tv',
+        tier: 'top',
+        tierLabel: 'OLED evo 165Hz / α11',
+        badgeClass: 'badge-top',
+        title: 'LG OLED65C64LA OLED evo No Glare 98.9% (2026) 65"',
+        subtitle: 'OLED evo 165Hz | Processador Topo α11 AI Gen3 | WebOS 26',
+        image: 'imagens_eletrodomesticos/tv-lg-oled-c6.jpg',
+        priceRange: '1.590€ - 1.790€',
+        priceAvg: 1690,
+        energy: 'Classe F',
+        specs: [
+          'Processador de topo α11 AI Gen3 (anteriormente exclusivo da série Gallery G)',
+          'Painel OLED evo com Brightness Booster e No Glare Pro 98.9%',
+          'Taxa de atualização de 165Hz VRR: o novo recorde de fluidez para consolas e PC gaming',
+          'Dolby Vision e Dolby Atmos com calibração acústica AI e som virtual 9.1.2',
+          '4 portas HDMI 2.1 completas a 48 Gbps e 5 anos de suporte webOS até 2030'
+        ],
+        why: 'O salto qualitativo supremo: herda o chip α11 topo de gama e eleva o refresh rate para 165Hz.',
+        links: {
+          amazon: 'https://www.amazon.es/-/en/LG-OLED65C64LA-Smart-Glare-98-9/dp/B0GYPPV3G2',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('LG OLED65C64LA'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('LG OLED 65 C6')
+        }
+      },
+      {
+        id: 'tv-samsung-s83h',
+        category: 'tv',
+        tier: 'qp',
+        tierLabel: 'Glare-Free / Gaming Top',
+        badgeClass: 'badge-q-p',
+        title: 'Samsung OLED TV S83H Glare-Free (2026) 65"',
+        subtitle: 'OLED 4K 144Hz | Vision AI Companion | Glare-Free Display',
+        image: 'imagens_eletrodomesticos/tv-samsung-s83h.jpg',
+        priceRange: '1.150€ - 1.350€',
+        priceAvg: 1250,
+        energy: 'Classe F',
+        specs: [
+          'Ecrã Glare-Free Display com acabamento mate que absorve e dispersa a luz solar direta',
+          'Processador Vision AI Companion com calibração de cor certificada por Pantone',
+          'Ultimate Gaming Pack com 144Hz VRR e comando SolarCell ecológico sem pilhas',
+          'Samsung Gaming Hub integrado: jogue Xbox Cloud Gaming diretamente sem consola',
+          'Design minimalista ultrafino LaserSlim de grande impacto visual na parede'
+        ],
+        why: 'Insuperável no controlo de reflexos da varanda poente da sala e fantástica para jogos na nuvem.',
+        links: {
+          amazon: 'https://www.amazon.es/-/en/Samsung-OLED-TV-S83H-Smart/dp/B0GL2KFQP6',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung 65 S83H OLED'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Samsung 65 S83H')
+        }
+      },
+      {
+        id: 'tv-lg-oled-g64',
+        category: 'tv',
+        tier: 'top',
+        tierLabel: 'Gallery MLA / Flagship',
+        badgeClass: 'badge-top',
+        title: 'LG OLED65G64LW Gallery Edition MLA (2026) 65"',
+        subtitle: 'OLED evo Gallery 165Hz | α11 AI Gen3 | Reflection Free',
+        image: 'imagens_eletrodomesticos/tv-lg-oled-g6.jpg',
+        priceRange: '2.090€ - 2.390€',
+        priceAvg: 2240,
+        energy: 'Classe F',
+        specs: [
+          'Tecnologia MLA (Micro Lens Array) com Brightness Booster Max e dissipador térmico',
+          'Reflection Free Premium: o tratamento anti-reflexo mais avançado da marca',
+          'Design Gallery ultrafino em Dark Grey Titan desenhado para encastrar rente à parede',
+          'Processador topo α11 AI Gen3 com taxa de 165Hz VRR e calibração profissional',
+          'Garantia oficial de 5 anos no painel OLED incluída diretamente de fábrica'
+        ],
+        why: 'A opção definitiva sem teto de custo: painel MLA de máximo brilho mundial e 5 anos de garantia.',
+        links: {
+          amazon: 'https://www.amazon.es/-/en/LG-OLED65G64LW-Processor-Reflection-Premium/dp/B0GYPYSKGW',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('LG OLED65G64LW'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('LG OLED 65 G6')
+        }
+      },
+      {
+        id: 'tv-samsung-s85f',
+        category: 'tv',
+        tier: 'eco',
+        tierLabel: 'OLED Super Poupança',
+        badgeClass: 'badge-eco',
+        title: 'Samsung 65 Inch OLED S85F 4K Smart TV',
+        subtitle: 'OLED 4K 120Hz | Vision AI | Pantone Certified',
+        image: 'imagens_eletrodomesticos/tv-samsung-s85f.jpg',
+        priceRange: '990€ - 1.190€',
+        priceAvg: 1090,
+        energy: 'Classe F',
+        specs: [
+          'Painel OLED 4K puro com pretos absolutos pelo valor mais acessível do mercado',
+          'Processador Vision AI com otimização inteligente de imagem e som',
+          'Cores certificadas pela Pantone e modo Filmmaker para filmes e séries',
+          'Samsung TV Plus com acesso a dezenas de canais de streaming gratuitos',
+          'Taxa de 120Hz VRR com Game Bar para consolas de última geração'
+        ],
+        why: 'Poupa mais de 500€ do teto de 1.600€, permitindo juntar uma Soundbar Dolby Atmos de topo.',
+        links: {
+          amazon: 'https://www.amazon.es/-/en/Samsung-Vision-Colors-Certified-Pantone/dp/B0F2FNVQ73',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung 65 S85F OLED'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Samsung 65 S85F')
+        }
+      },
+      // MODELOS DE REFERÊNCIA JÁ CONSOLIDADOS
+      {
+        id: 'tv-lg-oled-c4',
+        category: 'tv',
+        tier: 'top',
+        tierLabel: 'OLED / Topo Cinema',
+        badgeClass: 'badge-top',
+        title: 'LG OLED 65C4 (ou C3) Evo 65"',
+        subtitle: 'OLED 4K 144Hz | Processador α9 AI Gen7',
+        image: 'imagens_eletrodomesticos/tv-lg-oled-c4.jpg',
+        priceRange: '1.350€ - 1.590€',
+        priceAvg: 1470,
+        energy: 'Classe F',
+        specs: [
+          'Pretos absolutos e contraste infinito (referência mundial de imagem)',
+          'Painel OLED Evo com Brightness Booster',
+          '4 portas HDMI 2.1 a 144Hz com VRR e G-Sync para cinema e jogos',
+          'WebOS com 5 anos de atualizações de sistema garantidas'
+        ],
+        why: 'A melhor experiência cinematográfica para noites de filmes e séries na sua sala de 34 m².',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('LG OLED 65C4'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('LG OLED 65C4'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('LG OLED 65C4'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('LG OLED 65C4'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('LG OLED 65C4')
+        }
+      },
+      {
+        id: 'tv-samsung-s90d',
+        category: 'tv',
+        tier: 'top',
+        tierLabel: 'QD-OLED / Gaming Top',
+        badgeClass: 'badge-top',
+        title: 'Samsung 65S90D (ou S90C) QD-OLED 65"',
+        subtitle: 'QD-OLED 4K 144Hz | Processador NQ4 AI Gen2',
+        image: 'imagens_eletrodomesticos/tv-samsung-s90d.jpg',
+        priceRange: '1.290€ - 1.490€',
+        priceAvg: 1390,
+        energy: 'Classe F',
+        specs: [
+          'Tecnologia QD-OLED: combina pretos perfeitos com o alto brilho dos pontos quânticos',
+          'Cores puras com validação oficial Pantone',
+          'Taxa de 144Hz com Motion Xcelerator Turbo+',
+          'Tizen OS com Gaming Hub (jogue Xbox Cloud sem precisar de consola)'
+        ],
+        why: 'Brilho superior ao OLED clássico, fantástico para salas com muita luz natural de janelas e varanda.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung 65S90D'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Samsung 65S90D'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Samsung 65S90D'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Samsung 65S90D'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Samsung 65S90D')
+        }
+      },
+      {
+        id: 'tv-sony-a80l',
+        category: 'tv',
+        tier: 'top',
+        tierLabel: 'Cinema / Processamento XR',
+        badgeClass: 'badge-top',
+        title: 'Sony Bravia XR 65A80L (ou Bravia 8) 65"',
+        subtitle: 'OLED 4K | Cognitive Processor XR | Google TV',
+        image: 'imagens_eletrodomesticos/tv-sony-a80l.jpg',
+        priceRange: '1.450€ - 1.690€',
+        priceAvg: 1570,
+        energy: 'Classe F',
+        specs: [
+          'Cognitive Processor XR: melhor algoritmo de upscaling para canais de TV e filmes',
+          'Acoustic Surface Audio+: o som é emitido diretamente através do vidro do ecrã',
+          'Integração perfeita com PS5 com calibração HDR automática',
+          'Google TV intuitivo com controlo por voz mãos-livres'
+        ],
+        why: 'O padrão de ouro dos amantes de cinema pela precisão absoluta de cores e movimento.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Sony Bravia 65A80L'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Sony Bravia 65A80L'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Sony Bravia 65A80L'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Sony Bravia 65A80L'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Sony Bravia 65A80L')
+        }
+      },
+      {
+        id: 'tv-tcl-c805',
+        category: 'tv',
+        tier: 'qp',
+        tierLabel: 'Melhor Relação Q/P',
+        badgeClass: 'badge-q-p',
+        title: 'TCL 65C805 (ou C845 / C855) 65"',
+        subtitle: 'QD-Mini LED 4K 144Hz | Google TV',
+        image: 'imagens_eletrodomesticos/tv-tcl-c805.png',
+        priceRange: '750€ - 890€',
+        priceAvg: 820,
+        energy: 'Classe F / G',
+        specs: [
+          'Painel Mini-LED com mais de 500 zonas de escurecimento local',
+          'Pico de brilho de 1300 nits (excelente para a sala com varanda envidraçada)',
+          '144Hz VRR com 4x HDMI 2.1 para qualquer consola',
+          'Google TV super rápido com Chromecast integrado'
+        ],
+        why: 'Qualidade de imagem muito próxima de um OLED por quase metade do valor.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('TCL 65C805'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('TCL 65C805'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('TCL 65C805'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('TCL 65C805'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('TCL 65C805')
+        }
+      },
+      {
+        id: 'tv-hisense-u7n',
+        category: 'tv',
+        tier: 'qp',
+        tierLabel: 'Mini-LED / Alto Brilho',
+        badgeClass: 'badge-q-p',
+        title: 'Hisense 65U7N Mini-LED 65"',
+        subtitle: 'Mini-LED ULED 4K 144Hz | Hi-View Engine PRO',
+        image: 'imagens_eletrodomesticos/tv-hisense-u7n.jpg',
+        priceRange: '720€ - 840€',
+        priceAvg: 780,
+        energy: 'Classe F',
+        specs: [
+          'Painel Mini-LED com escurecimento total e pico de até 1500 nits',
+          'Modo de jogo Pro a 144Hz com barra de definições dedicada',
+          'Sistema de som 2.1 com subwoofer traseiro integrado de fábrica',
+          'Suporte completo a todos os formatos HDR (HDR10+, Dolby Vision IQ)'
+        ],
+        why: 'Grande impacto visual em salas luminosas e som muito encorpado sem soundbar.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Hisense 65U7N'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Hisense 65U7N'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Hisense 65U7N'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Hisense 65U7N'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Hisense 65U7N')
+        }
+      },
+      {
+        id: 'tv-samsung-q60d',
+        category: 'tv',
+        tier: 'eco',
+        tierLabel: 'QLED Equilibrado',
+        badgeClass: 'badge-eco',
+        title: 'Samsung 65Q60D (ou 55Q60D) QLED 4K',
+        subtitle: '100% Volume de Cor com Quantum Dot | AirSlim',
+        image: 'imagens_eletrodomesticos/tv-samsung-q60d.jpg',
+        priceRange: '580€ - 680€',
+        priceAvg: 630,
+        energy: 'Classe E',
+        specs: [
+          'Design AirSlim ultrafino de perfil minimalista encostado à parede',
+          'Tecnologia Quantum Dot para cores vivas e realistas',
+          'Processador Quantum Lite 4K com otimização inteligente',
+          'Comando SolarCell ecológico sem pilhas (carrega com a luz ambiente)'
+        ],
+        why: 'Marca líder mundial com design muito elegante a um preço intermédio acessível.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung 65Q60D'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Samsung 65Q60D'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Samsung 65Q60D'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Samsung 65Q60D'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Samsung 65Q60D')
+        }
+      },
+      {
+        id: 'tv-tcl-c655',
+        category: 'tv',
+        tier: 'eco',
+        tierLabel: 'Económico Inteligente',
+        badgeClass: 'badge-eco',
+        title: 'TCL 65C655 (ou 55C655) QLED Pro',
+        subtitle: 'QLED 4K | Som Onkyo integrado | Google TV',
+        image: 'imagens_eletrodomesticos/tv-tcl-c655.png',
+        priceRange: '480€ - 580€',
+        priceAvg: 530,
+        energy: 'Classe F',
+        specs: [
+          'Pontos quânticos QLED com excelente gama cromática',
+          'Som Onkyo 2.1 com altifalante de graves dedicado',
+          'Google TV completo com suporte para todas as apps de streaming',
+          'Moldura metálica sem bordas de visual moderno'
+        ],
+        why: 'Um ecrã generoso de 65 polegadas com tecnologia QLED abaixo dos 550€.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('TCL 65C655'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('TCL 65C655'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('TCL 65C655'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('TCL 65C655'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('TCL 65C655')
+        }
+      },
+
+      // FORNOS ENCASTRADOS (10 modelos - Gama Completa e Atualizada)
+      {
+        id: 'oven-bosch-hba572eb3',
+        category: 'oven',
+        tier: 'top',
+        tierLabel: 'Pirolítico + Air Fry',
+        badgeClass: 'badge-top',
+        title: 'Bosch Série 4 HBA572EB3 (Air Fry)',
+        subtitle: 'Forno Pirolítico 60cm | 71L | Função Air Fry com Tabuleiro | AutoPilot 10 | Preto',
+        image: 'imagens_eletrodomesticos/oven-bosch-serie4.webp',
+        priceRange: '450€ - 540€',
+        priceAvg: 490,
+        energy: 'Classe A+',
+        specs: [
+          'Autolimpeza Pirolítica com 3 intensidades + Assistente Hidrolítico para limpeza diária',
+          'Função Air Fry integrada com grelha perfurada para frituras crocantes sem óleo',
+          'Ar Quente 3D com distribuição uniforme em até 3 níveis simultâneos',
+          'AutoPilot 10 (10 programas automáticos) e porta CoolTouch com 4 vidros frios'
+        ],
+        why: 'Combinação perfeita de limpeza pirolítica total a 500 °C com a conveniência de fazer Air Fry para a família inteira sem sujar a bancada.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/forno-bosch-hba572eb3-71-l-59-4-cm-hidro-pirolitico-preto-8601871',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch HBA572EB3'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch HBA572EB3'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch HBA572EB3'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch HBA572EB3')
+        }
+      },
+      {
+        id: 'oven-samsung-nv7b4550vak',
+        category: 'oven',
+        tier: 'top',
+        tierLabel: 'Dual Cook Flex / 76L',
+        badgeClass: 'badge-top',
+        title: 'Samsung Bespoke NV7B4550VAK (Dual Cook)',
+        subtitle: 'Forno Pirolítico 60cm | 76L XL | Porta Articulada 2-em-1 | Natural Steam | Wi-Fi | Preto',
+        image: 'imagens_eletrodomesticos/oven-siemens-iq500.webp',
+        priceRange: '550€ - 680€',
+        priceAvg: 610,
+        energy: 'Classe A+',
+        specs: [
+          'Dual Cook Flex: porta articulada e divisória para cozinhar 2 pratos a temperaturas diferentes',
+          'Enorme capacidade de 76 Litros (a maior do mercado no nicho de 60cm)',
+          'Autolimpeza Pirolítica profunda combinada com ciclos de limpeza a vapor',
+          'Conectividade Wi-Fi SmartThings para pré-aquecimento remoto e receitas guiadas'
+        ],
+        why: 'Máxima versatilidade: funciona como dois fornos independentes ou como um forno gigante de 76L, poupando até 40% de energia em refeições rápidas.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/forno-samsung-nv7b4550vak-outlet-grade-b-76-l-59-6-cm-hidro-e-pirolitico-preto-8200963',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung NV7B4550VAK'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Samsung NV7B4550VAK'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Samsung NV7B4550VAK'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Samsung NV7B4550VAK')
+        }
+      },
+      {
+        id: 'oven-whirlpool-omsk58ru1sb',
+        category: 'oven',
+        tier: 'qp',
+        tierLabel: 'Pirolítico + Steam+',
+        badgeClass: 'badge-q-p',
+        title: 'Whirlpool OMSK58RU1SB (Steam+)',
+        subtitle: 'Forno Pirolítico 60cm | 71L | Steam+ Gentle Steam | Cook3 | Guias Telescópicas | Preto',
+        image: 'imagens_eletrodomesticos/oven-balay-pirolitico.webp',
+        priceRange: '380€ - 460€',
+        priceAvg: 415,
+        energy: 'Classe A+',
+        specs: [
+          'Dupla limpeza: Pirólise profunda a 500 °C + Hidrólise SmartClean rápida diária',
+          'Tecnologia Steam+ Gentle Steam para injeção de vapor em pães, carnes e peixes',
+          'Tecnologia Cook3: cozedura simultânea em 3 tabuleiros sem transferência de odores',
+          'Porta com fecho amortecido SoftClose e guias telescópicas incluídas'
+        ],
+        why: 'O melhor custo/benefício do mercado para ter Pirólise completa, injeção de vapor Steam+ e porta SoftClose abaixo dos 420€.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/forno-whirlpool-omsk58ru1sb-71-l-59-cm-hidro-e-pirolitico-preto-7748768',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Whirlpool OMSK58RU1SB'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Whirlpool OMSK58RU1SB'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Whirlpool OMSK58RU1SB'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Whirlpool OMSK58RU1SB')
+        }
+      },
+      {
+        id: 'oven-aeg-gu5pb41fsb',
+        category: 'oven',
+        tier: 'top',
+        tierLabel: 'SurroundCook A++',
+        badgeClass: 'badge-top',
+        title: 'AEG Série 5000 GU5PB41FSB (SurroundCook)',
+        subtitle: 'Forno Pirolítico 60cm | 72L | Classe A++ | Pirólise Pyroluxe 3 Níveis | 45 Receitas | Preto',
+        image: 'imagens_eletrodomesticos/oven-aeg-series6000.jpg',
+        priceRange: '490€ - 590€',
+        priceAvg: 535,
+        energy: 'Classe A++',
+        specs: [
+          'Classificação energética máxima Classe A++ com consumo ultrarreduzido',
+          'Autolimpeza Pirolítica Pyroluxe com 3 níveis (rápido, normal e intensivo)',
+          'SurroundCook com anel térmico adicional para calor 100% homogéneo em 72 Litros',
+          'Display LED Explore com 45 receitas pré-programadas de assistência culinária'
+        ],
+        why: 'Precisão profissional de pastelaria com o menor consumo elétrico da categoria e segurança com bloqueio eletrónico de porta.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/forno-aeg-gu5pb41fsb-multifuncoes-surroundcook-r-72-l-59-4-cm-pirolitico-8415247',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('AEG GU5PB41FSB'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('AEG GU5PB41FSB'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('AEG GU5PB41FSB'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('AEG GU5PB41FSB')
+        }
+      },
+      {
+        id: 'oven-bosch-hqa534eb3',
+        category: 'oven',
+        tier: 'qp',
+        tierLabel: 'Forno a Vapor Dedicado',
+        badgeClass: 'badge-q-p',
+        title: 'Bosch Série 4 HQA534EB3 (Hotair Steam)',
+        subtitle: 'Forno a Vapor 60cm | 71L | Hotair Steam com Depósito de Água | EcoClean Direct | Preto',
+        image: 'imagens_eletrodomesticos/oven-bosch-serie4.webp',
+        priceRange: '420€ - 490€',
+        priceAvg: 450,
+        energy: 'Classe A+',
+        specs: [
+          'Função Hotair Steam com reservatório de água frontal para injeção ativa de vapor',
+          'Ar Quente 3D com 8 modos de aquecimento e 7 programas automáticos',
+          'Limpeza mista EcoClean Direct (parede traseira catalítica) + Assistente Hidrolítico',
+          'Manípulos push-pull ocultáveis e 1 calha telescópica independente flexi-clip'
+        ],
+        why: 'Ideal para quem privilegia cozer pão com crosta crocante e assados tenros a vapor. (Atenção: não possui pirólise total).',
+        links: {
+          worten: 'https://www.worten.pt/produtos/forno-a-vapor-bosch-hqa534eb3-71-l-48-cm-hidrolitico-preto-8169008',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch HQA534EB3'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch HQA534EB3'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch HQA534EB3'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch HQA534EB3')
+        }
+      },
+      {
+        id: 'oven-teka-hlb8301bk',
+        category: 'oven',
+        tier: 'eco',
+        tierLabel: 'Económico Básico',
+        badgeClass: 'badge-eco',
+        title: 'Teka HLB 8301 BK (Hydroclean PRO)',
+        subtitle: 'Forno Elétrico 60cm | 70L | Apenas Hidrolítico | Touch Control | Preto',
+        image: 'imagens_eletrodomesticos/oven-teka-pirolitico.png',
+        priceRange: '250€ - 310€',
+        priceAvg: 275,
+        energy: 'Classe A+',
+        specs: [
+          'Limpeza por hidrólise a vapor Hydroclean PRO® a 90 °C (SEM Pirólise)',
+          '6 funções de cozedura e temporizador eletrónico com ecrã tátil',
+          'Porta com vidro duplo desmontável e suportes cromados de 5 alturas',
+          'Potência moderada de 2593 W com consumo controlado'
+        ],
+        why: 'O forno preto mais barato do lote. A ter em conta que exige limpeza manual com produtos desengordurantes por não ter pirólise.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/forno-teka-hlb-8301-bk-70-l-59-5-cm-hidrolitico-preto-8094087',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Teka HLB 8301 BK'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Teka HLB 8301 BK'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Teka HLB 8301 BK'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Teka HLB 8301 BK')
+        }
+      },
+      // Modelos de referência adicionais para Presets
+      {
+        id: 'oven-bosch-serie6',
+        category: 'oven',
+        tier: 'top',
+        tierLabel: 'Topo Premium',
+        badgeClass: 'badge-top',
+        title: 'Bosch Série 6 HBG5780S0 (ou Série 8)',
+        subtitle: 'Forno Pirolítico 60cm | 71L | 4D HotAir | AutoPilot 30',
+        image: 'imagens_eletrodomesticos/oven-bosch-serie6.webp',
+        priceRange: '580€ - 690€',
+        priceAvg: 630,
+        energy: 'Classe A+',
+        specs: [
+          'Ar quente 4D: distribuição homogénea de calor em todos os 4 níveis',
+          'Autolimpeza Pirolítica com porta fria quádrupla',
+          'AutoPilot 30: 30 receitas automáticas pré-programadas',
+          'Painel digital LCD com comandos ocultáveis em aço inoxidável'
+        ],
+        why: 'Cozedura perfeita em pastelaria e assados com a máxima eficiência energética.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch HBG5780S0'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Bosch HBG5780S0'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch HBG5780S0'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch HBG5780S0'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch HBG5780S0')
+        }
+      },
+      {
+        id: 'oven-siemens-iq500',
+        category: 'oven',
+        tier: 'top',
+        tierLabel: 'Design & Tecnologia',
+        badgeClass: 'badge-top',
+        title: 'Siemens iQ500 HB578BBS0 (ou HB578GES3)',
+        subtitle: 'Forno Pirolítico 60cm | activeClean | Ar Quente 3D Plus',
+        image: 'imagens_eletrodomesticos/oven-siemens-iq500.webp',
+        priceRange: '560€ - 670€',
+        priceAvg: 615,
+        energy: 'Classe A',
+        specs: [
+          'Sistema activeClean: transforma a sujidade e gorduras em cinzas a 500ºC',
+          'Função coolStart: cozinha refeições congeladas sem pré-aquecimento',
+          'Porta com fecho e abertura suave amortecida softMove',
+          'Design requintado em vidro preto com apontamentos em aço escovado'
+        ],
+        why: 'Estética contemporânea topo de gama do grupo BSH que valoriza a bancada da cozinha.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Siemens HB578BBS0'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Siemens HB578BBS0'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Siemens HB578BBS0'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Siemens HB578BBS0'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Siemens HB578BBS0')
+        }
+      },
+      {
+        id: 'oven-balay-pirolitico',
+        category: 'oven',
+        tier: 'qp',
+        tierLabel: 'Melhor Relação Q/P',
+        badgeClass: 'badge-q-p',
+        title: 'Balay 3HB4841X0 (ou 3HB4331X0)',
+        subtitle: 'Forno Pirolítico 60cm | 71L | Grupo BSH (Bosch/Siemens)',
+        image: 'imagens_eletrodomesticos/oven-balay-pirolitico.webp',
+        priceRange: '370€ - 440€',
+        priceAvg: 400,
+        energy: 'Classe A',
+        specs: [
+          'Mesmos componentes mecânicos, motor de convecção e pirólise da Bosch',
+          'Calhas telescópicas para retirar tabuleiros pesados com facilidade',
+          'Controlo tátil muito intuitivo e fácil de utilizar no dia a dia',
+          'Assistente de limpeza por hidrólise (Aqualisis) para sujidade ligeira diária'
+        ],
+        why: 'Fiabilidade alemã a preço ibérico. Líder incontestado em custo/benefício.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Balay 3HB4841X0'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Balay 3HB4841X0'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Balay 3HB4841X0'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Balay 3HB4841X0'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Balay 3HB4841X0')
+        }
+      },
+      {
+        id: 'oven-teka-pirolitico',
+        category: 'oven',
+        tier: 'eco',
+        tierLabel: 'Económico Fiável',
+        badgeClass: 'badge-eco',
+        title: 'Teka HCB 6535 P (DualClean)',
+        subtitle: 'Forno Pirolítico 60cm | 70L | DualClean (Pirólise + Vapor)',
+        image: 'imagens_eletrodomesticos/oven-teka-pirolitico.png',
+        priceRange: '310€ - 365€',
+        priceAvg: 335,
+        energy: 'Classe A+',
+        specs: [
+          'DualClean: limpeza profunda por pirólise + limpeza rápida diária Hydroclean a vapor',
+          '8 funções de cozedura e guias cromadas com 5 alturas',
+          'Porta com vidro triplo desmontável para lavagem',
+          'Manípulos push-pull retráteis de visual limpo'
+        ],
+        why: 'O forno pirolítico de classe A+ mais económico do mercado nacional.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Teka HCB 6535 P'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Teka HCB 6535 P'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Teka HCB 6535 P'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Teka HCB 6535 P'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Teka HCB 6535 P')
+        }
+      },
+
+      // PLACAS DE INDUÇÃO (9 modelos - Gama BSH Atualizada)
+      {
+        id: 'hob-bosch-pix631',
+        category: 'hob',
+        tier: 'top',
+        tierLabel: 'FlexInduction Real',
+        badgeClass: 'badge-top',
+        title: 'Bosch Série 6 PIX631HC1E (FlexInduction)',
+        subtitle: '4 Zonas 60cm | 1 FlexInduction Contínua (Esq.) + 2 Redondas | DirectSelect+ | Home Connect',
+        image: 'imagens_eletrodomesticos/hob-bosch-combizone.webp',
+        priceRange: '570€ - 690€',
+        priceAvg: 620,
+        energy: 'Alta Eficiência',
+        specs: [
+          'FlexInduction real à esquerda com múltiplos indutores para liberdade total de formato',
+          'DirectSelect+: seleção direta da potência com 1 toque iluminado (17 níveis)',
+          'Sensor PerfectFry Plus: controlo térmico até 11 patamares sem queimar o azeite',
+          'Home Connect (Wi-Fi) + Smart Hood Automatic para controlo automático de exaustor'
+        ],
+        why: 'O patamar máximo de flexibilidade da Bosch: acomoda qualquer formato de recipiente na metade esquerda sem zonas mortas.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch PIX631HC1E'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Bosch PIX631HC1E'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch PIX631HC1E'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch PIX631HC1E'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch PIX631HC1E')
+        }
+      },
+      {
+        id: 'hob-siemens-combizone',
+        category: 'hob',
+        tier: 'top',
+        tierLabel: 'Siemens flexInduction',
+        badgeClass: 'badge-top',
+        title: 'Siemens iQ EX63RHEC1E (flexInduction)',
+        subtitle: '4 Zonas 60cm | flexInduction (Esq.) + 2 Redondas | touchSlider | Home Connect',
+        image: 'imagens_eletrodomesticos/hob-siemens-combizone.webp',
+        priceRange: '590€ - 720€',
+        priceAvg: 650,
+        energy: 'Alta Eficiência',
+        specs: [
+          'Zona flexInduction contínua (38x23cm) adaptativa com deteção inteligente de recipientes',
+          'Controlo touchSlider horizontal linear de resposta ultra precisa',
+          'Sensor fryingSensor Pro com regulação de temperatura em múltiplos patamares',
+          'Home Connect com sincronização de exaustor e design com bisel frontal facetado'
+        ],
+        why: 'Combinação perfeita de design minimalista e sofisticação alemã da Siemens com a tecnologia flexInduction.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Siemens EX63RHEC1E'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Siemens EX63RHEC1E'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Siemens EX63RHEC1E'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Siemens EX63RHEC1E'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Siemens EX63RHEC1E')
+        }
+      },
+      {
+        id: 'hob-bosch-combizone',
+        category: 'hob',
+        tier: 'top',
+        tierLabel: '1 CombiZone / Q-P',
+        badgeClass: 'badge-top',
+        title: 'Bosch Série 6 PVS631HC1E (CombiZone)',
+        subtitle: '4 Zonas 60cm | 1 CombiZone (Esq.) + 2 Redondas | DirectSelect+ | Home Connect',
+        image: 'imagens_eletrodomesticos/hob-bosch-combizone.webp',
+        priceRange: '480€ - 580€',
+        priceAvg: 520,
+        energy: 'Alta Eficiência',
+        specs: [
+          'CombiZone: une as duas zonas da esquerda numa grande área retangular para grelhadores',
+          'DirectSelect+: régua numérica direta e intuitiva de 1 a 9 com níveis intermédios',
+          'PerfectFry Plus: sensor de fritura para temperatura constante sem queimar gorduras',
+          'Home Connect (Wi-Fi) e botão de favoritos personalizável'
+        ],
+        why: 'A escolha mais equilibrada da Série 6: permite grelhadores compridos e traz todas as funções premium a preço justo.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch PVS631HC1E'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Bosch PVS631HC1E'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch PVS631HC1E'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch PVS631HC1E'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch PVS631HC1E')
+        }
+      },
+      {
+        id: 'hob-bosch-pvq631',
+        category: 'hob',
+        tier: 'top',
+        tierLabel: '2 CombiZones',
+        badgeClass: 'badge-top',
+        title: 'Bosch Série 6 PVQ631HC1E (Dupla CombiZone)',
+        subtitle: '4 Zonas 60cm | 2 CombiZones (Esq. e Dir. Combináveis) | DirectSelect | Home Connect',
+        image: 'imagens_eletrodomesticos/hob-bosch-combizone.webp',
+        priceRange: '530€ - 640€',
+        priceAvg: 580,
+        energy: 'Alta Eficiência',
+        specs: [
+          'Dupla CombiZone: une 2 zonas à esquerda E também 2 zonas à direita simultaneamente',
+          'Painel DirectSelect com seleção direta rápida e 17 patamares de potência',
+          'Sensor PerfectFry Plus para controlo automático da temperatura da frigideira',
+          'Home Connect (Wi-Fi), PowerBoost em todas as zonas e bisel frontal'
+        ],
+        why: 'Para quem cozinha frequentemente com múltiplos tachos grandes ou grelhador + caçarola oval em simultâneo.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch PVQ631HC1E'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Bosch PVQ631HC1E'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch PVQ631HC1E'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch PVQ631HC1E'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch PVQ631HC1E')
+        }
+      },
+      {
+        id: 'hob-bosch-pie631',
+        category: 'hob',
+        tier: 'qp',
+        tierLabel: 'Série 6 Redonda',
+        badgeClass: 'badge-q-p',
+        title: 'Bosch Série 6 PIE631HC1E (4 Zonas Clássicas)',
+        subtitle: '4 Zonas Redondas Fixas 60cm | DirectSelect+ | PerfectFry Plus | Home Connect',
+        image: 'imagens_eletrodomesticos/hob-bosch-combizone.webp',
+        priceRange: '430€ - 520€',
+        priceAvg: 470,
+        energy: 'Alta Eficiência',
+        specs: [
+          '4 zonas circulares independentes com distribuição tradicional otimizada',
+          'Painel DirectSelect+: régua de potência direta de toque único',
+          'Sensor PerfectFry Plus e funções inteligentes Home Connect (Wi-Fi)',
+          'Acabamento em vidro biselado frontal com corte facetado de requinte'
+        ],
+        why: 'Toda a tecnologia Série 6 (DirectSelect+, PerfectFry Plus, Wi-Fi) para quem só utiliza tachos e frigideiras redondas.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch PIE631HC1E'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Bosch PIE631HC1E'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch PIE631HC1E'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch PIE631HC1E'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch PIE631HC1E')
+        }
+      },
+      {
+        id: 'hob-bosch-pie61',
+        category: 'hob',
+        tier: 'qp',
+        tierLabel: 'Série 4 Essencial',
+        badgeClass: 'badge-q-p',
+        title: 'Bosch Série 4 PIE61RBB5E (Entrada Sólida)',
+        subtitle: '4 Zonas Redondas Fixas 60cm | TouchSelect (+/-) | 7.4 kW | Sem Wi-Fi',
+        image: 'imagens_eletrodomesticos/hob-bosch-puj631.webp',
+        priceRange: '330€ - 390€',
+        priceAvg: 355,
+        energy: 'Alta Eficiência',
+        specs: [
+          '4 zonas circulares tradicionais (focos de 14.5 cm, 18 cm e 21 cm)',
+          'Controlo TouchSelect simples com seleção de zona e regulação por teclas +/-',
+          'Potência total de 7.4 kW com PowerBoost rápido em todas as 4 zonas',
+          'QuickStart, ReStart e bloqueio de segurança para crianças'
+        ],
+        why: 'A solidez da marca Bosch ao preço mais competitivo, dispensando extras digitais ou sensores automáticos.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch PIE61RBB5E'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Bosch PIE61RBB5E'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch PIE61RBB5E'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch PIE61RBB5E'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch PIE61RBB5E')
+        }
+      },
+      {
+        id: 'hob-balay-3eb865',
+        category: 'hob',
+        tier: 'qp',
+        tierLabel: 'Melhor Relação Q/P',
+        badgeClass: 'badge-q-p',
+        title: 'Balay 3EB865FR (ou 3EB865ER) 60cm',
+        subtitle: '3 Zonas de Indução | Zona Gigante de 28 cm | Biselada',
+        image: 'imagens_eletrodomesticos/hob-balay-3eb865.webp',
+        priceRange: '270€ - 325€',
+        priceAvg: 295,
+        energy: 'Alta Eficiência',
+        specs: [
+          'Zona gigante de 28 cm para panelas de cozer marisco, caldeiradas ou paelheiras',
+          'Função Sprint (PowerBoost) em todas as zonas para fervura rápida',
+          'Programação de tempo de confeção independente para cada zona',
+          'Função Limpeza: bloqueia o controlo durante 30 segundos para limpar derrames'
+        ],
+        why: 'A placa mais popular e recomendada pela DECO PROteste pela conveniência dos 28cm.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Balay 3EB865FR'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Balay 3EB865FR'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Balay 3EB865FR'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Balay 3EB865FR'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Balay 3EB865FR')
+        }
+      },
+      {
+        id: 'hob-aeg-bridge',
+        category: 'hob',
+        tier: 'top',
+        tierLabel: 'Função Bridge / Ponte',
+        badgeClass: 'badge-top',
+        title: 'AEG IKE64441FB (MaxiSense Bridge)',
+        subtitle: '4 Zonas 60cm | Função Ponte | Hob2Hood',
+        image: 'imagens_eletrodomesticos/hob-aeg-bridge.jpg',
+        priceRange: '440€ - 530€',
+        priceAvg: 485,
+        energy: 'Alta Eficiência',
+        specs: [
+          'Função Ponte: une duas zonas mantendo o mesmo nível de calor e temporizador',
+          'Zonas MaxiSense que se adaptam automaticamente ao tamanho da panela',
+          'Sistema Hob2Hood para ligar e regular exaustores compatíveis sem tocar',
+          'Vidro biselado de alta resistência a riscos'
+        ],
+        why: 'Ideal para quem usa travessas compridas e procura controlos intuitivos.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('AEG IKE64441FB'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('AEG IKE64441FB'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('AEG IKE64441FB'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('AEG IKE64441FB'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('AEG IKE64441FB')
+        }
+      },
+      {
+        id: 'hob-teka-ibc64000',
+        category: 'hob',
+        tier: 'eco',
+        tierLabel: 'Económica Acessível',
+        badgeClass: 'badge-eco',
+        title: 'Teka IBC 64000 TTC 60cm',
+        subtitle: '4 Zonas de Indução Independentes | Touch Control | 7.2 kW',
+        image: 'imagens_eletrodomesticos/hob-teka-ibc64000.jpg',
+        priceRange: '210€ - 250€',
+        priceAvg: 230,
+        energy: 'Alta Eficiência',
+        specs: [
+          '4 zonas de cozedura com booster individual',
+          'Gestão inteligente de potência (Power Management) para limitar o consumo se necessário',
+          'Bloqueio de segurança e avisador sonoro de fim de confeção',
+          'Corte padrão standard de 56 x 49 cm de substituição direta'
+        ],
+        why: 'A placa de indução mais acessível com 4 focos e funções essenciais de segurança.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Teka IBC 64000 TTC'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Teka IBC 64000 TTC'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Teka IBC 64000 TTC'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Teka IBC 64000 TTC'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Teka IBC 64000 TTC')
+        }
+      },
+
+      // FRIGORÍFICOS COMBINADOS (6 modelos)
+      {
+        id: 'fridge-lg-inverter',
+        category: 'fridge',
+        tier: 'qp',
+        tierLabel: 'Campeão Fiabilidade & Silêncio',
+        badgeClass: 'badge-q-p',
+        title: 'LG Série GBB72 / GBP62 / GBV3100 NatureFRESH',
+        subtitle: 'Combinado No Frost 203cm | Inverter Linear | Ultra Silencioso 35 dB',
+        image: 'imagens_eletrodomesticos/fridge-lg-inverter.jpg',
+        priceRange: '560€ - 700€',
+        priceAvg: 630,
+        energy: 'Classe D / C',
+        specs: [
+          'Motor Inverter Linear Compressor com 10 anos de garantia de fábrica',
+          'Apenas 35 dB de ruído (ideal para habitações modernas próximas da sala)',
+          'DoorCooling+: saídas de ar no teto que mantêm garrafas frias 32% mais depressa',
+          'Gaveta FreshConverter com seletor de temperatura para carne, peixe ou legumes'
+        ],
+        why: 'A marca com mais selos "Melhor do Teste" na DECO PROteste. Praticamente inaudível.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('LG GBP62PZNBC'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('LG GBP62PZNBC'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('LG GBP62PZNBC'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('LG GBP62PZNBC'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('LG GBP62PZNBC')
+        }
+      },
+      {
+        id: 'fridge-bosch-kgn39',
+        category: 'fridge',
+        tier: 'top',
+        tierLabel: 'Conservação Premium',
+        badgeClass: 'badge-top',
+        title: 'Bosch Série 4 KGN39VLEB (ou Série 6 KGN39)',
+        subtitle: 'Combinado No Frost 203cm | VitaFresh | Aço Inox Anti-Dedadas',
+        image: 'imagens_eletrodomesticos/fridge-bosch-kgn39.webp',
+        priceRange: '670€ - 820€',
+        priceAvg: 740,
+        energy: 'Classe D / C',
+        specs: [
+          'Gavetas VitaFresh com regulação de humidade (fruta e legumes duram até ao dobro do tempo)',
+          'Acabamento em aço inoxidável escovado com tratamento anti-dedadas de alta durabilidade',
+          'Sistema MultiAirflow para temperatura uniforme em todas as prateleiras',
+          'Prateleiras EasyAccess de vidro retrátil e iluminação LED lateral suave'
+        ],
+        why: 'Construção alemã robusta, prateleiras sólidas e preservação prolongada de alimentos.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch KGN39VLEB'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Bosch KGN39VLEB'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch KGN39VLEB'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch KGN39VLEB'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch KGN39VLEB')
+        }
+      },
+      {
+        id: 'fridge-samsung-spacemax',
+        category: 'fridge',
+        tier: 'top',
+        tierLabel: 'Espaço Interior Máximo',
+        badgeClass: 'badge-top',
+        title: 'Samsung Série RB38 SpaceMax (390 Litros)',
+        subtitle: 'Combinado No Frost 203cm | Tecnologia SpaceMax | SmartThings Wi-Fi',
+        image: 'imagens_eletrodomesticos/fridge-samsung-spacemax.jpg',
+        priceRange: '580€ - 730€',
+        priceAvg: 650,
+        energy: 'Classe C / D',
+        specs: [
+          'Tecnologia SpaceMax: paredes mais finas que oferecem +30 Litros úteis no mesmo tamanho exterior',
+          'All-Around Cooling com circulação de ar frio em cada prateleira individual',
+          'Compressor Digital Inverter duradouro e com baixo consumo elétrico',
+          'Conectividade Wi-Fi SmartThings: monitoriza consumos e alerta se a porta ficar aberta'
+        ],
+        why: 'A maior capacidade útil líquida do mercado para a largura standard de 60 cm.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung RB38C7B6AB1'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Samsung RB38C7B6AB1'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Samsung RB38C7B6AB1'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Samsung RB38C7B6AB1'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Samsung RB38C7B6AB1')
+        }
+      },
+      {
+        id: 'fridge-haier-3d',
+        category: 'fridge',
+        tier: 'qp',
+        tierLabel: 'Gavetas Diretas / Prático',
+        badgeClass: 'badge-q-p',
+        title: 'Haier 3D 60 Série 5 HTW5620 (414 Litros)',
+        subtitle: 'Combinado No Frost 205cm | Gavetas Diretas de Congelador | MyZone',
+        image: 'imagens_eletrodomesticos/fridge-haier-3d.jpg',
+        priceRange: '590€ - 720€',
+        priceAvg: 650,
+        energy: 'Classe D',
+        specs: [
+          'Gavetas Easy Access no congelador: puxa diretamente a gaveta sem abrir porta exterior',
+          'Poupança de até 30% de energia nas aberturas do congelador',
+          'Gaveta MyZone independente: regule com um toque para descongelação, fruta ou carnes',
+          'Acabamento moderno em inox escovado com ecrã digital exterior na porta'
+        ],
+        why: 'Ergonomia fantástica com as gavetas exteriores que facilitam o acesso aos congelados.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Haier HTW5620DNMG'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Haier HTW5620DNMG'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Haier HTW5620DNMG'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Haier HTW5620DNMG'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Haier HTW5620DNMG')
+        }
+      },
+      {
+        id: 'fridge-balay-3kfe',
+        category: 'fridge',
+        tier: 'qp',
+        tierLabel: 'Melhor Relação Q/P',
+        badgeClass: 'badge-q-p',
+        title: 'Balay 3KFE551MI (ou 3KFE765) Total No Frost',
+        subtitle: 'Combinado No Frost 186cm / 203cm | Grupo BSH | Inox Mate',
+        image: 'imagens_eletrodomesticos/fridge-balay-3kfe.webp',
+        priceRange: '490€ - 590€',
+        priceAvg: 540,
+        energy: 'Classe E / D',
+        specs: [
+          'Componentes e eletrónica fiáveis do grupo BSH (Bosch/Siemens)',
+          'Gaveta ExtraFresh com regulador de humidade para manter vegetais frescos',
+          'Total No Frost que dispensa qualquer descongelação manual',
+          'Tiradores integrados verticais que não ocupam espaço na passagem'
+        ],
+        why: 'Combinação ideal com placa e forno Balay para uniformidade estética na cozinha.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Balay 3KFE551MI'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Balay 3KFE551MI'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Balay 3KFE551MI'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Balay 3KFE551MI'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Balay 3KFE551MI')
+        }
+      },
+      {
+        id: 'fridge-hisense-rb390',
+        category: 'fridge',
+        tier: 'eco',
+        tierLabel: 'Económico Inteligente',
+        badgeClass: 'badge-eco',
+        title: 'Hisense RB390N4CCD Total No Frost',
+        subtitle: 'Combinado No Frost 186cm | 304 Litros | Acabamento Inox',
+        image: 'imagens_eletrodomesticos/fridge-hisense-rb390.jpg',
+        priceRange: '390€ - 460€',
+        priceAvg: 420,
+        energy: 'Classe E',
+        specs: [
+          'Total No Frost com circulação Multi Air Flow uniforme',
+          'Gaveta Moisture Fresh para conservação diária de frutas e vegetais',
+          'Prateleiras em vidro temperado de alta segurança',
+          'Portas reversíveis com puxador integrado'
+        ],
+        why: 'A solução No Frost mais económica e fiável abaixo da fasquia dos 450€.',
+        links: {
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Hisense RB390N4CCD'),
+          worten: 'https://www.worten.pt/search?query=' + encodeURIComponent('Hisense RB390N4CCD'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Hisense RB390N4CCD'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Hisense RB390N4CCD'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Hisense RB390N4CCD')
+        }
+      },
+      {
+        id: 'fridge-haier-hcr79',
+        category: 'fridge',
+        tier: 'top',
+        tierLabel: 'Top 1: Cumpre 100% Requisitos',
+        badgeClass: 'badge-top',
+        title: 'Haier FD 4 Portas HCR79F18CHMB',
+        subtitle: 'French Door 4 Portas 182,5cm | 700L | Classe C (238 kWh) | Água e Gelo c/ Depósito | Preto Mate',
+        image: 'https://images.placeholders.dev/?width=400&height=300&text=Haier+HCR79F18CHMB',
+        priceRange: '1.750€ - 1.850€',
+        priceAvg: 1799,
+        energy: 'Classe C (238 kWh/ano)',
+        specs: [
+          'Formato French Door 4 Portas: 2 portas de frigorífico no topo (413L) e 2 portas de congelador (287L)',
+          'Dispensador exterior de água fresca, cubos de gelo e gelo picado alimentado por Depósito Interno (sem canalização)',
+          'Eficiência energética excecional Classe C (238 kWh/ano) e ruído ultra baixo de 35 dB (Classe B)',
+          'Tratamento antibacteriano ABT Pro UV, gaveta MyZone (-3ºC a +5ºC) e acabamento escovado Matt Black'
+        ],
+        why: 'O único frigorífico que reúne todos os critérios: French Door com 2 portas em cima, >420L (700L!), dispensador completo por depósito, Classe C e cor escura.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/frigorifico-americano-haier-fd-4-portas-hcr79f18chmb-no-frost-182-5-cm-700-l-preto-8988297',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Haier HCR79F18CHMB'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Haier HCR79F18CHMB'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Haier HCR79F18CHMB'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Haier HCR79F18CHMB')
+        }
+      },
+      {
+        id: 'fridge-lg-gsle91',
+        category: 'fridge',
+        tier: 'qp',
+        tierLabel: 'Side-by-Side Classe C + UVnano',
+        badgeClass: 'badge-q-p',
+        title: 'LG GSLE91MBAC UVnano DoorCooling+',
+        subtitle: 'Americano Side-by-Side 179cm | 628L | Classe C (224 kWh) | Água e Gelo c/ Depósito 4,3L | Cinzento',
+        image: 'https://images.placeholders.dev/?width=400&height=300&text=LG+GSLE91MBAC',
+        priceRange: '1.550€ - 1.699€',
+        priceAvg: 1611,
+        energy: 'Classe C (224 kWh/ano)',
+        specs: [
+          'Dispensador exterior de água, cubos de gelo e gelo picado com Depósito Interno de 4,3L (Non-plumbed)',
+          'Eficiência Classe C e o mais silencioso do mercado (apenas 34 dB - Classe B de ruído)',
+          'Compressor Inverter Linear™ com 10 anos de garantia e sistema DoorCooling+ para arrefecimento ultra-rápido',
+          'Tecnologia UVnano com luz ultravioleta no bocal para eliminar 99,99% das bactérias'
+        ],
+        why: 'Excelente alternativa americana de 2 portas verticais (largura 91,3 cm) com depósito interior e Classe C garantida.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/frigorifico-americano-lg-gsle91mbac-uvnano-doorcooling-outlet-grade-b-no-frost-179-cm-628-l-cinzento-9009951',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('LG GSLE91MBAC'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('LG GSLE91MBAC'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('LG GSLE91MBAC'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('LG GSLE91MBAC')
+        }
+      },
+      {
+        id: 'fridge-bosch-kgp86',
+        category: 'fridge',
+        tier: 'top',
+        tierLabel: 'Campeão Eficiência Classe B (172 kWh)',
+        badgeClass: 'badge-top',
+        title: 'Bosch Série 8 KGP86AXB0N Combinado XXL',
+        subtitle: 'Combinado XXL 186cm × 86cm | 621L | Classe B (172 kWh) | Sem Dispensador | Black Inox',
+        image: 'https://images.placeholders.dev/?width=400&height=300&text=Bosch+KGP86AXB0N',
+        priceRange: '1.850€ - 1.950€',
+        priceAvg: 1902,
+        energy: 'Classe B (172 kWh/ano)',
+        specs: [
+          'Recordista absoluto de eficiência energética: Classe B com apenas 172 kWh/ano',
+          'Formato Combinado XXL de 86 cm de largura com 621L (419L Frigorífico + 202L Congelador)',
+          'Gavetas VitaFresh Pro 0ºC com controlo de humidade para conservação até 3x mais longa',
+          'Sem dispensador exterior (portas lisas sem manutenção de água) | Profundidade de 81 cm'
+        ],
+        why: 'Para quem privilegia o menor consumo elétrico do mercado e formato combinado de 2 portas tradicional gigante.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/frigorifico-combinado-bosch-kgp86axb0n-no-frost-186-cm-631-l-preto-8642814',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Bosch KGP86AXB0N'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Bosch KGP86AXB0N'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Bosch KGP86AXB0N'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Bosch KGP86AXB0N')
+        }
+      },
+      {
+        id: 'fridge-siemens-kf96',
+        category: 'fridge',
+        tier: 'top',
+        tierLabel: 'Design Premium Black Inox (Canalizado)',
+        badgeClass: 'badge-top',
+        title: 'Siemens iQ700 KF96DPXEA MultiDoor',
+        subtitle: 'French Door 4 Portas 183cm | 574L | Classe E | Água e Gelo (Canalização Direta) | Black Inox',
+        image: 'https://images.placeholders.dev/?width=400&height=300&text=Siemens+KF96DPXEA',
+        priceRange: '1.790€ - 1.900€',
+        priceAvg: 1839,
+        energy: 'Classe E (327 kWh/ano)',
+        specs: [
+          'Design iQ700 topo de gama em aço escovado Black Inox com acabamento antidedadas',
+          'Dispensador exterior de água e gelo automático de alta capacidade (5 kg/dia) com filtro integrado',
+          'Atenção: Requer obrigatoriamente ligação direta à canalização de água (não tem depósito)',
+          'Gavetas hyperFresh <0ºC> para carne/peixe e hyperFresh com controlo de humidade ativo'
+        ],
+        why: 'Construção alemã de altíssimo nível e estética soberba; requer porém tomada de água na parede.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/frigorifico-americano-siemens-kf96dpxea-no-frost-183-cm-574-l-inox-8389026',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Siemens KF96DPXEA'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Siemens KF96DPXEA'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Siemens KF96DPXEA'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Siemens KF96DPXEA')
+        }
+      },
+      {
+        id: 'fridge-samsung-rf48',
+        category: 'fridge',
+        tier: 'qp',
+        tierLabel: 'French Door Económico (83,3 cm)',
+        badgeClass: 'badge-q-p',
+        title: 'Samsung RF48A401EM9 French Door 4P',
+        subtitle: 'French Door 4 Portas 179,3cm | 488L | Classe E | Dispensador de Água c/ Depósito | Inox',
+        image: 'https://images.placeholders.dev/?width=400&height=300&text=Samsung+RF48A401EM9',
+        priceRange: '1.150€ - 1.250€',
+        priceAvg: 1199,
+        energy: 'Classe E (298 kWh/ano)',
+        specs: [
+          'Largura compacta de 83,3 cm (ideal para cozinhas com menor folga de passagem)',
+          'Dispensador de água exterior alimentado por tanque interno livre de BPA',
+          'Atenção: Não deita gelo na porta (inclui apenas tabuleiro giratório Twist Ice Maker no congelador)',
+          'Sistema Twin Cooling Plus™ com dois circuitos de frio independentes e ruído de 41 dB'
+        ],
+        why: 'Opção French Door de entrada da Samsung com custo contido, mas sem dispensador de gelo exterior.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/frigorifico-americano-samsung-rf48a401em9-no-frost-179-3-cm-488-l-inox-7817202',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung RF48A401EM9'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Samsung RF48A401EM9'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Samsung RF48A401EM9'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Samsung RF48A401EM9')
+        }
+      },
+      {
+        id: 'fridge-samsung-rf59',
+        category: 'fridge',
+        tier: 'top',
+        tierLabel: 'Portas Lisas Minimalistas (649L)',
+        badgeClass: 'badge-top',
+        title: 'Samsung RF59C70TES9 French Door 4P',
+        subtitle: 'French Door 4 Portas 178cm | 649L | Classe E | Sem Dispensador Exterior | Inox',
+        image: 'https://images.placeholders.dev/?width=400&height=300&text=Samsung+RF59C70TES9',
+        priceRange: '1.450€ - 1.550€',
+        priceAvg: 1505,
+        energy: 'Classe E (362 kWh/ano)',
+        specs: [
+          'Design minimalista com portas totalmente lisas e puxadores embutidos',
+          'Enorme volume interior de 649 Litros com tecnologia SpaceMax™',
+          'Refrigeração All-Around Cooling e monitorização inteligente SmartThings AI Energy via Wi-Fi',
+          'Sem dispensador exterior de água ou gelo (fabrico de gelo manual interior Twist Ice Maker)'
+        ],
+        why: 'Para quem procura o formato de 4 portas com capacidade gigante sem dispensadores na fachada.',
+        links: {
+          worten: 'https://www.worten.pt/produtos/frigorifico-americano-samsung-rf59c70tes9-no-frost-178-cm-649-l-inox-8379730',
+          kuantokusta: 'https://www.kuantokusta.pt/search?q=' + encodeURIComponent('Samsung RF59C70TES9'),
+          amazon: 'https://www.amazon.es/s?k=' + encodeURIComponent('Samsung RF59C70TES9'),
+          castro: 'https://www.castroelectronica.pt/search?q=' + encodeURIComponent('Samsung RF59C70TES9'),
+          radiopopular: 'https://www.radiopopular.pt/pesquisa?query=' + encodeURIComponent('Samsung RF59C70TES9')
+        }
+      }
+    ];
+
+    // ESTADO DO PACK DO UTILIZADOR
+    let currentCategory = 'all';
+    let userPack = {
+      tv: null,
+      oven: null,
+      hob: null,
+      fridge: null
+    };
+
+    // INICIALIZAÇÃO
+    window.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      updatePackUI();
+    });
+
+    function setCategory(cat) {
+      currentCategory = cat;
+      document.querySelectorAll('.category-tab').forEach(tab => {
+        tab.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+        tab.classList.add('text-slate-600', 'hover:bg-slate-100');
+      });
+      const activeTab = document.getElementById('tab-' + cat);
+      if (activeTab) {
+        activeTab.classList.remove('text-slate-600', 'hover:bg-slate-100');
+        activeTab.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+      }
+
+      const oledBanner = document.getElementById('oled-comparison-banner');
+      if (oledBanner) {
+        if (cat === 'tv' || cat === 'all') {
+          oledBanner.classList.remove('hidden');
+        } else {
+          oledBanner.classList.add('hidden');
+        }
+      }
+
+      const hobBanner = document.getElementById('hob-comparison-banner');
+      if (hobBanner) {
+        if (cat === 'hob' || cat === 'all') {
+          hobBanner.classList.remove('hidden');
+        } else {
+          hobBanner.classList.add('hidden');
+        }
+      }
+
+      const ovenBanner = document.getElementById('oven-comparison-banner');
+      if (ovenBanner) {
+        if (cat === 'oven' || cat === 'all') {
+          ovenBanner.classList.remove('hidden');
+        } else {
+          ovenBanner.classList.add('hidden');
+        }
+      }
+
+      const fridgeBanner = document.getElementById('fridge-comparison-banner');
+      if (fridgeBanner) {
+        if (cat === 'fridge' || cat === 'all') {
+          fridgeBanner.classList.remove('hidden');
+        } else {
+          fridgeBanner.classList.add('hidden');
+        }
+      }
+
+      filterItems();
+    }
+
+    function filterItems() {
+      const query = document.getElementById('search-input').value.toLowerCase().trim();
+      const tier = document.getElementById('tier-filter').value;
+
+      const filtered = PRODUCTS.filter(p => {
+        const matchesCategory = currentCategory === 'all' || p.category === currentCategory;
+        const matchesTier = tier === 'all' || p.tier === tier;
+        const matchesSearch = !query || 
+          p.title.toLowerCase().includes(query) || 
+          p.subtitle.toLowerCase().includes(query) ||
+          p.why.toLowerCase().includes(query);
+
+        return matchesCategory && matchesTier && matchesSearch;
+      });
+
+      renderProducts(filtered);
+    }
+
+    function renderProducts(list = PRODUCTS) {
+      const container = document.getElementById('products-grid');
+      const emptyState = document.getElementById('empty-state');
+
+      if (list.length === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      container.innerHTML = list.map(item => {
+        const isSelected = userPack[item.category] && userPack[item.category].id === item.id;
+        
+        return `
+          <div class="bg-white rounded-2xl border ${isSelected ? 'border-indigo-600 ring-2 ring-indigo-500/20 shadow-md' : 'border-slate-200'} shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden group">
+            
+            <div class="p-5 space-y-3">
+              <!-- Cabeçalho do Card com Badges -->
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-white px-2.5 py-1 rounded-full ${item.badgeClass}">
+                  ${item.tierLabel}
+                </span>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200">
+                  ${item.energy}
+                </span>
+              </div>
+
+              <!-- Pré-visualização da Imagem do Produto -->
+              <div class="relative w-full h-48 bg-slate-50/80 rounded-xl overflow-hidden flex items-center justify-center p-3 border border-slate-100 transition group-hover:bg-slate-100/60">
+                <img 
+                  src="${item.image}" 
+                  alt="${item.title}" 
+                  class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='https://images.placeholders.dev/?width=300&height=200&text=${encodeURIComponent(item.title)}';"
+                />
+                <button onclick="openImageModal('${item.image}', '${item.title.replace(/'/g, "\\'")}')" class="absolute bottom-2 right-2 p-1.5 rounded-lg bg-white/90 shadow text-slate-700 hover:text-indigo-600 text-xs backdrop-blur-sm opacity-80 hover:opacity-100 transition" title="Ver imagem ampliada">
+                  🔍 Ampliar
+                </button>
+              </div>
+
+              <!-- Título & Subtítulo -->
+              <div>
+                <h3 class="text-base font-bold text-slate-900 leading-snug group-hover:text-indigo-600 transition">
+                  ${item.title}
+                </h3>
+                <p class="text-xs text-indigo-700 font-medium mt-0.5">${item.subtitle}</p>
+              </div>
+
+              <!-- Preço Estimado -->
+              <div class="bg-slate-50 border border-slate-100 rounded-xl p-2.5 flex items-baseline justify-between">
+                <span class="text-xs text-slate-500 font-medium">Preço Médio em PT:</span>
+                <div class="text-right">
+                  <span class="text-lg font-black text-slate-900">${item.priceRange}</span>
+                </div>
+              </div>
+
+              <!-- Especificações Chave -->
+              <ul class="text-xs text-slate-600 space-y-1.5 pt-1">
+                ${item.specs.map(s => `<li class="flex items-start gap-1.5"><span class="text-emerald-500 font-bold shrink-0">✓</span> <span>${s}</span></li>`).join('')}
+              </ul>
+
+              <!-- Destaque "Porquê escolher" -->
+              <div class="p-2.5 rounded-xl bg-slate-50/80 border border-slate-100 text-xs text-slate-600 italic">
+                "${item.why}"
+              </div>
+            </div>
+
+            <!-- Rodapé do Card com Ações e Links Diretos -->
+            <div class="p-4 bg-slate-50/60 border-t border-slate-100 space-y-3">
+              <!-- Botão Adicionar ao Pack -->
+              <button onclick="toggleItemInPack('${item.id}')" class="w-full py-2 px-3 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5 ${
+                isSelected 
+                  ? 'bg-emerald-600 text-white hover:bg-emerald-700 shadow-sm' 
+                  : 'bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm active:scale-95'
+              }">
+                ${isSelected ? '✓ Selecionado no Pack' : '＋ Adicionar ao Meu Pack'}
+              </button>
+
+              <!-- Links Diretos para Lojas em Portugal -->
+              <div>
+                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-wider mb-1.5">Consultar Preços & Lojas:</p>
+                <div class="grid grid-cols-2 gap-1.5 text-[11px]">
+                  <a href="${item.links.kuantokusta}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 rounded-lg bg-orange-50 text-orange-800 hover:bg-orange-100 font-medium border border-orange-200 text-center flex items-center justify-center gap-1 transition">
+                    <span>🛒</span> <strong>KuantoKusta</strong>
+                  </a>
+                  <a href="${item.links.worten}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 rounded-lg bg-red-50 text-red-800 hover:bg-red-100 font-medium border border-red-200 text-center flex items-center justify-center gap-1 transition">
+                    <span>🔴</span> <strong>Worten</strong>
+                  </a>
+                  <a href="${item.links.amazon}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 rounded-lg bg-amber-50 text-amber-900 hover:bg-amber-100 font-medium border border-amber-200 text-center flex items-center justify-center gap-1 transition">
+                    <span>📦</span> <strong>Amazon.es</strong>
+                  </a>
+                  <a href="${item.links.castro}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 rounded-lg bg-blue-50 text-blue-800 hover:bg-blue-100 font-medium border border-blue-200 text-center flex items-center justify-center gap-1 transition">
+                    <span>⚡</span> <strong>Castro Elect.</strong>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        `;
+      }).join('');
+    }
+
+    // GESTÃO DO PACK DO UTILIZADOR
+    function toggleItemInPack(productId) {
+      const item = PRODUCTS.find(p => p.id === productId);
+      if (!item) return;
+
+      if (userPack[item.category] && userPack[item.category].id === item.id) {
+        userPack[item.category] = null;
+      } else {
+        userPack[item.category] = item;
+      }
+
+      updatePackUI();
+      renderProducts();
+    }
+
+    function updatePackUI() {
+      let count = 0;
+      let total = 0;
+
+      const cats = ['tv', 'oven', 'hob', 'fridge'];
+      cats.forEach(cat => {
+        const item = userPack[cat];
+        const statusEl = document.getElementById(`slot-${cat}-status`);
+        const contentEl = document.getElementById(`slot-${cat}-content`);
+
+        if (item) {
+          count++;
+          total += item.priceAvg;
+          statusEl.innerHTML = `<span class="text-emerald-600 font-semibold">✓ Selecionado</span>`;
+          contentEl.innerHTML = `
+            <div class="flex items-center gap-3">
+              <img src="${item.image}" class="w-12 h-12 object-contain bg-slate-50 border border-slate-200 rounded-lg p-1 shrink-0" alt="${item.title}">
+              <div class="flex-1 min-w-0">
+                <p class="font-bold text-slate-900 text-xs truncate">${item.title}</p>
+                <p class="text-[11px] text-indigo-700 font-medium">${item.priceRange}</p>
+              </div>
+              <button onclick="removeItemFromPack('${cat}')" class="text-xs text-red-500 hover:text-red-700 font-bold p-1">✕</button>
+            </div>
+          `;
+        } else {
+          statusEl.innerHTML = `<span class="text-amber-600">Pendente</span>`;
+          contentEl.innerHTML = `<span class="text-slate-400 text-xs italic">Nenhum modelo selecionado</span>`;
+        }
+      });
+
+      document.getElementById('pack-counter').innerText = `${count} / 4`;
+      document.getElementById('pack-total-badge').innerText = `${total} €`;
+      document.getElementById('pack-total-price').innerText = `${total} €`;
+    }
+
+    function removeItemFromPack(cat) {
+      userPack[cat] = null;
+      updatePackUI();
+      renderProducts();
+    }
+
+    function clearPack() {
+      userPack = { tv: null, oven: null, hob: null, fridge: null };
+      updatePackUI();
+      renderProducts();
+    }
+
+    function applyPreset(type) {
+      if (type === 'balanced') {
+        userPack.tv = PRODUCTS.find(p => p.id === 'tv-tcl-c805');
+        userPack.oven = PRODUCTS.find(p => p.id === 'oven-balay-pirolitico');
+        userPack.hob = PRODUCTS.find(p => p.id === 'hob-balay-3eb865');
+        userPack.fridge = PRODUCTS.find(p => p.id === 'fridge-lg-inverter');
+      } else if (type === 'premium') {
+        userPack.tv = PRODUCTS.find(p => p.id === 'tv-lg-oled-c4');
+        userPack.oven = PRODUCTS.find(p => p.id === 'oven-bosch-serie6');
+        userPack.hob = PRODUCTS.find(p => p.id === 'hob-bosch-combizone');
+        userPack.fridge = PRODUCTS.find(p => p.id === 'fridge-bosch-kgn39');
+      } else if (type === 'design') {
+        userPack.tv = PRODUCTS.find(p => p.id === 'tv-samsung-s90d');
+        userPack.oven = PRODUCTS.find(p => p.id === 'oven-siemens-iq500');
+        userPack.hob = PRODUCTS.find(p => p.id === 'hob-siemens-combizone');
+        userPack.fridge = PRODUCTS.find(p => p.id === 'fridge-samsung-spacemax');
+      } else if (type === 'economy') {
+        userPack.tv = PRODUCTS.find(p => p.id === 'tv-tcl-c655');
+        userPack.oven = PRODUCTS.find(p => p.id === 'oven-teka-pirolitico');
+        userPack.hob = PRODUCTS.find(p => p.id === 'hob-teka-ibc64000');
+        userPack.fridge = PRODUCTS.find(p => p.id === 'fridge-hisense-rb390');
+      }
+      updatePackUI();
+      renderProducts();
+      togglePackDrawer(true);
+    }
+
+    function togglePackDrawer(forceOpen = null) {
+      const drawer = document.getElementById('pack-drawer');
+      const backdrop = document.getElementById('pack-drawer-backdrop');
+      const isOpen = !drawer.classList.contains('translate-x-full');
+
+      if (forceOpen === true || (!isOpen && forceOpen === null)) {
+        drawer.classList.remove('translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        drawer.classList.add('translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    function openImageModal(src, title) {
+      document.getElementById('image-modal-src').src = src;
+      document.getElementById('image-modal-title').innerText = title;
+      document.getElementById('image-modal').classList.remove('hidden');
+      document.getElementById('image-modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeImageModal() {
+      document.getElementById('image-modal').classList.add('hidden');
+      document.getElementById('image-modal-backdrop').classList.add('hidden');
+    }
+
+    function openTipsModal() {
+      document.getElementById('tips-modal').classList.remove('hidden');
+      document.getElementById('tips-modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeTipsModal() {
+      document.getElementById('tips-modal').classList.add('hidden');
+      document.getElementById('tips-modal-backdrop').classList.add('hidden');
+    }
+
+    function openBshHobModal() {
+      document.getElementById('bsh-hob-modal').classList.remove('hidden');
+      document.getElementById('bsh-hob-modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeBshHobModal() {
+      document.getElementById('bsh-hob-modal').classList.add('hidden');
+      document.getElementById('bsh-hob-modal-backdrop').classList.add('hidden');
+    }
+
+    function openOvenComparisonModal() {
+      document.getElementById('oven-comparison-modal').classList.remove('hidden');
+      document.getElementById('oven-comparison-modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeOvenComparisonModal() {
+      document.getElementById('oven-comparison-modal').classList.add('hidden');
+      document.getElementById('oven-comparison-modal-backdrop').classList.add('hidden');
+    }
+
+    function openOledComparisonModal() {
+      document.getElementById('oled-comparison-modal').classList.remove('hidden');
+      document.getElementById('oled-comparison-modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeOledComparisonModal() {
+      document.getElementById('oled-comparison-modal').classList.add('hidden');
+      document.getElementById('oled-comparison-modal-backdrop').classList.add('hidden');
+    }
+
+    function openFridgeComparisonModal() {
+      document.getElementById('fridge-comparison-modal').classList.remove('hidden');
+      document.getElementById('fridge-comparison-modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeFridgeComparisonModal() {
+      document.getElementById('fridge-comparison-modal').classList.add('hidden');
+      document.getElementById('fridge-comparison-modal-backdrop').classList.add('hidden');
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeImageModal();
+        closeTipsModal();
+        closeBshHobModal();
+        closeOvenComparisonModal();
+        closeFridgeComparisonModal();
+        closeOledComparisonModal();
+        if (typeof togglePackDrawer === 'function') togglePackDrawer(false);
+      }
+    });
+
+    function copyPackSummary() {
+      let text = "=== O MEU PACK DE ELETRODOMÉSTICOS (NOVA CASA) ===\n\n";
+      let total = 0;
+      
+      const cats = [
+        { key: 'tv', label: '1. Televisão' },
+        { key: 'oven', label: '2. Forno Encastrado' },
+        { key: 'hob', label: '3. Placa de Indução' },
+        { key: 'fridge', label: '4. Frigorífico Combinado' }
+      ];
+
+      cats.forEach(c => {
+        const item = userPack[c.key];
+        if (item) {
+          text += `${c.label}: ${item.title} (${item.priceRange})\n`;
+          total += item.priceAvg;
+        } else {
+          text += `${c.label}: (Ainda não selecionado)\n`;
+        }
+      });
+
+      text += `\nTotal Estimado Médio: ~${total} €\n`;
+      text += "Comparador KuantoKusta: https://www.kuantokusta.pt\n";
+
+      navigator.clipboard.writeText(text).then(() => {
+        alert("Resumo do pack copiado para a área de transferência!");
+      }).catch(() => {
+        prompt("Copie o resumo abaixo:", text);
+      });
+    }
+  </script>
+</body>
+</html>

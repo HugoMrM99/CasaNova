@@ -1,0 +1,84 @@
+# Materiais com cores fiéis às fotografias reais
+newmtl mat_carvalho
+Ka 0.30 0.25 0.18
+Kd 0.77 0.62 0.43
+Ks 0.20 0.20 0.20
+Ns 40
+d 1.0
+
+newmtl mat_calacatta
+Ka 0.35 0.35 0.35
+Kd 0.96 0.95 0.93
+Ks 0.60 0.60 0.60
+Ns 90
+d 1.0
+
+newmtl mat_varanda_piso
+Ka 0.25 0.25 0.25
+Kd 0.66 0.64 0.60
+Ks 0.15 0.15 0.15
+Ns 20
+d 1.0
+
+newmtl mat_paredes_int
+Ka 0.38 0.38 0.38
+Kd 0.97 0.97 0.96
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+
+newmtl mat_fachada
+Ka 0.30 0.30 0.30
+Kd 0.84 0.83 0.81
+Ks 0.10 0.10 0.10
+Ns 15
+d 1.0
+
+newmtl mat_caixilharia
+Ka 0.15 0.15 0.15
+Kd 0.14 0.15 0.17
+Ks 0.60 0.60 0.60
+Ns 70
+d 1.0
+
+newmtl mat_vidro
+Ka 0.10 0.15 0.20
+Kd 0.85 0.92 0.96
+Ks 0.95 0.95 0.95
+Ns 120
+d 0.30
+
+newmtl mat_lacado_branco
+Ka 0.35 0.35 0.35
+Kd 0.98 0.98 0.98
+Ks 0.35 0.35 0.35
+Ns 70
+d 1.0
+
+newmtl mat_backsplash
+Ka 0.30 0.28 0.25
+Kd 0.84 0.78 0.72
+Ks 0.20 0.20 0.20
+Ns 30
+d 1.0
+
+newmtl mat_louca_sanitaria
+Ka 0.35 0.35 0.35
+Kd 1.00 1.00 1.00
+Ks 0.85 0.85 0.85
+Ns 100
+d 1.0
+
+newmtl mat_bancada_pedra
+Ka 0.30 0.30 0.30
+Kd 0.94 0.93 0.91
+Ks 0.40 0.40 0.40
+Ns 60
+d 1.0
+
+newmtl mat_inox
+Ka 0.30 0.30 0.30
+Kd 0.88 0.89 0.91
+Ks 0.95 0.95 0.95
+Ns 150
+d 1.0

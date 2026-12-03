@@ -1,0 +1,203 @@
+{
+  "identificacao": {
+    "condominio": "Solaris Condomínio",
+    "fracao": "N",
+    "bloco": "Bloco 2 (Lote 8E - Entrada 2)",
+    "andar": "2º Andar Direito",
+    "lugar_garagem": "Nº 23 (Piso -1)",
+    "artigo_matricial": "3121-N (Urgezes, Guimarães)",
+    "crp_registo": "1886",
+    "licenca_utilizacao": "U/644/2026 (Processo P217/2026, 12/05/2026)",
+    "tipologia_real": "T3",
+    "ano_construcao": 2026
+  },
+  "areas_oficiais": {
+    "area_bruta_habitacao_lu": 148.03,
+    "area_bruta_privativa_cpu": 133.78,
+    "area_bruta_dependente_cpu": 28.13,
+    "area_garagem_n23": 13.88,
+    "nota_certificado_energetico": "O Certificado Energético SCE400954123 contém lapso grave de classificação ao declarar erradamente T2 com 104,37m2; a tipologia e áreas válidas são as da Licença de Utilização e Caderneta Predial (T3 com 148,03m2 brutos)."
+  },
+  "divisoes": [
+    {
+      "id": "sala",
+      "nome": "Sala Comum (Estar e Jantar)",
+      "area_m2": 34.0,
+      "dimensoes_estimadas": "4.70m x 7.23m",
+      "pavimento": "Flutuante de Carvalho",
+      "orientacao": "Sul / Poente",
+      "camera_pos": [
+        2.35,
+        1.6,
+        10.8
+      ],
+      "camera_target": [
+        2.35,
+        1.3,
+        14.4
+      ]
+    },
+    {
+      "id": "varanda",
+      "nome": "Varanda Panorâmica",
+      "area_m2": 14.25,
+      "dimensoes_estimadas": "6.00m x 2.37m",
+      "pavimento": "Mosaico Cerâmico Técnico Antiderrapante",
+      "orientacao": "Sul (Sol pleno e vistas desafogadas)",
+      "camera_pos": [
+        3.0,
+        1.6,
+        15.5
+      ],
+      "camera_target": [
+        3.0,
+        1.2,
+        17.5
+      ]
+    },
+    {
+      "id": "cozinha",
+      "nome": "Cozinha Equipada",
+      "area_m2": 12.0,
+      "dimensoes_estimadas": "2.40m x 5.00m",
+      "pavimento": "Cerâmico Retificado Mármore Calacatta",
+      "orientacao": "Sul / Interior",
+      "camera_pos": [
+        5.6,
+        1.6,
+        11.9
+      ],
+      "camera_target": [
+        6.9,
+        1.2,
+        11.9
+      ]
+    },
+    {
+      "id": "lavandaria",
+      "nome": "Lavandaria Técnica",
+      "area_m2": 3.89,
+      "dimensoes_estimadas": "1.75m x 2.22m",
+      "pavimento": "Cerâmico com Ripado Exterior de Ventilação",
+      "orientacao": "Sul",
+      "camera_pos": [
+        8.2,
+        1.6,
+        15.5
+      ],
+      "camera_target": [
+        8.2,
+        1.5,
+        16.6
+      ]
+    },
+    {
+      "id": "suite",
+      "nome": "Suite Principal (Quarto Casal)",
+      "area_m2": 14.06,
+      "dimensoes_estimadas": "3.65m x 3.85m",
+      "pavimento": "Flutuante de Carvalho",
+      "orientacao": "Norte (Silenciosa e fresca)",
+      "camera_pos": [
+        1.8,
+        1.6,
+        1.9
+      ],
+      "camera_target": [
+        1.8,
+        1.2,
+        0.0
+      ]
+    },
+    {
+      "id": "is01",
+      "nome": "Casa de Banho da Suite (IS01)",
+      "area_m2": 5.0,
+      "dimensoes_estimadas": "1.75m x 2.85m",
+      "pavimento": "Cerâmico Retificado Mármore Calacatta 120x120",
+      "orientacao": "Poente / Interior",
+      "camera_pos": [
+        0.9,
+        1.6,
+        5.4
+      ],
+      "camera_target": [
+        0.9,
+        1.2,
+        6.5
+      ]
+    },
+    {
+      "id": "quarto_meio",
+      "nome": "Quarto 3 (Centro / Meio)",
+      "area_m2": 11.95,
+      "dimensoes_estimadas": "3.05m x 3.92m",
+      "pavimento": "Flutuante de Carvalho",
+      "orientacao": "Norte",
+      "camera_pos": [
+        5.3,
+        1.6,
+        1.9
+      ],
+      "camera_target": [
+        5.3,
+        1.2,
+        0.0
+      ]
+    },
+    {
+      "id": "quarto_direito",
+      "nome": "Quarto 2 (Nordeste / Direito)",
+      "area_m2": 13.58,
+      "dimensoes_estimadas": "3.45m x 3.94m",
+      "pavimento": "Flutuante de Carvalho",
+      "orientacao": "Norte / Nascente",
+      "camera_pos": [
+        8.2,
+        1.6,
+        1.9
+      ],
+      "camera_target": [
+        8.2,
+        1.2,
+        0.0
+      ]
+    },
+    {
+      "id": "is02",
+      "nome": "Casa de Banho Geral (IS02)",
+      "area_m2": 6.0,
+      "dimensoes_estimadas": "3.30m x 1.82m",
+      "pavimento": "Cerâmico Retificado Mármore Calacatta 120x120",
+      "orientacao": "Interior",
+      "camera_pos": [
+        3.5,
+        1.6,
+        6.1
+      ],
+      "camera_target": [
+        2.2,
+        1.0,
+        6.1
+      ]
+    },
+    {
+      "id": "hall_circulacao",
+      "nome": "Hall de Entrada e Circulação",
+      "area_m2": 9.5,
+      "dimensoes_estimadas": "Distribuição Central",
+      "pavimento": "Flutuante de Carvalho",
+      "orientacao": "Interior",
+      "camera_pos": [
+        5.7,
+        1.6,
+        7.8
+      ],
+      "camera_target": [
+        2.35,
+        1.4,
+        10.5
+      ]
+    }
+  ]
+}

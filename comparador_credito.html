@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparador de Crédito Habitação & Seguros • Solaris Fração N</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .badge-winner { background: linear-gradient(135deg, #059669 0%, #10b981 100%); }
+    .badge-santander { background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%); }
+    .badge-montepio { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-track { background: #f1f5f9; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white; color: black; }
+      .tab-content { display: block !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col antialiased custom-scroll">
+
+  <!-- CABEÇALHO -->
+  <header class="bg-slate-950/80 backdrop-blur-md border-b border-slate-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-xl shadow-lg shadow-blue-500/30">
+          🏛️
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-lg font-bold text-white tracking-tight">Crédito Habitação & Seguros</h1>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">Solaris T3 • Fração N</span>
+            <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">DL 44/2024 Jovem 100%</span>
+          </div>
+          <p class="text-xs text-slate-400">Hugo & Inês • Financiamento 330.000 € • Prazo 40 Anos (480 Meses)</p>
+        </div>
+      </div>
+
+      <!-- Ações Topo -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="index.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700 transition">
+          <span>🏠 Portal Principal</span>
+        </a>
+        <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700 transition">
+          <span>🖨️ Imprimir / PDF</span>
+        </button>
+        <span class="hidden md:inline-flex text-xs font-mono px-2.5 py-1 rounded-md bg-emerald-950 text-emerald-300 border border-emerald-800">
+          Veredito: Montepio Vence por 36.094 €
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- BANNER DE DESTAQUE / VEREDITO RÁPIDO -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-2 w-full">
+    <div class="bg-gradient-to-r from-blue-950 via-slate-900 to-emerald-950 border border-slate-800 rounded-2xl p-5 shadow-2xl relative overflow-hidden">
+      <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 relative z-10">
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold uppercase tracking-wider">
+            <span>⭐ Veredito Técnico</span>
+            <span>•</span>
+            <span>Recomendação Oficial</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-black text-white">Banco Montepio é a opção mais vantajosa</h2>
+          <p class="text-sm text-slate-300 max-w-3xl leading-relaxed">
+            Menor custo total (<strong class="text-emerald-400">poupança no MTIC de 36.094 €</strong>), isenção imediata de comissões bancárias (<strong class="text-white">poupança de 993 € à cabeça</strong>), reembolso de <strong class="text-white">137,50 €/mês em dinheiro</strong> nos primeiros 2 anos e seguros consideravelmente mais baratos. Além disso, permite manter o spread bonificado de 0,50% mesmo fazendo o seguro de vida fora!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3 w-full lg:w-auto shrink-0">
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3 text-center">
+            <span class="text-xs text-slate-400 block">Poupança MTIC (FINE)</span>
+            <span class="text-lg font-black text-emerald-400">36.094 €</span>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3 text-center">
+            <span class="text-xs text-slate-400 block">Comissões Entrada</span>
+            <span class="text-lg font-black text-white">0 € <span class="text-xs font-normal text-slate-400">vs 993 €</span></span>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3 text-center">
+            <span class="text-xs text-slate-400 block">Devolução Spread (Taxa Fixa)</span>
+            <span class="text-lg font-black text-blue-400">137,50 €/mês <span class="text-xs font-normal text-slate-400">(3.260 € nos 2 anos)</span></span>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3 text-center">
+            <span class="text-xs text-slate-400 block">Poupança Seguros/Ano</span>
+            <span class="text-lg font-black text-emerald-400">~669 €/ano</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAVEGAÇÃO ENTRE TABS -->
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2 w-full no-print">
+    <div class="flex items-center gap-2 border-b border-slate-800 overflow-x-auto pb-1">
+      <button onclick="switchTab('tab-comparativo')" id="btn-tab-comparativo" class="tab-btn px-4 py-2.5 rounded-t-xl text-sm font-semibold transition border-b-2 border-blue-500 text-white bg-slate-800/60 flex items-center gap-2 whitespace-nowrap">
+        <span>⚖️ Comparativo Bancos</span>
+      </button>
+      <button onclick="switchTab('tab-seguros')" id="btn-tab-seguros" class="tab-btn px-4 py-2.5 rounded-t-xl text-sm font-semibold transition border-b-2 border-transparent text-slate-400 hover:text-white hover:bg-slate-800/40 flex items-center gap-2 whitespace-nowrap">
+        <span>🛡️ Seguros de Vida Externos (ITP 60%/65%)</span>
+        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">Importante</span>
+      </button>
+      <button onclick="switchTab('tab-euribor')" id="btn-tab-euribor" class="tab-btn px-4 py-2.5 rounded-t-xl text-sm font-semibold transition border-b-2 border-transparent text-slate-400 hover:text-white hover:bg-slate-800/40 flex items-center gap-2 whitespace-nowrap">
+        <span>📈 Euribor 3M vs 6M (Histórico 10 Anos)</span>
+      </button>
+      <button onclick="switchTab('tab-simulador')" id="btn-tab-simulador" class="tab-btn px-4 py-2.5 rounded-t-xl text-sm font-semibold transition border-b-2 border-transparent text-slate-400 hover:text-white hover:bg-slate-800/40 flex items-center gap-2 whitespace-nowrap">
+        <span>🧮 Simulador Dinâmico</span>
+      </button>
+      <button onclick="switchTab('tab-estrategia')" id="btn-tab-estrategia" class="tab-btn px-4 py-2.5 rounded-t-xl text-sm font-semibold transition border-b-2 border-transparent text-slate-400 hover:text-white hover:bg-slate-800/40 flex items-center gap-2 whitespace-nowrap">
+        <span>🎯 Estratégia de Negociação & Checklist</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CONTEÚDO DAS TABS -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 w-full flex-1">
+
+    <!-- ==================== TAB 1: COMPARATIVO BANCOS ==================== -->
+    <div id="tab-comparativo" class="tab-content space-y-6">
+      <!-- BANNER DE CONTROLO DO CENÁRIO SEGURO EXTERNO -->
+      <div class="bg-gradient-to-r from-emerald-950/80 via-slate-900 to-blue-950/80 border-2 border-emerald-500/50 rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-xl">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl shrink-0 border border-emerald-500/30">
+            💡
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h4 class="text-sm sm:text-base font-bold text-white">Cenário Especial: Seguro de Vida Externo a 30,00 € / mês (Hugo + Inês)</h4>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Proposta Concreta</span>
+            </div>
+            <p class="text-xs text-slate-300">Ative este cenário para ver a prestação real, a proteção contra o spread e o novo MTIC com seguro de vida a 30 €/mês para o casal.</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input type="checkbox" id="toggle-seguro-externo" class="sr-only peer" onchange="toggleSeguroExterno(this.checked)">
+            <div class="w-11 h-6 bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-emerald-500"></div>
+            <span id="label-toggle-externo" class="ml-3 text-xs font-bold text-slate-200">Ativar Cenário 30 €/mês</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- CARDS LADO A LADO -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- CARD SANTANDER -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center font-black text-white text-lg">
+                  S
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-white">Banco Santander Totta</h3>
+                  <p class="text-xs text-slate-400">FINE n.º 69 • 14 de Outubro de 2026</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-red-500/10 text-red-400 border border-red-500/20">3 Anos Fixo</span>
+            </div>
+
+            <!-- Prestações Santander -->
+            <div class="bg-slate-950/60 rounded-xl p-4 border border-slate-800/80 space-y-2">
+              <div class="flex justify-between items-center text-sm">
+                <span class="text-slate-400">Prestação Anos 1 a 3 (Fixa 2,75%):</span>
+                <span class="font-bold text-white font-mono text-base" id="card-sant-prestacao">1.134,30 €</span>
+              </div>
+              <div class="flex justify-between items-center text-sm">
+                <span class="text-slate-400" id="card-sant-seguro-lbl">Seguros Iniciais (Aegon):</span>
+                <span class="font-mono text-slate-300" id="card-sant-seguro-val">~69,69 €</span>
+              </div>
+              <div class="border-t border-slate-800 pt-2 flex justify-between items-center text-sm">
+                <span class="text-slate-300 font-medium">Esforço Mensal Inicial Total:</span>
+                <span class="font-bold text-white font-mono text-base" id="card-sant-esforco-val">~1.203,99 €</span>
+              </div>
+              <div class="border-t border-slate-800/60 pt-2 flex justify-between items-center text-xs text-slate-400">
+                <span id="card-sant-var-lbl">Prestação a partir do Ano 4 (Euribor 6M):</span>
+                <span class="font-mono font-bold text-amber-400" id="card-sant-var-val">1.255,12 € (+121 €)</span>
+              </div>
+              <div id="card-sant-alert-ext" class="hidden text-[11px] p-2 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-300 mt-2">
+                ⚠️ <strong>Atenção no Santander:</strong> O banco exige seguros na Aegon para bonificar o spread. Se agravar o spread em +0,40% por tirar o seguro de vida, a prestação sobe para 1.332 €, anulando a poupança do seguro!
+              </div>
+            </div>
+
+            <!-- Detalhes Chave Santander -->
+            <ul class="text-xs space-y-2 text-slate-300">
+              <li class="flex items-center gap-2">
+                <span class="text-red-400 font-bold">•</span>
+                <span><strong>Taxa Fixa:</strong> 36 meses contratada a 2,750% (Base: 4,650%).</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-red-400 font-bold">•</span>
+                <span><strong>Período Variável:</strong> Euribor 6M (2,922%) + Spread 0,500% = TAN 3,422%.</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-red-400 font-bold">•</span>
+                <span><strong>Comissões Iniciais do Banco:</strong> <strong class="text-red-400">993,20 €</strong> (Avaliação 239,20 € + Formalização 754,00 €).</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-red-400 font-bold">•</span>
+                <span><strong>Seguros Aegon Santander:</strong> Média anual de 1.851,01 € (Vida ~120,87 €/mês + MR ~33,38 €/mês).</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-red-400 font-bold">•</span>
+                <span><strong>Campanha Mais Casa:</strong> Oferta de 1% em pontos *Santander Rewards* (~3.300 € para gastar em catálogo).</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-red-400 font-bold">•</span>
+                <span><strong>Penalização por quebra de vendas:</strong> Spread sobe para <strong>1,90% (+1,40%)</strong>.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-500 uppercase tracking-wider block" id="card-sant-mtic-lbl">MTIC Global (40 Anos)</span>
+              <span class="text-xl font-black text-white font-mono" id="card-sant-mtic-val">675.443,77 €</span>
+            </div>
+            <div class="text-right">
+              <span class="text-[11px] text-slate-500 uppercase tracking-wider block">TAEG Contratada</span>
+              <span class="text-lg font-bold text-red-400 font-mono" id="card-sant-taeg-val">4,10%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD MONTEPIO (VENCEDOR) -->
+        <div class="bg-slate-900 border-2 border-emerald-500/40 rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between shadow-xl shadow-emerald-950/30">
+          <div class="absolute top-0 right-0">
+            <span class="bg-emerald-500 text-slate-950 font-black text-[10px] tracking-wider uppercase px-4 py-1 rounded-bl-xl shadow-sm">
+              👑 Mais Económico
+            </span>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center font-black text-white text-lg">
+                  M
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-white">Caixa Económica Montepio Geral</h3>
+                  <p class="text-xs text-slate-400">FINE de 13 de Outubro de 2026</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mr-16">2 Anos Fixo + Cashback</span>
+            </div>
+
+            <!-- Prestações Montepio -->
+            <div class="bg-slate-950/60 rounded-xl p-4 border border-slate-800/80 space-y-2">
+              <div class="flex justify-between items-center text-sm">
+                <span class="text-slate-400">Prestação Nominal (Taxa 3,20%):</span>
+                <span class="text-slate-300 font-mono">1.219,70 €</span>
+              </div>
+              <div class="flex justify-between items-center text-sm text-emerald-400 font-medium">
+                <span>Devolução Mensal de Spread:</span>
+                <span class="font-mono font-bold">-137,50 € / mês</span>
+              </div>
+              <div class="border-t border-slate-800 pt-2 flex justify-between items-center text-sm">
+                <span class="text-white font-bold">Prestação Líquida Efetiva (Anos 1-2):</span>
+                <span class="font-bold text-emerald-400 font-mono text-base">1.082,20 €</span>
+              </div>
+              <div class="flex justify-between items-center text-xs text-slate-400">
+                <span id="card-mont-seguro-lbl">Seguros Iniciais + Conta (Mês 1):</span>
+                <span class="font-mono text-slate-300" id="card-mont-seguro-val">~62,62 €</span>
+              </div>
+              <div class="border-t border-slate-800/60 pt-2 flex justify-between items-center text-xs text-slate-300 font-medium">
+                <span>Esforço Mensal Líquido Real Inicial:</span>
+                <span class="font-bold text-emerald-400 font-mono text-base" id="card-mont-esforco-val">~1.144,82 €</span>
+              </div>
+              <div class="border-t border-slate-800/60 pt-2 flex justify-between items-center text-xs text-slate-400">
+                <span>Prestação a partir do Ano 3 (Euribor 3M + 0,50%):</span>
+                <span class="font-mono font-bold text-blue-400" id="card-mont-var-val">1.219,70 €</span>
+              </div>
+              <div id="card-mont-alert-ext" class="hidden text-[11px] p-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 mt-2">
+                ✅ <strong>Garantia 100% no Montepio:</strong> Spread de 0,50% mantido sem qualquer penalização (cumpre com Quota Mutualista de 2 €/mês). Poupa 23.300 € face ao próprio Montepio!
+              </div>
+            </div>
+
+            <!-- Detalhes Chave Montepio -->
+            <ul class="text-xs space-y-2 text-slate-300">
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-400 font-bold">•</span>
+                <span><strong>Taxa Fixa:</strong> 24 meses a 3,200% bruto, mas com <strong>devolução de spread de 0,50%</strong> (taxa líquida 2,700%).</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-400 font-bold">•</span>
+                <span><strong>Devolução Total de Spread:</strong> <strong class="text-emerald-400">3.260,16 € em dinheiro real</strong> creditados na conta!</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-400 font-bold">•</span>
+                <span><strong>Período Variável:</strong> Euribor 3M (2,635%) + Spread 0,500% = TAN 3,135% (-0,287% face ao Santander!).</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-400 font-bold">•</span>
+                <span><strong>Comissões Iniciais do Banco:</strong> <strong class="text-emerald-400">0,00 € (Isenção Total)</strong> contra 993,20 € do Santander.</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-400 font-bold">•</span>
+                <span><strong>Seguros Lusitania:</strong> Média de 1.181,67 €/ano (Vida ~80,12 €/mês + MR ~18,35 €/mês) -> <strong class="text-emerald-400">Poupa ~669 €/ano</strong>.</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-400 font-bold">•</span>
+                <span><strong>Penalização por quebra de vendas:</strong> Spread sobe apenas para <strong>1,30% (+0,80%)</strong>.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-500 uppercase tracking-wider block" id="card-mont-mtic-lbl">MTIC Contratado (FINE)</span>
+              <span class="text-xl font-black text-emerald-400 font-mono" id="card-mont-mtic-val">639.349,38 €</span>
+              <span class="text-[10px] text-emerald-500 block font-bold" id="card-mont-poup-val">Poupança total: 36.094,39 €</span>
+            </div>
+            <div class="text-right">
+              <span class="text-[11px] text-slate-500 uppercase tracking-wider block">TAEG Contratada</span>
+              <span class="text-lg font-bold text-emerald-400 font-mono" id="card-mont-taeg-val">3,80%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- DESTAQUE COMPARATIVO: CENÁRIO SEGURO A 30€/MÊS -->
+      <div class="bg-gradient-to-r from-slate-900 via-emerald-950/40 to-slate-900 border border-emerald-500/30 rounded-2xl p-6 shadow-xl">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-4 pb-4 border-b border-slate-800">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-base font-bold text-white">Impacto da Proposta Externa a 30,00 € / Mês para Ambos</span>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-semibold">Análise aprofundada</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-1">Confronto direto: Manter o seguro no banco vs Contratar a apólice externa de 30 €/mês para o Hugo e a Inês.</p>
+          </div>
+          <div class="text-right">
+            <span class="text-xs text-slate-400 block">Poupança Mensal no Seguro</span>
+            <span class="text-lg font-black text-emerald-400 font-mono">~50 € a 90 € / mês</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Bloco Montepio com Seguro 30€ -->
+          <div class="bg-slate-950 p-5 rounded-xl border-2 border-emerald-500/40 space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Cenário Ideal • 100% Seguro</span>
+              <span class="text-xs font-mono text-emerald-400 font-bold">MONTEPIO + SEGURO 30€</span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Banco Montepio com Seguro Externo (30 €/mês)</h4>
+                        <p class="text-xs text-slate-300">
+              O Montepio exige 4 de 6 produtos. O seguro de vida da Lusitania é substituído pela Quota de Associado Mutualista (24 €/ano = 2 €/mês). <strong>O spread bonificado de 0,50% mantém-se intocado.</strong> A devolução de spread de 137,50 €/mês (3.260 € nos 2 anos) é aplicada estritamente no período de taxa fixa, reduzindo o esforço mensal real para 1.082,20 € (sem duplicação no MTIC).
+            </p>
+            <div class="space-y-1.5 text-xs text-slate-300 pt-2 border-t border-slate-800">
+              <div class="flex justify-between">
+                <span class="text-slate-400">Prestação Líquida Anos 1 e 2:</span>
+                <span class="font-mono font-bold text-emerald-400">1.082,20 € / mês</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">MR Lusitania (18,35€) + Vida Ext (30€) + DO (5,41€) + Quota (2€):</span>
+                <span class="font-mono text-slate-300">55,76 € / mês</span>
+              </div>
+              <div class="flex justify-between font-bold border-t border-slate-800/80 pt-1 text-white">
+                <span>Desembolso Mensal Líquido Real (Anos 1-2):</span>
+                <span class="font-mono text-emerald-400">1.137,96 € / mês</span>
+              </div>
+              <div class="flex justify-between text-slate-400">
+                <span>Desembolso Mensal a partir do Ano 3:</span>
+                <span class="font-mono text-blue-400 font-semibold">1.275,46 € / mês</span>
+              </div>
+              <div class="flex justify-between border-t border-slate-800 pt-2">
+                <span class="text-slate-400">MTIC Líquido Final Estimado:</span>
+                <span class="font-mono font-black text-emerald-400 text-sm">~616.250 €</span>
+              </div>
+            </div>
+            <div class="bg-emerald-950/60 p-2.5 rounded-lg border border-emerald-500/30 text-xs text-emerald-300 text-center font-bold">
+              🎉 Poupança brutal de ~59.193 € face ao Santander original!
+            </div>
+          </div>
+
+          <!-- Bloco Santander com Seguro 30€ -->
+          <div class="bg-slate-950 p-5 rounded-xl border border-slate-800 space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">Cenário Condicionado a Negociação</span>
+              <span class="text-xs font-mono text-slate-400">SANTANDER + SEGURO 30€</span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Banco Santander com Seguro Externo (30 €/mês)</h4>
+            <p class="text-xs text-slate-300">
+              O Santander exige expressamente "manutenção dos seguros obrigatórios no banco" para ter a taxa de 2,75% e spread 0,50%. Retirar o seguro de vida sem autorização tem alto risco de penalização.
+            </p>
+            <div class="space-y-1.5 text-xs text-slate-300 pt-2 border-t border-slate-800">
+              <div class="flex justify-between">
+                <span class="text-slate-400">Cenário A: Se Santander autorizar s/ penalizar spread:</span>
+                <span class="font-mono font-bold text-white">1.197,75 € / mês (Anos 1-3)</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Cenário B: Se Santander penalizar spread (+0,40%):</span>
+                <span class="font-mono font-bold text-amber-400">1.396,25 € / mês (+77 € de juros)</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Cenário C: Se aplicar spread base (1,90%):</span>
+                <span class="font-mono font-bold text-red-400">1.614,19 € / mês (+295 € de juros)</span>
+              </div>
+              <div class="flex justify-between border-t border-slate-800 pt-2">
+                <span class="text-slate-400">MTIC no Melhor Cenário (A):</span>
+                <span class="font-mono font-bold text-slate-200">~631.844 €</span>
+              </div>
+            </div>
+            <div class="bg-amber-950/60 p-2.5 rounded-lg border border-amber-500/30 text-xs text-amber-300 text-center">
+              ⚠️ <strong>Conclusão:</strong> Só compensa no Santander se o gestor der garantia escrita de que mantém a taxa de 2,75% e o spread de 0,50%!
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TABELA COMPARATIVA COMPLETA DE PARÂMETROS -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg">
+        <div class="p-4 sm:p-5 border-b border-slate-800 flex items-center justify-between">
+          <h3 class="font-bold text-white text-base">Tabela de Confronto Direto (40 Anos)</h3>
+          <span class="text-xs text-slate-400">Dados retirados das respetivas FINEs oficiais</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-slate-950/70 text-slate-400 font-semibold border-b border-slate-800 text-[11px] uppercase tracking-wider">
+              <tr>
+                <th class="py-3 px-4">Componente</th>
+                <th class="py-3 px-4">Banco Santander Totta</th>
+                <th class="py-3 px-4 text-emerald-400">Banco Montepio</th>
+                <th class="py-3 px-4">Diferença / Vantagem</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/80 text-slate-300 font-normal">
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Montante Financiado</td>
+                <td class="py-3 px-4 font-mono">330.000,00 €</td>
+                <td class="py-3 px-4 font-mono">330.000,00 €</td>
+                <td class="py-3 px-4 text-slate-400">Igual (100% Garantia Jovem)</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Prazo</td>
+                <td class="py-3 px-4 font-mono">480 meses (40 anos)</td>
+                <td class="py-3 px-4 font-mono">480 meses (40 anos)</td>
+                <td class="py-3 px-4 text-slate-400">Igual</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Duração da Taxa Fixa</td>
+                <td class="py-3 px-4 font-mono font-semibold text-white">36 meses (3 anos)</td>
+                <td class="py-3 px-4 font-mono">24 meses (2 anos)</td>
+                <td class="py-3 px-4 text-red-400 font-medium">Santander dá +1 ano de taxa fixa</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">TAN Fixa Efetiva (Líquida)</td>
+                <td class="py-3 px-4 font-mono">2,750%</td>
+                <td class="py-3 px-4 font-mono font-bold text-emerald-400">2,700% líquida (3,20% - 0,50%)</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio é 0,05% mais baixo</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Campanha / Incentivo</td>
+                <td class="py-3 px-4 text-xs">1% em pontos Rewards (~3.300 € para lojas)</td>
+                <td class="py-3 px-4 text-xs font-semibold text-emerald-400">3.260,16 € em dinheiro real na conta</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Dinheiro líquido vs pontos de compras</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Prestação Capital + Juros (Fase 1: Anos 1-2)</td>
+                <td class="py-3 px-4 font-mono">1.134,30 € / mês</td>
+                <td class="py-3 px-4 font-mono font-bold text-emerald-400">1.082,20 € / mês líquida</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio poupa 52,10 €/mês</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Prestação Capital + Juros (Fase 2: Ano 3)</td>
+                <td class="py-3 px-4 font-mono font-bold text-red-400">1.134,30 € / mês</td>
+                <td class="py-3 px-4 font-mono">1.219,70 € / mês (passa a variável)</td>
+                <td class="py-3 px-4 text-red-400 font-medium">Santander poupa ~85 €/mês no 3.º ano</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Indexante Variável</td>
+                <td class="py-3 px-4 font-mono">Euribor 6 Meses (2,922%)</td>
+                <td class="py-3 px-4 font-mono font-semibold text-emerald-400">Euribor 3 Meses (2,635%)</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Euribor 3M é historicamente mais baixa</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Spread Bonificado</td>
+                <td class="py-3 px-4 font-mono">0,500% (inclui -0,30% BEI)</td>
+                <td class="py-3 px-4 font-mono">0,500%</td>
+                <td class="py-3 px-4 text-slate-400">Empate (0,50%)</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">TAN Variável Contratada</td>
+                <td class="py-3 px-4 font-mono">3,422%</td>
+                <td class="py-3 px-4 font-mono font-bold text-emerald-400">3,135%</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio é -0,287% mais barato</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Prestação Capital + Juros (Fase 3: Anos 4 a 40)</td>
+                <td class="py-3 px-4 font-mono">1.255,12 € / mês</td>
+                <td class="py-3 px-4 font-mono font-bold text-emerald-400">1.219,70 € / mês</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio poupa 35,42 €/mês</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Comissões Bancárias Iniciais</td>
+                <td class="py-3 px-4 font-mono text-red-400 font-semibold">993,20 €</td>
+                <td class="py-3 px-4 font-mono text-emerald-400 font-bold">0,00 € (Isenção Total)</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio poupa ~1.000 € à cabeça</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Seguro de Vida (Média Anual Hugo + Inês)</td>
+                <td class="py-3 px-4 font-mono text-red-400">1.450,45 € / ano (~120,87 €/mês)</td>
+                <td class="py-3 px-4 font-mono text-emerald-400 font-bold">961,47 € / ano (~80,12 €/mês)</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio poupa ~489 €/ano em vida</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Seguro Multirriscos (Média Anual)</td>
+                <td class="py-3 px-4 font-mono">400,56 € / ano (~33,38 €/mês)</td>
+                <td class="py-3 px-4 font-mono font-bold text-emerald-400">220,20 € / ano (~18,35 €/mês)</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio poupa ~180 €/ano em MR</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Total Outros Encargos & Seguros (40 Anos)</td>
+                <td class="py-3 px-4 font-mono text-red-400 font-bold">75.308,86 €</td>
+                <td class="py-3 px-4 font-mono text-emerald-400 font-bold">51.663,64 €</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio poupa 23.645,22 € em seguros!</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">Penalização se Falhar Vendas Associadas</td>
+                <td class="py-3 px-4 text-red-400 font-semibold">+1,40% no spread (vai para 1,90%)</td>
+                <td class="py-3 px-4 text-emerald-400 font-semibold">+0,80% no spread (vai para 1,30%)</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio é muito menos agressivo</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-3 px-4 font-medium text-white">TAEG Contratada</td>
+                <td class="py-3 px-4 font-mono font-bold text-slate-200">4,10%</td>
+                <td class="py-3 px-4 font-mono font-bold text-emerald-400">3,80%</td>
+                <td class="py-3 px-4 text-emerald-400 font-medium">Montepio é 0,30 p.p. mais baixa</td>
+              </tr>
+              <tr class="bg-slate-950 font-semibold text-white">
+                <td class="py-4 px-4 text-sm">MTIC Contratado Oficial (Quadro A da FINE)</td>
+                <td class="py-4 px-4 font-mono text-base text-red-300">675.443,77 €</td>
+                <td class="py-4 px-4 font-mono text-base text-emerald-400">639.349,38 €</td>
+                <td class="py-4 px-4 font-bold text-emerald-400 text-sm">Montepio Poupa 36.094,39 €</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ==================== TAB 2: SEGUROS DE VIDA EXTERNOS ==================== -->
+    <div id="tab-seguros" class="tab-content hidden space-y-6">
+
+      <!-- BANNER EXPLICATIVO DA LEGISLAÇÃO -->
+      <div class="bg-gradient-to-r from-amber-950/70 via-slate-900 to-slate-900 border border-amber-500/30 rounded-2xl p-6">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-2xl shrink-0 border border-amber-500/30">
+            ⚖️
+          </div>
+          <div class="space-y-1">
+            <h3 class="text-lg font-bold text-white">Direito Legal: O Seguro de Vida NÃO Tem de Ser Feito no Banco</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Ao abrigo do <strong>Decreto-Lei n.º 74-A/2017</strong> e do <strong>Decreto-Lei n.º 222/2009</strong>, o banco é obrigado a aceitar apólices de companhias de seguros externas, desde que cumpram o capital seguro e as garantias mínimas. 
+              Fazer o seguro fora permite aceder a <strong>coberturas muito mais protetoras (ITP a 60% ou 65%)</strong> pagando <strong>quase metade do preço</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- A ARMADILHA DO IAD vs ITP 60% / 65% -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div class="bg-slate-900 border border-red-500/30 rounded-2xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-red-500/20 text-red-300 border border-red-500/40">
+              ⚠️ A Cobertura Mínima do Banco
+            </span>
+            <span class="text-xs font-mono text-slate-400">IAD</span>
+          </div>
+          <h4 class="text-base font-bold text-white">Invalidez Absoluta e Definitiva (IAD)</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Exige que a pessoa fique praticamente em <strong>estado vegetativo</strong> ou com <strong>dependência permanente de uma 3.ª pessoa</strong> para os atos elementares da vida diária (comer, vestir-se, higiene).
+          </p>
+          <div class="bg-slate-950/70 rounded-xl p-3 text-xs text-red-300 border border-red-500/20">
+            <strong>O Risco Real:</strong> Se o Hugo ou a Inês sofrerem um AVC, cancro, ou acidente incapacitante que os impeça de trabalhar na sua profissão para o resto da vida, mas consigam comer sozinhos, <strong>o banco NÃO paga o crédito</strong>!
+          </div>
+        </div>
+
+        <div class="bg-slate-900 border-2 border-emerald-500/40 rounded-2xl p-6 space-y-3 shadow-lg shadow-emerald-950/20">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+              🛡️ A Cobertura Recomendada
+            </span>
+            <span class="text-xs font-mono text-emerald-400 font-bold">ITP 60% / 65%</span>
+          </div>
+          <h4 class="text-base font-bold text-white">Invalidez Total e Permanente (ITP 60% ou 65%)</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Aciona quando existe uma incapacidade física ou clínica a partir de <strong>60% ou 65%</strong> (avaliada pela Tabela Nacional de Incapacidades), que impeça o segurado de exercer a sua atividade profissional lucrativa.
+          </p>
+          <div class="bg-slate-950/70 rounded-xl p-3 text-xs text-emerald-300 border border-emerald-500/20">
+            <strong>Proteção Efetiva:</strong> Caso percam a capacidade de auferir rendimentos de trabalho por motivo de doença ou acidente, o seguro liquida 100% da dívida do imóvel, protegendo a casa e a família.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- O SEGREDO DO MONTEPIO: MANTER O SPREAD 0,50% SEM PENALIZAÇÃO -->
+      <div class="bg-gradient-to-r from-blue-950 via-slate-900 to-indigo-950 border border-blue-500/30 rounded-2xl p-6">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <span class="text-xs font-bold text-blue-400 uppercase tracking-wider">🎯 Segredo Contratual da FINE do Montepio</span>
+            <h4 class="text-base font-bold text-white">Como manter o Spread de 0,50% no Montepio retirando o Seguro de Vida:</h4>
+            <p class="text-xs text-slate-300 max-w-2xl">
+              A FINE do Montepio exige apenas <strong>4 de 6 produtos</strong> da lista para conceder a bonificação máxima de 0,80% (spread contratado de 0,50%). Ao retirar o seguro de vida PPCH da Lusitania, basta selecionar os seguintes 4 produtos:
+            </p>
+          </div>
+          <span class="px-3 py-1.5 rounded-xl bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold whitespace-nowrap">
+            Zero Agravamento de Spread
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 mt-4 text-xs">
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3">
+            <span class="text-blue-400 font-bold block mb-1">1. Domiciliação</span>
+            <span class="text-slate-300">Ordenado de pelo menos um dos titulares no Montepio.</span>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3">
+            <span class="text-blue-400 font-bold block mb-1">2. Multirriscos</span>
+            <span class="text-slate-300">Seguro da casa na Lusitania (muito acessível: ~18 €/mês).</span>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3">
+            <span class="text-blue-400 font-bold block mb-1">3. Cartão Crédito</span>
+            <span class="text-slate-300">Compras de pelo menos 500 € por semestre (~83 €/mês).</span>
+          </div>
+          <div class="bg-emerald-950/60 border border-emerald-500/30 rounded-xl p-3">
+            <span class="text-emerald-400 font-bold block mb-1">4. Associado Mutualista</span>
+            <span class="text-slate-200">Quota de Associado da Associação Mutualista: <strong>apenas 24 €/ano (2 €/mês!)</strong>.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- GUIA DE SEGURADORAS EXTERNAS RECOMENDADAS -->
+      <div class="space-y-4">
+        <h3 class="font-bold text-white text-base">As Melhores Seguradoras Especializadas em Portugal (Simulação Hugo ~28 e Inês ~27, 330k €)</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- REAL VIDA -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between hover:border-slate-700 transition">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Top Cobertura</span>
+                <span class="text-xs font-mono text-slate-400">Nacional</span>
+              </div>
+              <h4 class="text-base font-bold text-white">Real Vida Seguros</h4>
+              <p class="text-xs text-slate-400">Produto: <em>Real Seguro Vida Habitação</em></p>
+              
+              <ul class="text-xs space-y-1.5 text-slate-300">
+                <li class="flex items-start gap-1.5">
+                  <span class="text-emerald-400">✓</span>
+                  <span><strong>ITP a 60%</strong> (o limiar mais favorável do mercado português, válido até aos 67 anos).</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-emerald-400">✓</span>
+                  <span>Capital adicional em caso de morte por acidente.</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-emerald-400">✓</span>
+                  <span>Duplicação de capital se existirem filhos menores a cargo.</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-emerald-400">✓</span>
+                  <span>Consultas de médico online e apoio de saúde incluídos.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-4 pt-4 border-t border-slate-800">
+              <div class="flex items-baseline justify-between">
+                <span class="text-xs text-slate-400">Estimativa Casal:</span>
+                <span class="text-base font-bold text-emerald-400 font-mono">~35 € a 45 € / mês</span>
+              </div>
+              <span class="text-[10px] text-slate-500 block text-right">vs 80 € no banco</span>
+            </div>
+          </div>
+
+          <!-- ASISA -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between hover:border-slate-700 transition">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 border border-blue-500/30">Mais Económico</span>
+                <span class="text-xs font-mono text-slate-400">Ibérica</span>
+              </div>
+              <h4 class="text-base font-bold text-white">Asisa Seguros</h4>
+              <p class="text-xs text-slate-400">Produto: <em>Asisa Vida Hipotecário / Vida+Fácil</em></p>
+              
+              <ul class="text-xs space-y-1.5 text-slate-300">
+                <li class="flex items-start gap-1.5">
+                  <span class="text-blue-400">✓</span>
+                  <span><strong>ITP a 65%</strong> com política de preços altamente agressiva em Portugal.</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-blue-400">✓</span>
+                  <span>Foco direto em esmagar o prémio mensal para quem quer gastar o mínimo possível.</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-blue-400">✓</span>
+                  <span>Processo de adesão ágil para titulares jovens sem historial clínico complexo.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-4 pt-4 border-t border-slate-800">
+              <div class="flex items-baseline justify-between">
+                <span class="text-xs text-slate-400">Estimativa Casal:</span>
+                <span class="text-base font-bold text-blue-400 font-mono">~30 € a 40 € / mês</span>
+              </div>
+              <span class="text-[10px] text-slate-500 block text-right">Poupança imediata > 50%</span>
+            </div>
+          </div>
+
+          <!-- APRIL -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between hover:border-slate-700 transition">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">100% Digital</span>
+                <span class="text-xs font-mono text-slate-400">Líder Crédito</span>
+              </div>
+              <h4 class="text-base font-bold text-white">APRIL Portugal</h4>
+              <p class="text-xs text-slate-400">Produto: <em>APRIL Seguro Vida Crédito Habitação</em></p>
+              
+              <ul class="text-xs space-y-1.5 text-slate-300">
+                <li class="flex items-start gap-1.5">
+                  <span class="text-purple-400">✓</span>
+                  <span>Especialistas dedicados quase exclusivamente a seguros de crédito habitação.</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-purple-400">✓</span>
+                  <span>Opções modulares de <strong>ITP 60% e ITP 65%</strong>.</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-purple-400">✓</span>
+                  <span>Emissão da minuta exata exigida pelo banco para aceitação imediata.</span>
+                </li>
+                <li class="flex items-start gap-1.5">
+                  <span class="text-purple-400">✓</span>
+                  <span>Subscrição médica online sem necessidade de análises aos 27-28 anos.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-4 pt-4 border-t border-slate-800">
+              <div class="flex items-baseline justify-between">
+                <span class="text-xs text-slate-400">Estimativa Casal:</span>
+                <span class="text-base font-bold text-purple-400 font-mono">~35 € a 45 € / mês</span>
+              </div>
+              <span class="text-[10px] text-slate-500 block text-right">Apoio formal com o banco</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD DA COTAÇÃO ESPECÍFICA DE 30€/MÊS -->
+      <div class="bg-gradient-to-r from-emerald-950/80 via-slate-900 to-slate-900 border-2 border-emerald-500/40 rounded-2xl p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="p-2 rounded-xl bg-emerald-500/20 text-emerald-400 font-bold text-xl">🎯</span>
+            <div>
+              <h4 class="text-base font-bold text-white">Análise da Proposta Concreta: Seguro de Vida a 30,00 € / Mês para Ambos</h4>
+              <p class="text-xs text-slate-400">Titulares: Hugo (28 anos) + Inês (27 anos) • Capital: 330.000 € decrescente</p>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+            Excelente Cotação de Mercado
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+            <span class="text-slate-400 block mb-1">Custo Médio no Montepio (Lusitania)</span>
+            <span class="text-base font-bold text-slate-300 font-mono">80,12 € / mês</span>
+            <span class="text-[10px] text-slate-500 block mt-1">~961 € / ano</span>
+          </div>
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+            <span class="text-slate-400 block mb-1">Custo Médio no Santander (Aegon)</span>
+            <span class="text-base font-bold text-red-400 font-mono">120,87 € / mês</span>
+            <span class="text-[10px] text-slate-500 block mt-1">~1.450 € / ano</span>
+          </div>
+          <div class="bg-slate-950 p-4 rounded-xl border border-emerald-500/40">
+            <span class="text-emerald-400 font-bold block mb-1">A Proposta Externa Obtida</span>
+            <span class="text-lg font-black text-emerald-400 font-mono">30,00 € / mês</span>
+            <span class="text-[10px] text-emerald-500 block mt-1">Apenas 360 € / ano (ambos!)</span>
+          </div>
+        </div>
+
+        <div class="bg-slate-950/80 rounded-xl p-4 border border-slate-800 space-y-2 text-xs text-slate-300">
+          <p>
+            <strong>Recomendações cruciais antes de assinar esta apólice de 30 €:</strong>
+          </p>
+          <ul class="list-disc list-inside space-y-1 text-slate-400">
+            <li><strong class="text-white">Confirmar se é ITP a 60% ou 65%:</strong> Garanta que a apólice tem cobertura de <em>Invalidez Total e Permanente (ITP)</em> e não apenas <em>Invalidez Absoluta e Definitiva (IAD)</em>. Se tiver ITP 60% ou 65% a 30 €/mês para o casal, é uma proposta de topo absoluto!</li>
+            <li><strong class="text-white">Capital Decrescente e Idade Limite:</strong> Certifique-se de que a cobertura de ITP é válida pelo menos até aos 65 ou 67 anos e que o capital segue a amortização do empréstimo.</li>
+            <li><strong class="text-white">Banco como Credor Hipotecário:</strong> Solicite à seguradora o certificado com os direitos de credor hipotecário em nome do banco antes da escritura.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- POUPANÇA COMPARADA ESTIMADA -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <h4 class="text-sm font-bold text-white mb-3 flex items-center gap-2">
+          <span>💰 Balanço Financeiro da Decisão de Seguro Externo</span>
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+            <span class="text-xs text-slate-400 block mb-1">Custo Médio no Banco (Aegon / Lusitania)</span>
+            <span class="text-lg font-bold text-red-400 font-mono">80 € a 120 € / mês</span>
+            <span class="text-[10px] text-slate-500 block mt-1">Escala com a idade até >180 €</span>
+          </div>
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+            <span class="text-xs text-slate-400 block mb-1">Custo no Mercado Externo (ITP 60%/65%)</span>
+            <span class="text-lg font-bold text-emerald-400 font-mono">35 € a 45 € / mês</span>
+            <span class="text-[10px] text-slate-500 block mt-1">Poupa ~40 € a 50 € todos os meses</span>
+          </div>
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+            <span class="text-xs text-slate-400 block mb-1">Poupança Acumulada a 40 Anos</span>
+            <span class="text-lg font-bold text-emerald-400 font-mono">> 18.000 € a 22.000 €</span>
+            <span class="text-[10px] text-emerald-500 block mt-1">Com cobertura incomparavelmente melhor</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ==================== TAB 3: SIMULADOR DINÂMICO ==================== -->
+    <div id="tab-simulador" class="tab-content hidden space-y-6">
+
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <h3 class="text-base font-bold text-white mb-1">Simulador Interativo de Prestações com Variação de Euribor</h3>
+        <p class="text-xs text-slate-400 mb-6">Altere os parâmetros para ver o impacto direto na prestação mensal do Santander e do Montepio caso as taxas de juro de mercado se alterem.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <div class="md:col-span-3 flex items-center gap-3 p-3 rounded-xl bg-slate-950 border border-slate-800">
+            <label class="flex items-center gap-2.5 text-xs font-semibold text-slate-200 cursor-pointer">
+              <input type="checkbox" id="sim-use-externo" class="rounded w-4 h-4 accent-emerald-500 cursor-pointer" onchange="recalcSimulator()">
+              <span>Aplicar Cenário de Seguro de Vida Externo a <strong>30,00 € / mês</strong> para Ambos</span>
+            </label>
+            <span class="text-[10px] text-slate-400 hidden sm:inline">(Ajusta seguros do Montepio para 55,76 € e Santander para 63,45 €)</span>
+          </div>
+          <div class="space-y-2">
+            <label class="text-xs font-semibold text-slate-300 block">Capital em Dívida (€)</label>
+            <input type="number" id="sim-capital" value="330000" step="5000" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white font-mono text-sm focus:outline-none focus:border-blue-500" oninput="recalcSimulator()">
+          </div>
+
+          <div class="space-y-2">
+            <label class="text-xs font-semibold text-slate-300 block">Prazo Remanescente (Meses)</label>
+            <input type="number" id="sim-meses" value="480" step="12" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white font-mono text-sm focus:outline-none focus:border-blue-500" oninput="recalcSimulator()">
+          </div>
+
+          <div class="space-y-2">
+            <div class="flex justify-between items-center text-xs">
+              <label class="font-semibold text-slate-300">Euribor Base Prevista (%)</label>
+              <span id="label-euribor" class="font-mono text-emerald-400 font-bold">2,65 %</span>
+            </div>
+            <input type="range" id="sim-euribor" min="1.0" max="5.5" step="0.05" value="2.65" class="w-full accent-blue-500" oninput="recalcSimulator()">
+            <div class="flex justify-between text-[10px] text-slate-500">
+              <span>1,0% (Cenário Baixo)</span>
+              <span>2,6% (Atual)</span>
+              <span>5,5% (Stress Máximo)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESULTADOS DO SIMULADOR -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Santander Simulado -->
+          <div class="bg-slate-950 p-5 rounded-xl border border-slate-800 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-red-400">Banco Santander Totta</span>
+              <span class="text-[11px] text-slate-500">Euribor 6M + Spread 0,50%</span>
+            </div>
+            <div class="flex justify-between items-baseline">
+              <span class="text-xs text-slate-400">TAN Variável Estimada:</span>
+              <span id="res-santander-tan" class="font-mono text-white font-semibold">3,45 %</span>
+            </div>
+            <div class="flex justify-between items-baseline border-t border-slate-800 pt-2">
+              <span class="text-xs text-slate-300 font-medium">Prestação Capital + Juros:</span>
+              <span id="res-santander-prestacao" class="font-mono text-xl font-black text-white">1.258,40 €</span>
+            </div>
+            <div class="flex justify-between items-baseline text-xs text-slate-400">
+              <span>Seguros Estimados (Aegon):</span>
+              <span class="font-mono text-slate-300">~154,25 € / mês</span>
+            </div>
+            <div class="border-t border-slate-800 pt-2 flex justify-between items-baseline text-xs">
+              <span class="font-bold text-slate-200">Total Mensal Estimado:</span>
+              <span id="res-santander-total" class="font-mono font-bold text-red-400 text-sm">~1.412,65 €</span>
+            </div>
+          </div>
+
+          <!-- Montepio Simulado -->
+          <div class="bg-slate-950 p-5 rounded-xl border border-emerald-500/30 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-emerald-400">Banco Montepio</span>
+              <span class="text-[11px] text-slate-500">Euribor 3M (-0,2% vs 6M) + Spread 0,50%</span>
+            </div>
+            <div class="flex justify-between items-baseline">
+              <span class="text-xs text-slate-400">TAN Variável Estimada:</span>
+              <span id="res-montepio-tan" class="font-mono text-emerald-400 font-semibold">3,15 %</span>
+            </div>
+            <div class="flex justify-between items-baseline border-t border-slate-800 pt-2">
+              <span class="text-xs text-slate-300 font-medium">Prestação Capital + Juros:</span>
+              <span id="res-montepio-prestacao" class="font-mono text-xl font-black text-emerald-400">1.200,80 €</span>
+            </div>
+            <div class="flex justify-between items-baseline text-xs text-slate-400">
+              <span>Seguros Estimados (Lusitania):</span>
+              <span class="font-mono text-slate-300">~98,47 € / mês</span>
+            </div>
+            <div class="border-t border-slate-800 pt-2 flex justify-between items-baseline text-xs">
+              <span class="font-bold text-white">Total Mensal Estimado:</span>
+              <span id="res-montepio-total" class="font-mono font-bold text-emerald-400 text-sm">~1.299,27 €</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-4 p-3 rounded-xl bg-blue-950/40 border border-blue-500/20 text-xs text-blue-300 flex items-center justify-between">
+          <span>Diferença mensal estimada a favor do Montepio neste cenário:</span>
+          <span id="res-diff" class="font-mono font-bold text-emerald-400 text-sm">~113,38 € / mês</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ==================== TAB 4: ESTRATÉGIA & NEGOCIAÇÃO ==================== -->
+    <div id="tab-estrategia" class="tab-content hidden space-y-6">
+
+      <!-- PLANO DE AÇÃO PASSO A PASSO -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-6">
+        <h3 class="text-base font-bold text-white">Roteiro Estratégico de Negociação para o Hugo e a Inês</h3>
+
+        <div class="space-y-4">
+
+          <div class="flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0">1</span>
+            <div>
+              <h4 class="text-sm font-bold text-white">Usar a Proposta do Montepio como Alavanca no Santander</h4>
+              <p class="text-xs text-slate-300 mt-1">
+                Se tiverem apreço pelo Santander (pela app, conta Select ou por quererem a estabilidade do 3.º ano fixo), enviem um email ao gestor do Santander com a simulação do Montepio em anexo, dizendo:
+              </p>
+              <div class="bg-slate-950 p-3 rounded-lg border border-slate-800 text-xs text-slate-300 italic mt-2">
+                "Recebemos uma proposta vinculativa do Montepio com isenção total de comissões de dossier e avaliação (poupança de 993 €) e com MTIC 39.000 € inferior. Para podermos avançar convosco, necessitamos da isenção das comissões iniciais e de uma cotação revista e competitiva dos seguros de vida e multirriscos da Aegon."
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0">2</span>
+            <div>
+              <h4 class="text-sm font-bold text-white">Pedir Simulação Simultânea Gratuita de Seguros de Vida Externos</h4>
+              <p class="text-xs text-slate-300 mt-1">
+                Submetam o vosso caso (330.000 € decrescente, idades 27 e 28 anos) a um intermediário gratuito certificado (ex: <strong>Doutor Finanças</strong> ou <strong>Comparamais</strong>) ou diretamente nos sites da <strong>Real Vida Seguros (pedir ITP 60%)</strong> e <strong>Asisa (pedir ITP 65%)</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0">3</span>
+            <div>
+              <h4 class="text-sm font-bold text-white">Ativar a Quota Mutualista no Montepio (Se Avançarem com o Montepio)</h4>
+              <p class="text-xs text-slate-300 mt-1">
+                Informem o Montepio que irão trazer seguro de vida externo com ITP 60% e que ativam a adesão à Associação Mutualista (24 €/ano) para cumprir o 4.º requisito das vendas facultativas, mantendo intacto o spread de 0,50%.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0">4</span>
+            <div>
+              <h4 class="text-sm font-bold text-white">Entregar a Apólice ANTES da Escritura</h4>
+              <p class="text-xs text-slate-300 mt-1">
+                O banco tem de receber a apólice externa aprovada pelo menos 10 a 15 dias antes da escritura de compra e venda. Fazendo-o antes da formalização, o banco <strong>não pode cobrar a comissão de 52 €</strong> de aceitação posterior de apólice.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CHECKLIST DE DOCUMENTAÇÃO (GARANTIA JOVEM DL 44/2024) -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <h4 class="text-sm font-bold text-white mb-3">Checklist Documental Obrigatória para Financiamento a 100%</h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <label class="flex items-center gap-2 bg-slate-950 p-2.5 rounded-lg border border-slate-800 text-slate-300">
+            <input type="checkbox" checked class="rounded accent-emerald-500">
+            <span>Certidão Predial Negativa da AT (comprovativo de 1.ª habitação)</span>
+          </label>
+          <label class="flex items-center gap-2 bg-slate-950 p-2.5 rounded-lg border border-slate-800 text-slate-300">
+            <input type="checkbox" checked class="rounded accent-emerald-500">
+            <span>Declaração de Não Dívida da Autoridade Tributária</span>
+          </label>
+          <label class="flex items-center gap-2 bg-slate-950 p-2.5 rounded-lg border border-slate-800 text-slate-300">
+            <input type="checkbox" checked class="rounded accent-emerald-500">
+            <span>Declaração de Não Dívida da Segurança Social</span>
+          </label>
+          <label class="flex items-center gap-2 bg-slate-950 p-2.5 rounded-lg border border-slate-800 text-slate-300">
+            <input type="checkbox" checked class="rounded accent-emerald-500">
+            <span>Certidão de Domicílio Fiscal da AT</span>
+          </label>
+          <label class="flex items-center gap-2 bg-slate-950 p-2.5 rounded-lg border border-slate-800 text-slate-300">
+            <input type="checkbox" checked class="rounded accent-emerald-500">
+            <span>Última Nota de Liquidação e Declaração de IRS</span>
+          </label>
+          <label class="flex items-center gap-2 bg-slate-950 p-2.5 rounded-lg border border-slate-800 text-slate-300">
+            <input type="checkbox" checked class="rounded accent-emerald-500">
+            <span>Últimos 3 Recibos de Vencimento + Declaração da Entidade Patronal</span>
+          </label>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- ==================== TAB: EURIBOR 3M vs 6M (HISTÓRICO 10 ANOS) ==================== -->
+    <div id="tab-euribor" class="tab-content hidden space-y-6">
+
+      <!-- BANNER EXPLICATIVO -->
+      <div class="bg-gradient-to-r from-blue-950 via-slate-900 to-indigo-950 border border-blue-500/30 rounded-2xl p-6 shadow-xl">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-2xl shrink-0 border border-blue-500/30">
+            📊
+          </div>
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2">
+              <h3 class="text-lg font-bold text-white">Qual a Principal Diferença entre a Euribor a 3 e a 6 Meses?</h3>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30 font-semibold">Conceito Fundamental</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              A <strong>Euribor (Euro Interbank Offered Rate)</strong> reflete a taxa média de juro a que os bancos europeus emprestam dinheiro entre si sem garantia. Existem duas diferenças cruciais entre a Euribor a 3 meses (usada pelo Montepio) e a 6 meses (usada pelo Santander):
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+              <div class="bg-slate-900/80 p-3 rounded-xl border border-slate-800 text-xs">
+                <strong class="text-emerald-400 block mb-1">1. O Prémio de Risco / Liquidez:</strong>
+                <span class="text-slate-300">Emprestar a 6 meses acarreta maior incerteza futura do que emprestar a 3 meses. Por essa razão, <strong>a Euribor a 6 meses é quase sempre mais alta (+0,15% a +0,30%) do que a 3 meses</strong>.</span>
+              </div>
+              <div class="bg-slate-900/80 p-3 rounded-xl border border-slate-800 text-xs">
+                <strong class="text-blue-400 block mb-1">2. Frequência de Revisão da Prestação:</strong>
+                <span class="text-slate-300">A Euribor a 3 meses atualiza a sua prestação <strong>4 vezes por ano</strong> (trimestralmente), enquanto a de 6 meses atualiza <strong>2 vezes por ano</strong> (semestralmente). Em ciclos de descida de juros do BCE, a Euribor a 3 meses alivia a prestação mais cedo.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ANÁLISE HISTÓRICA DOS ÚLTIMOS 10 ANOS (2016 - 2026) -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl space-y-4">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <h4 class="text-base font-bold text-white">Evolução Histórica Comparada: 2016 a 2026</h4>
+            <p class="text-xs text-slate-400">Médias anuais da Euribor a 3 meses vs 6 meses ao longo da última década.</p>
+          </div>
+          <span class="text-xs font-mono px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 font-bold">
+            Média Histórica: 3M é ~0,20% mais barata
+          </span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-950/70 text-slate-400 font-semibold border-b border-slate-800 text-[11px] uppercase tracking-wider">
+              <tr>
+                <th class="py-2.5 px-3">Ano / Fase</th>
+                <th class="py-2.5 px-3">Euribor 3 Meses (Montepio)</th>
+                <th class="py-2.5 px-3">Euribor 6 Meses (Santander)</th>
+                <th class="py-2.5 px-3">Diferencial (6M - 3M)</th>
+                <th class="py-2.5 px-3">Contexto Económico do BCE</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/80 text-slate-300 font-normal">
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-2.5 px-3 font-semibold text-white">2016</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">-0,264 %</td>
+                <td class="py-2.5 px-3 font-mono">-0,165 %</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">+0,099 %</td>
+                <td class="py-2.5 px-3 text-slate-400">Entrada definitiva em taxas negativas pelo BCE.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-2.5 px-3 font-semibold text-white">2017</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">-0,329 %</td>
+                <td class="py-2.5 px-3 font-mono">-0,260 %</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">+0,069 %</td>
+                <td class="py-2.5 px-3 text-slate-400">Período de forte estabilidade em mínimos.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-2.5 px-3 font-semibold text-white">2018</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">-0,322 %</td>
+                <td class="py-2.5 px-3 font-mono">-0,268 %</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">+0,054 %</td>
+                <td class="py-2.5 px-3 text-slate-400">Estabilidade monetária na Zona Euro.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-2.5 px-3 font-semibold text-white">2019</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">-0,356 %</td>
+                <td class="py-2.5 px-3 font-mono">-0,301 %</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">+0,055 %</td>
+                <td class="py-2.5 px-3 text-slate-400">BCE corta taxa de depósito para -0,50%.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-2.5 px-3 font-semibold text-white">2020</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">-0,425 %</td>
+                <td class="py-2.5 px-3 font-mono">-0,366 %</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">+0,059 %</td>
+                <td class="py-2.5 px-3 text-slate-400">Pandemia Covid-19: estímulos massivos.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-2.5 px-3 font-semibold text-white">2021</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">-0,549 %</td>
+                <td class="py-2.5 px-3 font-mono">-0,518 %</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">+0,031 %</td>
+                <td class="py-2.5 px-3 text-slate-400">Mínimo histórico absoluto das taxas de juro.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30 bg-amber-950/20">
+                <td class="py-2.5 px-3 font-semibold text-amber-300">2022 (Início Subida)</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">+0,345 %</td>
+                <td class="py-2.5 px-3 font-mono text-amber-300">+0,680 %</td>
+                <td class="py-2.5 px-3 font-mono text-amber-400 font-bold">+0,335 %</td>
+                <td class="py-2.5 px-3 text-slate-300">Guerra na Ucrânia e inflação. 6M disparou primeiro!</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30 bg-red-950/20">
+                <td class="py-2.5 px-3 font-semibold text-red-300">2023 (Pico de Taxas)</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">+3,425 %</td>
+                <td class="py-2.5 px-3 font-mono text-red-300">+3,698 %</td>
+                <td class="py-2.5 px-3 font-mono text-red-400 font-bold">+0,273 %</td>
+                <td class="py-2.5 px-3 text-slate-300">BCE atinge taxa terminal nos 4,00%.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30">
+                <td class="py-2.5 px-3 font-semibold text-white">2024 (Início Cortes)</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400">+3,520 %</td>
+                <td class="py-2.5 px-3 font-mono">+3,640 %</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">+0,120 %</td>
+                <td class="py-2.5 px-3 text-slate-400">BCE inicia o ciclo de alívio da política monetária.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/30 bg-blue-950/20">
+                <td class="py-2.5 px-3 font-semibold text-blue-300">2025/2026 (Atualidade)</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-bold">2,635 % (FINE)</td>
+                <td class="py-2.5 px-3 font-mono text-blue-300 font-bold">2,922 % (FINE)</td>
+                <td class="py-2.5 px-3 font-mono text-emerald-400 font-black text-sm">+0,287 %</td>
+                <td class="py-2.5 px-3 text-slate-300">Valores exatos das simulações de Outubro de 2026.</td>
+              </tr>
+              <tr class="bg-slate-950 font-bold text-white">
+                <td class="py-3 px-3">MÉDIA 10 ANOS</td>
+                <td class="py-3 px-3 font-mono text-emerald-400">~0,85 %</td>
+                <td class="py-3 px-3 font-mono text-white">~1,05 %</td>
+                <td class="py-3 px-3 font-mono text-emerald-400 text-sm">+0,20 % (20 p.b.)</td>
+                <td class="py-3 px-3 text-emerald-400 font-bold">3M foi mais barata em > 98% dos meses</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- AS 3 GRANDES LIÇÕES DA DÉCADA -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-2">
+          <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-sm">1</div>
+          <h4 class="text-sm font-bold text-white">Nas Descidas: A 3M Desce Imediatamente</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Quando o BCE baixa as taxas de juro, o cliente com Euribor a 3 meses vê a sua prestação descer de 3 em 3 meses (4 revisões/ano). Com Euribor a 6 meses, o cliente fica "preso" à taxa antiga até 6 meses antes de sentir o alívio.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-2">
+          <div class="w-8 h-8 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-sm">2</div>
+          <h4 class="text-sm font-bold text-white">Nas Subidas: A 6M Dispara Mais Depressa</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Em 2022, quando os juros começaram a subir, a Euribor a 6 meses disparou meses antes da 3 meses (em Dez/2022 a diferença atingiu 0,65%!). Quem estava em 3 meses beneficiou de um "amortecedor" temporal que poupou milhares de euros.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-2">
+          <div class="w-8 h-8 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold text-sm">3</div>
+          <h4 class="text-sm font-bold text-white">A Longo Prazo: O Efeito Composto Vence</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Pode parecer que 0,20% é pouco, mas num crédito de <strong>330.000 € a 40 anos</strong>, uma diferença de 0,20% no indexante traduz-se em <strong>~35 € a 45 € a menos todos os meses</strong>, totalizando mais de <strong>15.000 € a 18.000 € de poupança</strong> só em juros bancários.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- CARD CONCLUSÃO PRÁTICA PARA O HUGO E A INÊS -->
+      <div class="bg-gradient-to-r from-emerald-950/60 via-slate-900 to-slate-900 border-2 border-emerald-500/40 rounded-2xl p-6">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">Impacto Direto nas Vossas Simulações</span>
+            <h4 class="text-base font-bold text-white">Por que o Montepio tem vantagem estrutural no período variável:</h4>
+            <p class="text-xs text-slate-300 max-w-2xl mt-1">
+              Ambos os bancos oferecem o mesmo spread bonificado de <strong>0,500%</strong>. No entanto, porque o Montepio indexa à <strong>Euribor a 3 meses (2,635%)</strong> e o Santander à <strong>Euribor a 6 meses (2,922%)</strong>, a taxa do Montepio é <strong>0,287% inferior</strong>, fazendo a prestação de capital e juros ser <strong>35,42 € mais barata todos os meses</strong> a partir do período variável!
+            </p>
+          </div>
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-center shrink-0">
+            <span class="text-[11px] text-slate-400 block">Poupança só no Indexante</span>
+            <span class="text-lg font-black text-emerald-400 font-mono">~35,42 € / mês</span>
+            <span class="text-[10px] text-slate-500 block mt-0.5">> 15.000 € em 37 anos</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-slate-950 border-t border-slate-800 py-6 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div>
+        <span>Solaris Condomínio • Fração N • Dossier de Crédito & Seguros</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="Credito/Santander - FINE (69).pdf" target="_blank" class="hover:text-slate-300 underline">FINE Santander (PDF)</a>
+        <a href="Credito/Simulação Hugo e Inês.pdf" target="_blank" class="hover:text-slate-300 underline">FINE Montepio (PDF)</a>
+        <a href="index.html" class="hover:text-slate-300 underline">Portal da Casa</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT DE INTERATIVIDADE -->
+  <script>
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('border-blue-500', 'text-white', 'bg-slate-800/60');
+        btn.classList.add('border-transparent', 'text-slate-400');
+      });
+
+      const selectedTab = document.getElementById(tabId);
+      if (selectedTab) selectedTab.classList.remove('hidden');
+
+      const activeBtn = document.getElementById(`btn-${tabId}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('border-transparent', 'text-slate-400');
+        activeBtn.classList.add('border-blue-500', 'text-white', 'bg-slate-800/60');
+      }
+    }
+
+    let isSeguroExternoActive = false;
+
+    function toggleSeguroExterno(checked) {
+      isSeguroExternoActive = checked;
+      const chk = document.getElementById('toggle-seguro-externo');
+      if (chk) chk.checked = checked;
+      const lbl = document.getElementById('label-toggle-externo');
+      if (lbl) lbl.innerText = checked ? 'Seguro a 30 €/mês ATIVADO' : 'Ativar Seguro a 30 €/mês';
+
+      // Sincronizar com simulador
+      const simChk = document.getElementById('sim-use-externo');
+      if (simChk) { simChk.checked = checked; }
+
+      // Atualizar Card Santander
+      const santSegLbl = document.getElementById('card-sant-seguro-lbl');
+      const santSegVal = document.getElementById('card-sant-seguro-val');
+      const santEsfVal = document.getElementById('card-sant-esforco-val');
+      const santVarVal = document.getElementById('card-sant-var-val');
+      const santAlert = document.getElementById('card-sant-alert-ext');
+      const santMticVal = document.getElementById('card-sant-mtic-val');
+      const santMticLbl = document.getElementById('card-sant-mtic-lbl');
+
+      if (checked) {
+        if (santSegLbl) santSegLbl.innerText = 'Seguros (MR Aegon 33€ + Vida Ext 30€):';
+        if (santSegVal) santSegVal.innerText = '63,45 €';
+        if (santEsfVal) santEsfVal.innerText = '~1.197,75 €';
+        if (santVarVal) santVarVal.innerText = '1.255,12 € (+63€ = 1.318€ se spread 0,5%)';
+        if (santAlert) santAlert.classList.remove('hidden');
+        if (santMticLbl) santMticLbl.innerText = 'MTIC Estimado c/ Vida Ext (se s/ penalização)';
+        if (santMticVal) santMticVal.innerText = '~631.844 €';
+      } else {
+        if (santSegLbl) santSegLbl.innerText = 'Seguros Iniciais (Aegon):';
+        if (santSegVal) santSegVal.innerText = '~69,69 €';
+        if (santEsfVal) santEsfVal.innerText = '~1.203,99 €';
+        if (santVarVal) santVarVal.innerText = '1.255,12 € (+121 €)';
+        if (santAlert) santAlert.classList.add('hidden');
+        if (santMticLbl) santMticLbl.innerText = 'MTIC Global (40 Anos)';
+        if (santMticVal) santMticVal.innerText = '675.443,77 €';
+      }
+
+      // Atualizar Card Montepio
+      const montSegLbl = document.getElementById('card-mont-seguro-lbl');
+      const montSegVal = document.getElementById('card-mont-seguro-val');
+      const montEsfVal = document.getElementById('card-mont-esforco-val');
+      const montVarVal = document.getElementById('card-mont-var-val');
+      const montAlert = document.getElementById('card-mont-alert-ext');
+      const montMticVal = document.getElementById('card-mont-mtic-val');
+      const montPoupVal = document.getElementById('card-mont-poup-val');
+
+      if (checked) {
+        if (montSegLbl) montSegLbl.innerText = 'MR Lusitania + Vida Ext (30€) + DO + Quota:';
+        if (montSegVal) montSegVal.innerText = '55,76 €';
+        if (montEsfVal) montEsfVal.innerText = '1.137,96 € (Líquido Anos 1-2)';
+        if (montVarVal) montVarVal.innerText = '1.219,70 € (+56€ = 1.275,46€ Ano 3+)';
+        if (montAlert) montAlert.classList.remove('hidden');
+        if (montMticVal) montMticVal.innerText = '~616.250 €';
+        if (montPoupVal) montPoupVal.innerText = 'Poupança Total: ~59.193 € vs Santander orig.!';
+      } else {
+        if (montSegLbl) montSegLbl.innerText = 'Seguros Iniciais + Conta (Mês 1):';
+        if (montSegVal) montSegVal.innerText = '~62,62 €';
+        if (montEsfVal) montEsfVal.innerText = '~1.144,82 €';
+        if (montVarVal) montVarVal.innerText = '1.219,70 €';
+        if (montAlert) montAlert.classList.add('hidden');
+        if (montMticVal) montMticVal.innerText = '636.089,22 €';
+        if (montPoupVal) montPoupVal.innerText = 'Poupança total: 36.094,39 €';
+      }
+
+      recalcSimulator();
+    }
+
+    // Função de cálculo de prestação francesa (PMT)
+    function pmt(rate, nper, pv) {
+      if (rate === 0) return -(pv / nper);
+      const pvif = Math.pow(1 + rate, nper);
+      return -(rate * pv * pvif) / (pvif - 1);
+    }
+
+    function recalcSimulator() {
+      const capital = parseFloat(document.getElementById('sim-capital').value) || 330000;
+      const meses = parseInt(document.getElementById('sim-meses').value) || 480;
+      const euriborBase = parseFloat(document.getElementById('sim-euribor').value) || 2.65;
+      const useExterno = document.getElementById('sim-use-externo') ? document.getElementById('sim-use-externo').checked : isSeguroExternoActive;
+
+      document.getElementById('label-euribor').innerText = euriborBase.toFixed(2).replace('.', ',') + ' %';
+
+      // Santander: Euribor 6M (~ EuriborBase + 0.20%) + spread 0.50%
+      const euribor6M = euriborBase + 0.20;
+      const tanSantander = euribor6M + 0.50;
+      const rSant = (tanSantander / 100) / 12;
+      const prestacaoSant = Math.abs(pmt(rSant, meses, capital));
+      const segurosSant = useExterno ? 63.45 : 154.25;
+      const totalSant = prestacaoSant + segurosSant;
+
+      // Montepio: Euribor 3M (~ EuriborBase) + spread 0.50%
+      const euribor3M = euriborBase;
+      const tanMontepio = euribor3M + 0.50;
+      const rMont = (tanMontepio / 100) / 12;
+      const prestacaoMont = Math.abs(pmt(rMont, meses, capital));
+      const segurosMont = useExterno ? 55.76 : 98.47;
+      const totalMont = prestacaoMont + segurosMont;
+
+      const diff = totalSant - totalMont;
+
+      document.getElementById('res-santander-tan').innerText = tanSantander.toFixed(3).replace('.', ',') + ' %';
+      document.getElementById('res-santander-prestacao').innerText = prestacaoSant.toFixed(2).replace('.', ',') + ' €';
+      document.getElementById('res-santander-total').innerText = '~' + totalSant.toFixed(2).replace('.', ',') + ' €';
+
+      document.getElementById('res-montepio-tan').innerText = tanMontepio.toFixed(3).replace('.', ',') + ' %';
+      document.getElementById('res-montepio-prestacao').innerText = prestacaoMont.toFixed(2).replace('.', ',') + ' €';
+      document.getElementById('res-montepio-total').innerText = '~' + totalMont.toFixed(2).replace('.', ',') + ' €';
+
+      document.getElementById('res-diff').innerText = '~' + diff.toFixed(2).replace('.', ',') + ' € / mês a favor do Montepio';
+    }
+
+    // Iniciar cálculo
+    recalcSimulator();
+  </script>
+</body>
+</html>

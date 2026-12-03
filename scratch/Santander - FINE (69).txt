@@ -1,0 +1,2867 @@
+--- PAGE 1 ---
+^{PSTOCK=paper_0}
+1
+PARTE A
+FINE – FICHA DE INFORMAÇÃO NORMALIZADA EUROPEIA
+FINE de Simulação
+Crédito Habitação Regime Geral
+O presente documento foi redigido em 14-10-2026 para o primeiro titular.
+O presente documento foi redigido com base nas informações que nos forneceu até esta data e nas condições atuais dos
+mercados financeiros
+As informações adiante apresentadas permanecem válidas até 14-10-2026. Após esta data, podem ser alteradas de
+acordo com as condições de mercado.
+O presente documento não constitui uma obrigação de concessão de empréstimo por parte do Banco Santander Totta, S.A.
+1. Mutuante
+Nome:
+Banco Santander Totta, S.A.
+Contacto:
+SuperLinha tel: +351 217 807 364 (custo de chamada para a rede fixa nacional)
+Endereço Geográfico:
+Rua Áurea, nº 88
+1100-063 Lisboa
+Endereço de sítio de internet:
+www.santander.pt
+2. (Não aplicável) Intermediário de crédito
+3. Principais características do empréstimo
+Montante e moeda do
+empréstimo a conceder:
+330.000,00€
+Duração do empréstimo:
+480 meses
+Tipo de empréstimo:
+Tipo de Crédito: Crédito Habitação
+Regime: Geral
+Finalidade: Aquisição
+Destino da habitação: Habitação Própria Permanente
+Estrutura de amortização: Empréstimo reembolsado, desde o início, em 480 prestações
+mensais constantes de capital e juros.
+Taxa de juro fixa durante 36 prestações seguido de um período de 444 prestações de taxa
+de juro variável.
+Tipo de taxa de juro:
+A taxa de juro variável aplicável após os primeiros 3 anos resulta da soma de duas
+componentes: o indexante Euribor a 6 meses e o spread conforme descrito na Secção “4.
+Taxa de juro e outros custos”.
+O indexante Euribor a 6 meses resulta da média aritmética simples das cotações diárias
+da Euribor a 6 meses com referência a um ano de 360 dias, do mês anterior ao período
+de contagem de juros, arredondada à milésima, com base de cálculo de juros 30/360.
+Este indexante é revisto semestralmente. Sobre a taxa de juro anteriormente referida é
+aplicada uma diminuição de 0,30% resultante do enquadramento do empréstimo no âmbito
+do Protocolo denominado "Retrocesssion and Undertakings Agreement" (ou "Protocolo"),
+celebrado entre o Banco Santander Totta, S.A. e o Banco Europeu de Investimento (ou
+"BEI") em 26/11/2024. Consulte a informação descrita na Secção "4. Taxa de juro e outros
+custos".
+
+--- PAGE 2 ---
+^{PSTOCK=paper_0}
+2
+Para mais informações sobre o indexante aplicável consultar o site http://www.emmi-
+benchmarks.eu/euribor-org/euribor-rates.html.
+Durante o período de taxa fixa, a TAN pode variar em função da manutenção dos
+seguros obrigatórios e das vendas associadas facultativas conforme detalhado no ponto
+“8.Obrigações Adicionais”.
+Durante o período de taxa variável, a TAN pode variar em função da revisão do indexante
+Euribor a 6 meses e do spread aplicável, o qual depende da manutenção dos seguros
+obrigatórios e das vendas associadas facultativas conforme detalhado no ponto “8.
+Obrigações Adicionais”.
+Sobre a TAN é aplicável a diminuição de 0,30%, a qual depende da verificação da
+elegibilidade do empréstimo de acordo com as regras definidas pelo BEI no Protocolo.
+Montante total a reembolsar
+MTIC:
+827.568,87€ que corresponde à soma de 330.000,00€ montante do crédito com
+497.568,87€ de custo total do crédito para o consumidor.
+Isto significa que irá pagar 2,51€ por cada Euro que pedir emprestado.
+O montante total a reembolsar apresentado é indicativo e poderá
+variar, nomeadamente em consequência da alteração da taxa de
+juro.
+Garantias exigidas:
+1ª hipoteca do imóvel a financiar.
+Valor presumido do imóvel
+para efeitos da presente ficha
+de informação:
+330.000,00€
+O valor mínimo do imóvel exigido para ser concedido um empréstimo no montante indicado
+é de 330.000,00€.
+4. Taxa de juro e outros custos
+A taxa anual de encargos efetiva global (TAEG) é o custo total do empréstimo expresso em percentagem anual. A TAEG é
+indicada para o ajudar a comparar diferentes propostas.
+A TAEG aplicável ao seu
+empréstimo é de:
+5,6%
+Inclui:
+Taxa de juro (TAN):
+Durante o período de taxa fixa:
+4,650% (taxa de juro fixa).
+Em resultado da contratação facultativa dos produtos e serviços financeiros descritos na
+Secção “8. Obrigações adicionais” e de outras situações suscetíveis de afetar o custo do
+empréstimo, a TAN será de:
+2,750% (taxa de juro fixa contratada).
+Durante o período de taxa de juro variável:
+4,822%, resultante da soma da Euribor a 6 meses de 2,922% e do spread base de 1,900%.
+Em resultado da contratação facultativa dos produtos e serviços financeiros descritos na
+Secção “8. Obrigações adicionais” e de outras situações suscetíveis de afetar o custo do
+empréstimo, a TAN será de:
+3,422%, resultante da soma da Euribor a 6 meses de 2,922% e do spread contratado (spread
+reduzido) de 0,500%- que já inclui a diminuição de 0,30% ao abrigo do enquadramento do
+empréstimo no Protocolo.
+Outras componentes da
+TAEG
+Custos a pagar uma única vez:
+Comissões:
+Comissão de Avaliação: 239,20€ (230,00€, acrescido de 4% I.S) - comissão a pagar ao
+Mutuante, devida independentemente da formalização do crédito, cobrada no momento da
+realização da avaliação.
+
+--- PAGE 3 ---
+^{PSTOCK=paper_0}
+3
+Comissão de Formalização: 754,00€ (725,00€, acrescido de 4% I.S) – comissão a pagar ao
+Mutuante, cobrada no momento da formalização do empréstimo. (1)
+(1) Os valores apresentados pressupõem a contratação do empréstimo ao abrigo do
+Decreto-Lei nº 116/2008 via documento particular autenticado, elaborado por advogado ou
+solicitador, modalidade simples e integrada que o Banco Santander Totta disponibiliza aos
+seus Clientes.
+Despesas:
+Cópia certificada do contrato: 43,05€ (35,00€, acrescido de 23% IVA) – a pagar ao Mutuante,
+cobrada no momento da formalização do empréstimo.
+Imposto do Selo sobre a Verba:1.980,00€ – devido à Autoridade Tributária, cobrado pelo
+Mutuante, no momento da formalização do empréstimo.
+Depósito on-line do documento particular autenticado: 20,00€ – a pagar ao Mutuante,
+cobrado no momento da formalização do empréstimo.
+Terá que pagar emolumentos pelo registo da hipoteca no valor de 225,00€ (pressupõe
+registo on-line), devidos ao Instituto dos Registos e do Notariado, cobrado pelo Mutuante no
+momento da formalização do empréstimo.
+Nos termos do disposto no Decreto-Lei 48-D/2024, de 31 de julho, está isento de
+emolumento o registo da hipoteca que se destine a garantir o mútuo concedido para
+aquisição de habitação própria e permanente, cujo valor não exceda o valor máximo do
+4.º escalão do IMT (atualmente, 324.058 euros), a favor de jovens com idade igual ou
+inferior a 35 anos à data da transmissão, e que, no ano da transmissão, não sejam
+considerados dependentes para efeitos do Código do Imposto sobre o Rendimento das
+Pessoas Singulares (IRS).
+Caso um dos mutuários beneficie de isenção ou redução do emolumento devidos pelo
+registo da primeira aquisição de habitação própria e permanente, nos termos do Decreto-Lei
+48-D/2024, de 31 de julho, a conservatória poderá assumir outro custo da aquisição como
+registo presencial (exemplo: 250,00€).
+Comissões:
+Custos a pagar periodicamente:
+Seguros exigidos:
+Valor indicativo correspondendo às condições habitualmente praticadas pela Aegon
+Santander Portugal Não Vida – Companhia de Seguros, S.A. e Aegon Santander Portugal
+Vida – Companhia de Seguros de Vida, S.A. em situações similares. Pode sempre optar por
+um segurador da sua preferência, desde que o contrato de seguro salvaguarde um nível de
+garantia equivalente ao do contrato proposto pelo mutuante.
+Seguro Multirriscos: 400,56€ valor médio anual a pagar a Aegon Santander Portugal Não
+Vida – Companhia de Seguros, S.A.
+Seguro de Vida: 1.450,45€ valor médio anual a pagar a Aegon Santander Portugal Vida –
+Companhia de Seguros de Vida S.A..
+Esta TAEG é calculada com base em pressupostos sobre a taxa de juro.
+Devido ao facto de parte do seu empréstimo ser um empréstimo a taxa de juro variável, a TAEG
+real poderá ser diferente desta TAEG, se a taxa de juro do seu empréstimo variar.
+Por exemplo, se, após os 3 anos iniciais, a taxa de juro subir para 7,119%, (Euribor a 6 meses de 5,219% e spread de 1,900%),
+a TAEG poderá aumentar para 7,0%.
+O cálculo da TAEG baseia-se no pressuposto de que, no final do período com TAN fixa, a TAN variável que lhe sucede assume
+o valor que vigora no momento do cálculo da TAEG, com base no valor do indexante acordado nesse momento, não podendo
+todavia ser inferior à TAN fixa.
+Certifique-se de que tomou conhecimento de todos os outros impostos e custos associados ao seu empréstimo.
+5. Periodicidade e número de prestações
+Periodicidade das prestações:
+Mensal
+
+--- PAGE 4 ---
+^{PSTOCK=paper_0}
+4
+Número de prestações:
+480
+6. Montante da prestação
+Montante da prestação inicial:
+1.134,30 €
+O montante da prestação inicial acima indicado manter-se-á inalterado durante 36 meses
+de vigência do contrato, sem prejuízo do disposto no parágrafo seguinte.
+Nos primeiros 3 anos de vigência do contrato, a prestação poderá variar em função da
+opção conferida ao proponente de contratar e manter os produtos das vendas associadas
+facultativas.
+Após os 3 anos iniciais, o montante da prestação pode ser alterado em função da taxa de
+juro que decorre da atualização do indexante (Euribor a 6 meses) e do spread, que varia em
+função do cumprimento das vendas associadas facultativas e da manutenção dos seguros
+obrigatórios, conforme indicado na Secção "8. Obrigações adicionais".
+Tanto o indexante, como o spread são revistos semestralmente, mantendo-se constantes
+durante cada período de contagem de juros.
+O spread contratado (spread reduzido) é revisto semestralmente e em função do
+cumprimento das vendas associadas facultativas bem como da manutenção dos seguros
+obrigatórios.
+Os seus rendimentos podem variar. Pondere se continuará a ser capaz de pagar as prestações mensais se o seu rendimento
+diminuir.
+A taxa de juro deste empréstimo pode variar, o que significa que o montante das suas prestações poderá aumentar ou diminuir.
+Por exemplo, se, após os 3 anos iniciais,a taxa de juro subir para 7,119% (Euribor 6 meses de 5,219% e spread de 1,900%),
+as suas prestações poderão aumentar para 2.019,79€.
+7. Quadro de reembolso indicativo
+Consulte o quadro de reembolso do seu empréstimo na Secção ‘6. Quadros de reembolso’ da Informação Adicional à FINE’.
+8. Obrigações adicionais
+O consumidor tem de cumprir as seguintes obrigações para beneficiar das condições do empréstimo descritas no presente
+documento.
+(Não aplicável) Conta de depósitos à ordem:
+Abertura e manutenção de
+conta:
+A abertura e a manutenção de conta de depósitos à ordem não é obrigatória na instituição
+mutuante.
+Eficiência energética:
+Certificado energético:
+Exclusivo para aquisição de Edifícios de Habitação de Construção nova (entrega de
+resposta à comunicação para utilização após operação urbanística sujeita a controlo prévio
+com prazo < 12M) com certificado energético A+, A e com Consumo Energético de Edifício
+(nzeb) seja igual ou inferior a 45% para projetos localizados em Portugal.
+Seguros exigidos:
+Seguro de Vida:
+Identificação do seguro:
+Aegon Santander Portugal Vida
+Vida Mensal Mais
+
+--- PAGE 5 ---
+^{PSTOCK=paper_0}
+5
+Coberturas mínimas exigidas:
+Morte e Invalidez Absoluta e Definitiva, definindo-se esta como a incapacidade total da
+Pessoa Segura, em consequência de Doença ou Acidente, para o exercício de qualquer
+atividade, necessitando de assistência permanente de uma terceira pessoa para atos
+básicos da vida diária, incluindo a dependência total de terceiros para a higiene e
+alimentação.
+Outros requisitos exigidos:
+O Capital do Seguro de Vida é igual ao capital em dívida em cada momento, até à data
+de vencimento ou de liquidação do empréstimo, ou até às idades limite de permanência. O
+limite etário de permanência para a cobertura de morte é de 80 anos e de 65 anos para a
+cobertura de invalidez e de desemprego, quando contratada.
+O seguro renova-se anual e automaticamente, devendo a intenção da sua renovação ser
+comunicada à seguradora com uma antecedência mínima de 30 dias em relação à data de
+renovação.
+Seguro Multirriscos:
+Identificação do seguro:
+Aegon Santander Portugal Não Vida – Companhia de Seguros, S.A.
+Proteção Lar.
+Coberturas mínimas exigidas:
+Seguro de ramo incêndio com cobertura de fenómenos sísmicos. Máximo 5 % de franquia.
+Outros requisitos exigidos:
+Manutenção do seguro de edifício até ao final do contrato de crédito.
+Outras informações:
+O consumidor pode optar pela contratação dos seguros junto de segurador da sua preferência, desde que a apólice contemple
+as coberturas e os requisitos mínimos acima indicados.
+A informação apresentada é meramente indicativa e respeita às condições praticadas pelo segurador relativamente ao
+empréstimo, considerando as coberturas mínimas exigidas e o perfil do cliente, se aplicável.
+A celebração do contrato de crédito está subordinada à contratação de um seguro de vida.
+Em caso de sinistro que se encontre abrangido pela cobertura da apólice de seguro contratada, o capital seguro é pago ao
+mutuante para a antecipação total ou parcial da amortização do contrato de crédito.
+Na vigência do contrato de crédito, o consumidor tem o direito de substituir o contrato de seguro de vida que tenha celebrado
+como garantia daquele contrato de crédito por um novo contrato de seguro de vida, desde que a apólice contemple as
+coberturas e os requisitos mínimos acima indicados. As condições de renovação e cancelamento são da responsabilidade da
+Seguradora e poderão variar consoante as condições da apólice contratada. No caso de o seguro de vida ter sido contratado
+no âmbito de vendas associadas facultativas, deve ser ponderado o impacto da substituição desse contrato de seguro no
+contrato de crédito.
+Se o empréstimo for transferido para outro mutuante, o consumidor tem o direito de dar em garantia o mesmo contrato
+de seguro de vida, nos termos legalmente previstos. O mutuante deve informar o segurador em tempo útil da evolução do
+montante em dívida ao abrigo do contrato de crédito.
+Vendas associadas facultativas:
+Produtos e serviços associados
+ao empréstimo:
+A contratação de outros produtos e serviços é facultativa. O Cliente pode, a qualquer momento
+de vigência do contrato, optar por subscrever e cancelar os referidos produtos e serviços,
+nos termos previstos nos respetivos contratos. Porém, a contratação e manutenção desses
+produtos e serviços confere ao Cliente o direito a beneficiar de uma redução na taxa de juro
+no período de taxa fixa ou no spread base no período de taxa variável.
+A referida redução depende, em cada momento, da manutenção dos seguros obrigatórios e
+do cumprimento cumulativo das condições indicadas nas alíneas a), b), c) e d) seguintes:
+a) O Mutuário ou qualquer um dos Mutuários, em caso de pluralidade, ser Cliente “Select”
+do Banco. É considerado Cliente “Select” aquele que, no momento da assinatura do contrato
+de crédito, cumpra as condições de acesso previstas e disponíveis para consulta em
+www.santander.pt;
+b) O Mutuário ou qualquer um dos Mutuários, em caso de pluralidade, ter domiciliado o
+seu ordenado em conta aberta junto do BANCO cujo primeiro titular seja qualquer um dos
+Mutuários;
+c) Os pagamentos decorrentes do contrato de crédito estarem domiciliados numa conta aberta
+junto do BANCO cujo primeiro titular seja o Mutuário ou qualquer um dos Mutuários, em caso
+de pluralidade;
+
+--- PAGE 6 ---
+^{PSTOCK=paper_0}
+6
+d) Verificação do cumprimento de duas das seguintes condições:
+(i) O Mutuário ou qualquer um dos Mutuários, em caso de pluralidade, ser titular de um
+cartão de crédito ativo junto do Banco. Entende-se por cartão ativo, o cartão que permite
+a realização, a qualquer momento, dos movimentos inerentes à sua detenção;
+(ii) O Mutuário ou qualquer um dos Mutuários, em caso de pluralidade, ser titular junto do
+Banco de uma conta de depósitos à ordem “Conta Pacote”, a qual permite a aquisição
+facultativa de um conjunto de produtos ou serviços financeiros;
+(iii) O Mutuário ou qualquer um dos Mutuários, em caso de pluralidade, contratar um Seguro
+de Proteção comercializado pelo Banco, enquanto Agente de Seguros, distinto dos
+seguros obrigatórios diretamente associados à contratação do presente empréstimo e
+que sirvam como garantia do mesmo, de entre os Seguros que, a cada momento, sejam
+elegíveis para este efeito;
+Caso não sejam cumpridas as condições atrás indicadas, o que é verificado semestralmente,
+o spread deixará de beneficiar da redução prevista anteriormente.
+Efeitos financeiros sobre o
+empréstimo:
+No que se refere a vendas associadas facultativas de outros produtos ou serviços
+financeiros, o seu enquadramento e implicações encontram-se detalhadamente explicitados
+na Secção "3 – Principais Características do Empréstimo" e na Secção "4. Taxa de Juro e
+outros custos". A não contratação dos produtos / serviços acima referidos ou a sua posterior
+denúncia implica, no período de taxa fixa, a perda da taxa de juro contratada de 2,750%,
+passando a aplicar-se a taxa de juro fixa de 4,650% e uma prestação mensal de 1.515,53€.
+No período de taxa variável implica a perda do spread contratado (spread reduzido) de
+0,500%, passando a aplicar-se o spread base de 1,900%, correspondendo a uma TAN de
+4,822% e uma prestação mensal de 1.550,74€.
+Chama-se a atenção para o facto de as condições do empréstimo descritas no presente documento (incluindo a taxa de juro)
+poderem ser alteradas se estas obrigações não forem cumpridas.
+A conta de depósitos à ordem no Banco implica o pagamento de uma comissão de manutenção de conta ou de conta pacote,
+consoante o caso, e o cartão de crédito pressupõe o pagamento de uma comissão de disponibilização do cartão de crédito.
+Face à variação que estas comissões podem ter ao longo do tempo, recomenda-se a consulta do preçário do Banco disponível
+em www.santander.pt.
+Pode consultar os seguros de proteção elegíveis, fazer uma simulação para calcular os respetivos prémios e obter mais
+informações em www.santander.pt/credito-habitacao Estes produtos estão sujeitos à aprovação pelo Banco e, no caso do
+seguro, pela respetiva Seguradora.
+Queira tomar nota das possíveis consequências da denúncia numa fase posterior de qualquer dos serviços acessórios
+relativos ao empréstimo conforme previsto na Secção “3. Principais Características do Empréstimo“ e na Secção “4. Taxa
+de juro e outros custos”:
+Lembre-se que se vier a desistir de algum dos produtos e serviços financeiros associados,
+o mutuante poderá deixar de aplicar a redução de custos anteriormente identificada.
+9. Reembolso antecipado
+Tem a possibilidade de reembolsar antecipadamente este empréstimo, total ou parcialmente.
+Condições de exercício:
+As amortizações parciais devem coincidir obrigatoriamente com a data de cobrança das
+prestações e ser precedidas de pré-aviso de sete dias úteis ao Banco.
+As amortizações totais podem ser feitas em qualquer altura mediante pré-aviso de dez dias
+úteis ao Banco.
+No caso de proceder ao reembolso parcial do empréstimo, a garantia concedida pelo Estado
+reduz-se proporcionalmente ao valor reembolsado.
+Custos do reembolso
+antecipado:
+Pelo reembolso parcial ou total do empréstimo o Banco tem direito a receber do
+Mutuário uma comissão de reembolso antecipado, cujo valor corresponde a 2% do capital
+reembolsado, acrescido do respetivo imposto de selo, caso o reembolso tenha lugar num
+período em que ao empréstimo seja aplicada uma taxa fixa ou, no valor correspondente a
+0,5% do capital reembolsado, acrescido do respetivo imposto de selo, caso o reembolso
+ocorra num período em que ao empréstimo seja aplicável uma taxa variável.
+
+--- PAGE 7 ---
+^{PSTOCK=paper_0}
+7
+De acordo com o disposto no Art. 23º do Decreto-Lei nº74-A/2017, de 23 de Junho, os casos
+de reembolso por motivo de morte, desemprego, ou deslocação profissional estão isentos
+desta comissão.
+Caso decida reembolsar antecipadamente este empréstimo, queira contactar-nos para determinar o valor exato dos custos
+de reembolso antecipado nesse momento.
+10. Características flexíveis
+É possível transferir este empréstimo para outro mutuante através do reembolso antecipado junto do Banco e a contratação de
+um novo empréstimo junto de outro mutuante. Para mais informações sobre as condições aplicáveis ao reembolso antecipado,
+ver Secção “9. Reembolso antecipado”.
+Caraterísticas adicionais:
+Ao reembolso antecipado total do empréstimo decorrente da transferência deste
+empréstimo para outra Instituição de Crédito, aplica-se a comissão de reembolso antecipado
+prevista na Secção “9. Reembolso antecipado”.
+A transferência do empréstimo para outro mutuante pode ser feita em qualquer momento
+da vigência do contrato desde que avise o banco com 10 dias úteis de antecedência.A
+garantia pessoal do Estado não se extingue em caso de reembolso antecipado com vista
+à transferência do crédito, pelo período remanescente do prazo da garantia pessoal do
+Estado, desde que a instituição para a qual o crédito é transferido tenha aderido ao Protocolo
+previsto na Portaria 236-A/2024/1, de 27 de setembro, e disponha de montante para
+acomodar esta transferência ao abrigo da garantia do Estado.
+11. Outros direitos do consumidor
+Quando lhe for apresentada uma proposta de empréstimo, terá, no mínimo, 30 dias para refletir
+antes de se comprometer a contrair esse empréstimo. Quando tiver recebido uma proposta de
+contrato de um mutuante, não poderá aceitá-la antes de passarem 7 dias.
+12. Reclamações
+Se tiver uma reclamação a fazer, queira contactar um Balcão.
+Para a recepção e resolução de reclamações, contacte: +351 217 807 364 (custo de chamada para a rede fixa nacional) -
+Linha de Apoio ao Cliente:  e/ou Departamento de Atenção ao Cliente –Rua da Mesquita nº 6 – Lisboa
+Endereço de correio eletrónico: atencaoaocliente@santander.pt.
+Se a reclamação não for resolvida a seu contento a nível interno, pode ainda contatar;
+(i) Centro de Arbitragem de Conflitos de Consumo de Lisboa, Site: www.centroarbitragemlisboa.pt;
+(ii) Centro de Arbitragem de Conflitos de Consumo do Ave, Tâmega e Sousa, Site: www.triave.pt;
+13. Incumprimento dos compromissos associados ao empréstimo: consequências para o consumidor
+O atraso ou a falta de pagamento das prestações mensais poderá ter consequências para o consumidor. Se vier a ter
+dificuldades em pagar as prestações, queira contactar-nos imediatamente, a fim de estudarmos as soluções possíveis.
+Taxa de juro de mora:
+TAN acrescida de 3%
+Regras de aplicação da taxa
+de juro de mora:
+A falta de pagamento pontual de qualquer prestação devida no âmbito do presente contrato
+importará para o Mutuário o pagamento dos juros moratórios à taxa de 3% para além das
+comissões abaixo indicadas.
+
+--- PAGE 8 ---
+^{PSTOCK=paper_0}
+8
+Outros encargos:
+Comissão pela recuperação de valores em dívida correspondente a 4% do valor da
+prestação vencida e não paga e com o valor mínimo de 12,00€ e o valor máximo de 150,00€,
+sempre que devida nos termos do disposto no artigo 3º da Lei n.º 24/2023 de 29 de maio.
+Consequências da falta de
+pagamento:
+A perda de benefício do prazo ou a resolução do contrato de crédito, a comunicação da
+situação de incumprimento à Central de Responsabilidades de Crédito e a execução e
+venda judicial do imóvel dado em garantia.
+Em último recurso, pode vir a ficar sem a sua casa se não pagar as
+prestações.
+Poderá obter mais informações em qualquer Balcão do Banco ou em www.santander.pt
+O incumprimento das obrigações adicionais previstas na Secção “8. Obrigações adicionais” poderá ter impacto no seu contrato
+de crédito, nomeadamente no spread da taxa de juro.
+14. Informações adicionais
+Ao contrato será aplicável a legislação portuguesa.
+As informações e condições contratuais são fornecidas em língua portuguesa. Se estiver de acordo, tencionamos comunicar
+em língua portuguesa durante a vigência do empréstimo.
+Com a aprovação do empréstimo, ser-lhe-á entregue, a título gratuito, uma cópia da minuta do contrato de crédito a celebrar.
+Exclusivo para aquisição de Edifícios de Habitação de Construção nova (entrega de resposta à comunicação para utilização
+após operação urbanística sujeita a controlo prévio com prazo < 12M) com certificado energético A+, A e com Consumo
+Energético de Edificio (nzeb) <= 45% para projetos localizados em Portugal.
+15. Autoridade de supervisão
+O mutuante é supervisionado por:
+Banco de Portugal
+Rua do Ouro, 27 -1100-150 Lisboa.
+Endereço web: clientebancario@bportugal.pt
+
+--- PAGE 9 ---
+^{PSTOCK=paper_0}
+9
+PARTE B
+INFORMAÇÃO ADICIONAL À FINE
+1. Vendas associadas facultativas
+A aquisição de produtos e serviços financeiros é facultativa.
+O consumidor pode desistir separadamente de cada um dos produtos ou serviços financeiros vendidos de forma facultativa,
+nos termos previstos nos respectivos contratos.
+Recorda-se que, no caso de desistir de algum dos produtos e serviços financeiros associados, o mutuante poderá deixar de
+aplicar a redução, nos termos melhor identificados na Secção “8. Obrigações adicionais” da FINE.
+A TAEG a seguir indicada reflete a contratação dos produtos e serviços financeiros que escolheu associar ao seu
+empréstimo.
+Taxa Anual de Encargos
+Efetiva Global (TAEG)
+4,1%
+2. Regime especial de garantias
+Caso exista acordo expresso entre o mutuante e o consumidor, podem aplicar-se ao empréstimo as seguintes regras especiais:
+a)
+Ser apenas constituído seguro de vida do consumidor e de outros intervenientes no contrato de crédito e seguro
+sobre o imóvel, em reforço da garantia de hipoteca.
+b)
+A venda executiva ou a dação em cumprimento do imóvel na sequência do incumprimento do contrato de crédito, pelo
+consumidor, o exonera integralmente e extingue as respetivas obrigações no âmbito do contrato, independentemente
+do produto da venda executiva ou do valor atribuído ao imóvel para efeitos da dação em cumprimento ou negócio
+alternativo.
+3. Outras situações suscetíveis de afetar o custo do empréstimo
+Campanha promocional: Campanha Mais Casa
+Condições da campanha: Aplicável a operações com finalidade aquisição e seguro de vida associado e contratado junto
+do Santander, em que a apólice deverá ter um período mínimo de permanência de 36 meses (AEGON-SANTANDER) ou
+com a finalidade transferência de habitação de montante igual ou superior a 10.000€ e seguro associado e contratado junto
+do Santander, em que a apólice deverá ter um período mínimo de permanência de 36 meses (AEGON-SANTANDER),
+exclusivamente para empréstimos de contratação orgânica (sem intermediação). O cliente deverá ter cartão de crédito ativo
+no Santander.
+Período de vigência da campanha: Para pedidos de crédito assinados até 31 de dezembro de 2026 e escrituras realizadas
+até 31 de março de 2027.
+Efeitos da campanha: Oferta de 1% do montante de financiamento até ao máximo de 150.000 pontos, a utilizar no âmbito
+do Programa Santander Rewards. Os pontos têm a validade de 12 meses sem possibilidade de prorrogação da data limite
+da utilização.
+Consulte os Termos e condições em https://www.santander.pt/campanhas/credito-habitacao-vale-compras-casa
+Campanha promocional
+Identificação da campanha: Campanha Taxa Mista – Fixa a 3 anos
+Condições da campanha:
+Campanha aplicável a contratos de taxa mista. A Campanha não tem um período de vigência definido, podendo terminar a
+qualquer momento se o Banco o entender.
+Efeitos da campanha no empréstimo:
+Aplicação, durante os três primeiros anos de vigência do contrato, de uma taxa fixa contratada de 2,750%, em função da
+manutenção dos seguros obrigatórios e das vendas associadas facultativas.
+Ao abrigo de protocolos celebrados entre o Banco Santander Totta e associações profissionais ou outras entidades os clientes
+poderão beneficiar da redução dos custos associados ao crédito. Para mais informações deverá dirigir-se a um balcão do
+
+--- PAGE 10 ---
+^{PSTOCK=paper_0}
+10
+Banco Santander Totta, ou telefonar para a linha de apoio- +351 217 807 364. Poderá também enviar uma mensagem de
+correio eletrónico para o seguinte endereço: netbancoparticulares@santander.pt
+4. Outras informações
+A transmissão do imóvel está sujeita a impostos e outros custos, nomeadamente: Emolumentos pelo registo da compra,
+Imposto Municipal sobre Transmissão de imóvel (IMT) e Imposto do Selo sobre a Compra. Certifique-se que tomou
+conhecimento dos mesmos.
+Emolumentos pelo registo da Compra: 225€ (pressupõe registo on-line) – pagos no momento da formalização do empréstimo.
+IMT:12.642,04€
+Imposto do Selo sobre a Compra: 2.640,00€
+O valor de IMT apresentado é indicativo e é aplicável a um adquirente que seja residente em Portugal. Se for não residente,
+a taxa de IMT a aplicar será de 7,5%, nos termos do artigo 17.º, n.º 10 do Código do IMT, na redação em vigor.
+No seguimento da autorização estabelecida na Lei n.º 30-A/2024, de 20 de junho, a primeira aquisição de habitação própria
+e permanente por jovens com idade igual ou inferior a 35 anos e não dependentes encontra-se isenta de imposto sobre as
+transmissões onerosas de imóveis e de imposto do selo, quando aplicável.
+Terá de pagar emolumentos pelo registo da compra no valor de: 225,00€ (pressuposto de registo online) no momento da
+formalização do empréstimo, sem prejuízo da informação abaixo.
+Nos termos do disposto no Decreto-Lei 48-D/2024, de 31 de julho, está isento de emolumento o registo da primeira aquisição
+de habitação própria e permanente, cujo valor não exceda o valor máximo do 4.º escalão do IMT (atualmente, 324.058 euros),
+a favor de jovens com idade igual ou inferior a 35 anos à data da transmissão, e que, no ano da transmissão, não sejam
+considerados dependentes para efeitos do Código do Imposto sobre o Rendimento das Pessoas Singulares (IRS).
+O valor dos impostos e dos emolumentos aqui apresentados são meramente indicativos e foram calculados tendo por base
+um cenário de transmissão do direito de propriedade sobre o imóvel. A presente simulação não é válida para a transmissão de
+figuras parcelares do direito de propriedade sobre o mesmo imóvel (por exemplo: direito de usufruto, direito de superfície, etc.).
+A celebração do contrato de crédito fica ainda dependente da não ocorrência de qualquer facto superveniente que
+objectivamente altere algum dos pressupostos da presente aprovação incluindo, designadamente e sem limitar, a extinção,
+descontinuação, suspensão, restrição ou limitação de publicação dos índices ou taxas de referência relevantes, ou alteração
+da convenção de cálculo dos mesmos.
+Para mais informação sobre os produtos de crédito relativo a imóveis e suas características consultar o endereço do sítio
+de Internet www.santander.pt.
+Ao empréstimo poderá ser concedida uma garantia pessoal do Estado, sob a modalidade de fiança, nos termos do disposto
+no Decreto-Lei n.º 44/2024, de 10 de julho e na Portaria n.º 236-A/2024/1, de 27 de setembro, e ao abrigo do Contrato de
+Garantia celebrado entre o Banco e o Estado Português, caso se verifiquem os seguintes requisitos (aplicáveis a todos os
+mutuários e adquirentes do imóvel):
+a) O Cliente tenha entre 18 (dezoito) e 35 (trinta e cinco) anos de idade (inclusive);
+b) O Cliente tenha domicílio fiscal em Portugal;
+c) O Cliente usufrua de rendimentos que não ultrapassem o 8.º escalão do imposto sobre o rendimento das pessoas singulares;
+d) O Cliente não seja proprietário de prédio urbano ou de fração autónoma de prédio urbano habitacional;
+e) O Cliente nunca tenha usufruído da garantia pessoal do Estado ao abrigo do Decreto-Lei n.º 44/2024, de 10 de julho;
+f) O valor efetivo da transação (o mínimo entre o preço efetivo de aquisição e o valor da avaliação do prédio urbano ou fração
+autónoma de prédio urbano, no momento da contratação do novo crédito) não exceda € 450 000;
+g) O crédito se destine à primeira aquisição de habitação própria permanente do Cliente;
+h) A garantia pessoal do Estado não ultrapasse 15% do valor da transação do prédio urbano ou de fração autónoma de prédio
+urbano (conforme descrito na alínea f) acima), devendo esta percentagem ser ajustada para um valor proporcionalmente
+inferior no caso de a instituição de crédito financiar menos de 100% do valor da transação;
+i) A garantia pessoal do Estado destina-se a viabilizar o financiamento da totalidade do valor da transação do prédio urbano
+ou de fração autónoma de prédio urbano, ou um valor inferior desde que este seja igual ou superior a 85% do referido valor
+da transação; e
+j) O Cliente tenha a sua situação fiscal bem como a sua situação à luz do regime previdencial que lhe seja aplicável
+regularizadas.
+Para verificação dos critérios de elegibilidade, o Banco solicitará ao Cliente a apresentação dos necessários documentos
+comprovativos, nomeadamente das declarações emitidas pelo Banco, de acordo com os modelos previstos na Portaria n.º 236-
+A/2024/1, de 27 de setembro. A verificação dos requisitos afere-se por referência ao momento da verificação dos documentos
+para elaboração das minutas contratuais, considerando a data de aprovação do financiamento.
+A prestação de falsas declarações pelo Cliente, nomeadamente no âmbito da prestação de informação e apresentação
+dos comprovativos solicitados pelo Banco, para verificação dos critérios de elegibilidade acima descritos, pode implicar
+responsabilidade civil ou criminal nos termos gerais aplicáveis.
+
+--- PAGE 11 ---
+^{PSTOCK=paper_0}
+11
+A verificação dos requisitos de elegibilidade acima descritos não prejudica a livre decisão de concessão, ou não concessão,
+do crédito, por parte do Banco, nomeadamente quanto à avaliação da taxa de esforço do Cliente, com base na habitual análise
+de risco de crédito, em cumprimento das normas e orientações aplicáveis, incluindo o previsto no Decreto-Lei n.º 74-A/2017,
+de 23 de junho, e no Aviso do Banco de Portugal n.º 4/2017, de 22 de setembro. Além disso, a concessão de garantia pelo
+Estado não prejudica a possibilidade de o Banco solicitar ao Cliente outras garantias que considere necessárias à aprovação
+do crédito.
+A garantia incide sobre o capital do contrato de crédito e o montante garantido pelo Estado não pode ser, a todo o momento,
+superior a 15 % do valor do capital em dívida inicialmente contratado.
+Para beneficiar da garantia pessoal concedida pelo Estado, o contrato de crédito deve ser formalizados até ao dia 31 de
+dezembro de 2026.
+5. Documentação necessária
+Documentação necessária para a aprovação do empréstimo:
+   Pedido de crédito assinado por todos os intervenientes
+   Cartão de cidadão ou B.I. de todos os intervenientes ou passaporte/titulo de residência (se Cliente com nacionalidade
+estrangeira)
+   Procuração (no caso de representação por mandatário)
+   Última Declaração e Nota de Liquidação de IRS
+   Últimos 3 recibos de vencimento (apenas o último caso tenha o ordenado domiciliado)
+   Extratos bancários dos últimos 3 meses (apenas para Clientes com relação há menos de 6 meses)
+   Declaração entidade patronal com indicação vinculo laboral
+   Código de acesso à certidão permanente da Empresa ou Certidão da Conservatória do Registo Comercial válida
+   Identificação dos sócios que outorgam a escritura em nome da Sociedade
+   Documentação para avaliação do imóvel:
+   Código de acesso à certidão predial on line
+   Caderneta Predial
+   Planta Simples do imóvel a hipotecar (apenas se moradia)
+   Documentação necessária para à celebração do contrato:
+   Código de acesso à certidão predial on line
+  Caderneta Predial urbana
+   Licença de Utilização do imóvel válida, emitida pela Câmara Municipal do Concelho onde o mesmo se localiza, se a
+construção do mesmo tiver sido concluída após 13/08/1951. Para imóveis anteriores a 1951 deverá ser obtida certidão
+camarária que dispense a apresentação da LU.
+Caso a Licença não tenha sido emitida mas tenha sido requerida pelo vendedor há mais de 50 dias, é substituída pela
+Licença de Construção, acompanhada de declaração do vendedor nos termos legais.
+A Licença de utilização deve ser emitida no máximo até 12 meses em relação à data do presente financiamento da qual
+depende da verificação da elegibilidade do empréstimo de acordo com as regras definidas pelo BEI no Protocolo.
+  Para imóveis cuja construção/licenciamento tenha ocorrido após 4 de março de 2024, no âmbito do DL n.º 10/2024
+SIMPLEX é dispensada a Licença de Utilização Em alternativa, o Mutuário deverá apresentar a resposta à comunicação
+prévia
+   Ficha Técnica da Habitação de acordo com o estipulado no DL nº 68/2004 de 25 de Março e na Portaria nº 817/2004
+de 16 Julho (aplicável a todos os imóveis com Licença de Habitação requerida ou emitida após 30/03/2004), ou
+documento que ateste ou dispense o alvará da Licença de Utilização, no âmbito do Simplex Urbanístico (DL n.º 10/2024)
+
+--- PAGE 12 ---
+^{PSTOCK=paper_0}
+12
+   Guias e comprovativo da liquidação e pagamento do Imposto Municipal sobre transmissão onerosa de Imóveis (IMT) e
+imposto Selo (IS) (se finalidade aquisição)
+   Certidão de infraestruturas (necessária sempre que o alvará de loteamento seja posterior a 09/03/1992 e se trate da
+primeira transmissão)
+   Certificado Energético (documento obrigatório para a contratação de empréstimo destinado a financiar aquisição de
+habitação própria permanente ou secundária)
+Certificação energética A+, A, desde que o consumo energético do imóvel seja igual ou inferior a 45% da qual depende da
+verificação da elegibilidade do empréstimo de acordo com as regras definidas pelo BEI no Protocolo.
+   Licença de Obras (para processos de financiamento de obras que careçam de licenciamento)
+   Orçamento com NIF e assinado (para processos de financiamento de obras e auto-construção)
+   Certidão toponímica emitida pela respectiva Câmara Municipal (caso exista divergência de morada entre Conservatória /
+Finanças / Câmara)
+    Declarações do IGESPAR e da Câmara Municipal, referentes ao Direito de Preferência por parte das entidades
+mencionadas (se aplicável)
+    Licença IMPIC (Licença de Mediação Imobiliária, necessária caso exista)
+    Identificação completa dos vendedores (documentos de identificação) e/ou instrumentos de representação
+    Seguro de vida aceite devendo constar na respectiva apólice o Banco como credor hipotecário privilegiado
+    Seguro multirriscos com cobertura de fenómenos sísmicos aceite devendo constar na respectiva apólice o Banco como
+credor hipotecário privilegiado
+    Distrate de eventuais hipotecas que incidam sobre o imóvel a hipotecar
+    Atestado médico de incapacidade multiuso e declaração de interessados / comprovativa da composição do agregado
+familiar (só para processos contratados ao abrigo do Regime de Crédito Deficiente)
+    FINE assinada por todos os intervenientes
+    Certidão de Térmitas (Se aplicável)
+    Declaração emitida pela Administração de Condomínio da qual conste o montante de todos os encargos de condomínio
+em vigor relativamente à fração autónoma
+    Certidões de nascimento e/ou casamento - caso exista divergência com o registo na Conservatória ou documentos de
+identificação
+Documentos adicionais específicos para processos com finalidade Autoconstrução:
+ Comprovativo de pagamento das taxas para início de obras
+ Licenciamento: resposta ao pedido de licenciamento (de acordo com Portaria n.º 71B/2024)
+ Comunicação Prévia: resposta do Município de acordo com Portaria
+ Comprovativo de Comunicação de Início de Obras, com e sem controlo prévio, de acordo com Portaria
+ Requerimento de comunicação prévia com prazo submetido na Câmara, pelo Cliente
+ Resposta da Câmara à comunicação prévia com prazo para utilização, após operação urbanística sujeita a controlo
+prévio, atestado pelo diretor da fiscalização, em termo de responsabilidade, que a obra se encontra concluída e foi
+executada de acordo com o projeto (Portaria n.º 71B/2024 -Anexo XV)
+ Telas finais quando tenha havido alterações ao projeto
+ Comprovativo de pagamento das taxas para utilização
+Documentos adicionais específicos para processos com finalidade Transferência
+ Última informação mensal, com indicação dos dados de financiamento da OIC.
+ Declaração de capital em dívida
+ Cópia da escritura de Compra e Venda e mútuo com Hipoteca de Instituição Bancária Anterior e respectivo
+Documento Complementar
+
+--- PAGE 13 ---
+^{PSTOCK=paper_0}
+13
+Documentos adicionais específicos para processos ao abrigo do DL n.º 44/2024, de 10 de julho:
+ Certidão Predial Negativa emitida pela Autoridade Tributária e Aduaneira
+ Declaração de Não Dívida emitida pela Autoridade Tributária e Aduaneira
+ Declaração de Não Dívida emitida pelo Instituto da Segurança Social/outro sistema de previdência
+ Declaração do Mutuário
+ Certidão do domicilio fiscal emitida pela Autoridade Tributária e Aduaneira
+Caso o mutuário não tenha declaração de IRS:
+ Certidão de dispensa de entrega de IRS emitido pela Autoridade Tributária e Aduaneira
+ Declaração emitida pelo Instituto da Segurança Social/outro sistema de previdência que atestem os rendimentos
+mensais declarados nos últimos três meses, ou que comprovem o valor mensal das prestações sociais e da respetiva
+tipologia, se aplicável.
+A não prestação de informações ou a não entrega dos documentos solicitados pelo mutuante bem como a prestação de
+informações falsas ou desatualizadas tem como efeito a não concessão do crédito.
+6. Quadros de reembolso
+A - Quadro de reembolso do empréstimo
+Os produtos e serviços financeiros que escolheu associar ao seu empréstimo têm um efeito de redução de spread, conforme
+descrito na Secção “8. Obrigações adicionais”.
+O total a pagar (coluna 8) corresponde à soma dos juros a pagar (coluna 3), à amortização de capital (coluna 2) (se aplicável),
+aos impostos (coluna 6) e , a outros custos (coluna 7). Os custos indicados na coluna «Outros custos» referem-se a comissões,
+despesas, e prémios de seguros, mencionados no ponto ‘4. Taxa de juro e outros custos’. O capital em dívida (coluna 5) é
+o montante do empréstimo por reembolsar após cada prestação.
+Número da
+prestação
+ (1)
+Amortização
+de capital
+(2)
+Juros
+(3)
+Prestação
+(4)
+Capital em
+dívida (fim
+do período)
+(5)
+Impostos
+(6)
+Outros
+Custos
+(7)
+Total a pagar
+(8)
+Início
+330.000,00
+2.026,25
+1.268,45
+3.294,70
+1
+378,05
+756,25
+1.134,30
+329.621,95
+0,00
+69,69
+1.203,99
+2
+378,92
+755,38
+1.134,30
+329.243,03
+0,00
+69,65
+1.203,95
+3
+379,78
+754,52
+1.134,30
+328.863,25
+0,00
+69,75
+1.204,05
+4
+380,66
+753,64
+1.134,30
+328.482,59
+0,00
+69,71
+1.204,01
+5
+381,53
+752,77
+1.134,30
+328.101,06
+0,00
+69,67
+1.203,97
+6
+382,40
+751,90
+1.134,30
+327.718,66
+0,00
+69,63
+1.203,93
+7
+383,28
+751,02
+1.134,30
+327.335,38
+0,00
+69,57
+1.203,87
+8
+384,16
+750,14
+1.134,30
+326.951,22
+0,00
+69,82
+1.204,12
+9
+385,04
+749,26
+1.134,30
+326.566,18
+0,00
+69,78
+1.204,08
+10
+385,92
+748,38
+1.134,30
+326.180,26
+0,00
+69,74
+1.204,04
+11
+386,80
+747,50
+1.134,30
+325.793,46
+0,00
+69,70
+1.204,00
+12
+387,69
+746,61
+1.134,30
+325.405,77
+0,00
+69,65
+1.203,95
+Total Ano 1
+4.594,23
+9.017,37
+13.611,60
+325.405,77
+0,00
+836,36
+14.447,96
+13
+388,58
+745,72
+1.134,30
+325.017,19
+0,00
+75,18
+1.209,48
+Total Ano 2
+4.722,17
+8.889,43
+13.611,60
+320.683,60
+0,00
+902,81
+14.514,41
+25
+399,40
+734,90
+1.134,30
+320.284,20
+0,00
+80,60
+1.214,90
+Total Ano 3
+4.853,66
+8.757,94
+13.611,60
+315.829,94
+0,00
+966,04
+14.577,64
+37
+354,48
+900,64
+1.255,12
+315.475,46
+0,00
+83,00
+1.338,12
+Total Ano 4
+4.321,11
+10.740,33
+15.061,44
+311.508,83
+0,00
+997,02
+16.058,46
+49
+366,80
+888,32
+1.255,12
+311.142,03
+0,00
+88,59
+1.343,71
+Total Ano 5
+4.471,31
+10.590,13
+15.061,44
+307.037,52
+0,00
+1.069,16
+16.130,60
+61
+379,55
+875,57
+1.255,12
+306.657,97
+0,00
+89,24
+1.344,36
+Total Ano 6
+4.626,72
+10.434,72
+15.061,44
+302.410,80
+0,00
+1.080,69
+16.142,13
+73
+392,75
+862,37
+1.255,12
+302.018,05
+0,00
+90,44
+1.345,56
+Total Ano 7
+4.787,56
+10.273,88
+15.061,44
+297.623,24
+0,00
+1.100,50
+16.161,94
+85
+406,40
+848,72
+1.255,12
+297.216,84
+0,00
+92,34
+1.347,46
+Total Ano 8
+4.954,00
+10.107,44
+15.061,44
+292.669,24
+0,00
+1.128,51
+16.189,95
+97
+420,52
+834,60
+1.255,12
+292.248,72
+0,00
+94,90
+1.350,02
+Total Ano 9
+5.126,19
+9.935,25
+15.061,44
+287.543,05
+0,00
+1.164,17
+16.225,61
+109
+435,14
+819,98
+1.255,12
+287.107,91
+0,00
+98,09
+1.353,21
+Total Ano 10
+5.304,39
+9.757,05
+15.061,44
+282.238,66
+0,00
+1.207,87
+16.269,31
+121
+450,27
+804,85
+1.255,12
+281.788,39
+0,00
+102,02
+1.357,14
+Total Ano 11
+5.488,79
+9.572,65
+15.061,44
+276.749,87
+0,00
+1.262,07
+16.323,51
+133
+465,92
+789,20
+1.255,12
+276.283,95
+0,00
+106,84
+1.361,96
+Total Ano 12
+5.679,59
+9.381,85
+15.061,44
+271.070,28
+0,00
+1.325,35
+16.386,79
+145
+482,12
+773,00
+1.255,12
+270.588,16
+0,00
+112,26
+1.367,38
+Total Ano 13
+5.877,01
+9.184,43
+15.061,44
+265.193,27
+0,00
+1.382,78
+16.444,22
+157
+498,88
+756,24
+1.255,12
+264.694,39
+0,00
+115,90
+1.371,02
+Total Ano 14
+6.081,32
+8.980,12
+15.061,44
+259.111,95
+0,00
+1.426,69
+16.488,13
+169
+516,22
+738,90
+1.255,12
+258.595,73
+0,00
+121,46
+1.376,58
+Total Ano 15
+6.292,70
+8.768,74
+15.061,44
+252.819,25
+0,00
+1.527,92
+16.589,36
+
+--- PAGE 14 ---
+^{PSTOCK=paper_0}
+14
+181
+534,16
+720,96
+1.255,12
+252.285,09
+0,00
+129,99
+1.385,11
+Total Ano 16
+6.511,45
+8.549,99
+15.061,44
+246.307,80
+0,00
+1.621,31
+16.682,75
+193
+552,73
+702,39
+1.255,12
+245.755,07
+0,00
+137,40
+1.392,52
+Total Ano 17
+6.737,81
+8.323,63
+15.061,44
+239.569,99
+0,00
+1.706,35
+16.767,79
+205
+571,95
+683,17
+1.255,12
+238.998,04
+0,00
+144,19
+1.399,31
+Total Ano 18
+6.972,04
+8.089,40
+15.061,44
+232.597,95
+0,00
+1.788,30
+16.849,74
+217
+591,83
+663,29
+1.255,12
+232.006,12
+0,00
+151,26
+1.406,38
+Total Ano 19
+7.214,40
+7.847,04
+15.061,44
+225.383,55
+0,00
+1.882,21
+16.943,65
+229
+612,40
+642,72
+1.255,12
+224.771,15
+0,00
+159,37
+1.414,49
+Total Ano 20
+7.465,18
+7.596,26
+15.061,44
+217.918,37
+0,00
+1.982,90
+17.044,34
+241
+633,69
+621,43
+1.255,12
+217.284,68
+0,00
+167,47
+1.422,59
+Total Ano 21
+7.724,69
+7.336,75
+15.061,44
+210.193,68
+0,00
+2.077,91
+17.139,35
+253
+655,72
+599,40
+1.255,12
+209.537,96
+0,00
+175,39
+1.430,51
+Total Ano 22
+7.993,21
+7.068,23
+15.061,44
+202.200,47
+0,00
+2.178,35
+17.239,79
+265
+678,51
+576,61
+1.255,12
+201.521,96
+0,00
+183,81
+1.438,93
+Total Ano 23
+8.271,06
+6.790,38
+15.061,44
+193.929,41
+0,00
+2.279,12
+17.340,56
+277
+702,10
+553,02
+1.255,12
+193.227,31
+0,00
+191,69
+1.446,81
+Total Ano 24
+8.558,59
+6.502,85
+15.061,44
+185.370,82
+0,00
+2.372,09
+17.433,53
+289
+726,50
+528,62
+1.255,12
+184.644,32
+0,00
+199,61
+1.454,73
+Total Ano 25
+8.856,08
+6.205,36
+15.061,44
+176.514,74
+0,00
+2.471,31
+17.532,75
+301
+751,76
+503,36
+1.255,12
+175.762,98
+0,00
+207,28
+1.462,40
+Total Ano 26
+9.163,93
+5.897,51
+15.061,44
+167.350,81
+0,00
+2.582,09
+17.643,53
+313
+777,89
+477,23
+1.255,12
+166.572,92
+0,00
+219,11
+1.474,23
+Total Ano 27
+9.482,51
+5.578,93
+15.061,44
+157.868,30
+0,00
+2.721,56
+17.783,00
+325
+804,93
+450,19
+1.255,12
+157.063,37
+0,00
+225,09
+1.480,21
+Total Ano 28
+9.812,12
+5.249,32
+15.061,44
+148.056,18
+0,00
+2.721,19
+17.782,63
+337
+832,91
+422,21
+1.255,12
+147.223,27
+0,00
+226,27
+1.481,39
+Total Ano 29
+10.153,23
+4.908,21
+15.061,44
+137.902,95
+0,00
+2.785,49
+17.846,93
+349
+861,87
+393,25
+1.255,12
+137.041,08
+0,00
+231,89
+1.487,01
+Total Ano 30
+10.506,17
+4.555,27
+15.061,44
+127.396,78
+0,00
+2.842,82
+17.904,26
+361
+891,83
+363,29
+1.255,12
+126.504,95
+0,00
+235,21
+1.490,33
+Total Ano 31
+10.871,39
+4.190,05
+15.061,44
+116.525,39
+0,00
+2.873,92
+17.935,36
+373
+922,83
+332,29
+1.255,12
+115.602,56
+0,00
+237,67
+1.492,79
+Total Ano 32
+11.249,34
+3.812,16
+15.061,50
+105.276,05
+0,00
+2.907,29
+17.968,79
+385
+954,92
+300,21
+1.255,13
+104.321,13
+0,00
+239,11
+1.494,24
+Total Ano 33
+11.640,40
+3.421,11
+15.061,51
+93.635,65
+0,00
+2.883,40
+17.944,91
+397
+988,11
+267,02
+1.255,13
+92.647,54
+0,00
+232,93
+1.488,06
+Total Ano 34
+12.045,04
+3.016,47
+15.061,51
+81.590,61
+0,00
+2.765,59
+17.827,10
+409
+1.022,46
+232,67
+1.255,13
+80.568,15
+0,00
+222,35
+1.477,48
+Total Ano 35
+12.463,74
+2.597,77
+15.061,51
+69.126,87
+0,00
+2.638,39
+17.699,90
+421
+1.058,00
+197,13
+1.255,13
+68.068,87
+0,00
+209,61
+1.464,74
+Total Ano 36
+12.897,02
+2.164,50
+15.061,52
+56.229,85
+0,00
+2.448,96
+17.510,48
+433
+1.094,77
+160,35
+1.255,12
+55.135,08
+0,00
+190,76
+1.445,88
+Total Ano 37
+13.345,34
+1.716,18
+15.061,52
+42.884,51
+0,00
+2.181,61
+17.243,13
+445
+1.132,83
+122,29
+1.255,12
+41.751,68
+0,00
+165,15
+1.420,27
+Total Ano 38
+13.809,23
+1.252,25
+15.061,48
+29.075,28
+0,00
+1.828,71
+16.890,19
+457
+1.172,22
+82,91
+1.255,13
+27.903,06
+0,00
+131,86
+1.386,99
+Total Ano 39
+14.289,29
+772,20
+15.061,49
+14.785,99
+0,00
+1.371,01
+16.432,50
+469
+1.212,96
+42,16
+1.255,12
+13.573,03
+0,00
+88,72
+1.343,84
+Último Ano
+14.785,99
+275,51
+15.061,50
+0,00
+0,00
+750,59
+15.812,09
+Total Global
+330.000,00
+268.108,66
+598.108,66
+--
+2.026,25
+75.308,86
+675.443,77
+Os montantes apresentados em Itálico neste quadro de reembolso podem sofrer alterações.
+O montante da prestação inicial acima indicado manter-se-á inalterado durante os primeiros 6 meses de vigência do contrato,
+variando nos períodos seguintes dependente do indexante e do spread descritos na Secção 3. Principais características do
+empréstimo.
+B - Quadro de reembolso com aumento da TAN para o valor mais elevado do indexante dos últimos 20 anos e sem
+o efeito financeiro das vendas facultativas associadas.
+O presente quadro de reembolso reflete o impacto sobre o quadro ‘A – Quadro de reembolso do empréstimo’ do aumento da
+TAN para o valor mais elevado do indexante dos últimos 20 anos, correspondente a Euribor a 6 meses de 5,219% e da não
+contratação e manutenção dos produtos e serviços que escolheu associar ao empréstimo.
+O total a pagar (coluna 8) corresponde à soma dos juros a pagar (coluna 3), à amortização de capital (coluna 2) (se aplicável),
+aos impostos (coluna 6) e, a outros custos (coluna 7). Os custos indicados na coluna «Outros custos» referem-se a comissões,
+despesas, e prémios de seguros, mencionados na Secção "4. Taxa de juro e outros custos” da FINE. O capital em dívida
+(coluna 5) é o montante do empréstimo por reembolsar após cada prestação.
+Número da
+prestação
+ (1)
+Amortização
+de capital
+(2)
+Juros
+(3)
+Prestação
+(4)
+Capital em
+dívida (fim
+do período)
+(5)
+Impostos
+(6)
+Outros
+Custos
+(7)
+Total a pagar
+(8)
+Início
+330.000,00
+2.026,25
+1.268,45
+3.294,70
+1
+378,05
+756,25
+1.134,30
+329.621,95
+0,00
+69,69
+1.203,99
+2
+378,92
+755,38
+1.134,30
+329.243,03
+0,00
+69,65
+1.203,95
+3
+379,78
+754,52
+1.134,30
+328.863,25
+0,00
+69,75
+1.204,05
+4
+380,66
+753,64
+1.134,30
+328.482,59
+0,00
+69,71
+1.204,01
+5
+381,53
+752,77
+1.134,30
+328.101,06
+0,00
+69,67
+1.203,97
+
+--- PAGE 15 ---
+^{PSTOCK=paper_0}
+15
+6
+382,40
+751,90
+1.134,30
+327.718,66
+0,00
+69,63
+1.203,93
+7
+383,28
+751,02
+1.134,30
+327.335,38
+0,00
+69,57
+1.203,87
+8
+384,16
+750,14
+1.134,30
+326.951,22
+0,00
+69,82
+1.204,12
+9
+385,04
+749,26
+1.134,30
+326.566,18
+0,00
+69,78
+1.204,08
+10
+385,92
+748,38
+1.134,30
+326.180,26
+0,00
+69,74
+1.204,04
+11
+386,80
+747,50
+1.134,30
+325.793,46
+0,00
+69,70
+1.204,00
+12
+387,69
+746,61
+1.134,30
+325.405,77
+0,00
+69,65
+1.203,95
+Total Ano 1
+4.594,23
+9.017,37
+13.611,60
+325.405,77
+0,00
+836,36
+14.447,96
+13
+388,58
+745,72
+1.134,30
+325.017,19
+0,00
+75,18
+1.209,48
+Total Ano 2
+4.722,17
+8.889,43
+13.611,60
+320.683,60
+0,00
+902,81
+14.514,41
+25
+399,40
+734,90
+1.134,30
+320.284,20
+0,00
+80,60
+1.214,90
+Total Ano 3
+4.853,66
+8.757,94
+13.611,60
+315.829,94
+0,00
+966,04
+14.577,64
+37
+146,13
+1.873,66
+2.019,79
+315.683,81
+0,00
+83,00
+2.102,79
+Total Ano 4
+1.811,93
+22.425,55
+24.237,48
+314.018,01
+0,00
+999,22
+25.236,70
+49
+156,88
+1.862,91
+2.019,79
+313.861,13
+0,00
+89,04
+2.108,83
+Total Ano 5
+1.945,21
+22.292,27
+24.237,48
+312.072,80
+0,00
+1.077,08
+25.314,56
+61
+168,42
+1.851,37
+2.019,79
+311.904,38
+0,00
+90,17
+2.109,96
+Total Ano 6
+2.088,28
+22.149,20
+24.237,48
+309.984,52
+0,00
+1.094,51
+25.331,99
+73
+180,81
+1.838,98
+2.019,79
+309.803,71
+0,00
+91,86
+2.111,65
+Total Ano 7
+2.241,89
+21.995,59
+24.237,48
+307.742,63
+0,00
+1.120,88
+25.358,36
+85
+194,11
+1.825,68
+2.019,79
+307.548,52
+0,00
+94,35
+2.114,14
+Total Ano 8
+2.406,80
+21.830,68
+24.237,48
+305.335,83
+0,00
+1.156,39
+25.393,87
+97
+208,39
+1.811,40
+2.019,79
+305.127,44
+0,00
+97,57
+2.117,36
+Total Ano 9
+2.583,84
+21.653,64
+24.237,48
+302.751,99
+0,00
+1.200,58
+25.438,06
+109
+223,71
+1.796,08
+2.019,79
+302.528,28
+0,00
+101,51
+2.121,30
+Total Ano 10
+2.773,92
+21.463,56
+24.237,48
+299.978,07
+0,00
+1.254,24
+25.491,72
+121
+240,17
+1.779,62
+2.019,79
+299.737,90
+0,00
+106,34
+2.126,13
+Total Ano 11
+2.977,96
+21.259,52
+24.237,48
+297.000,11
+0,00
+1.320,25
+25.557,73
+133
+257,84
+1.761,95
+2.019,79
+296.742,27
+0,00
+112,21
+2.132,00
+Total Ano 12
+3.197,03
+21.040,45
+24.237,48
+293.803,08
+0,00
+1.397,50
+25.634,98
+145
+276,80
+1.742,99
+2.019,79
+293.526,28
+0,00
+118,88
+2.138,67
+Total Ano 13
+3.432,19
+20.805,29
+24.237,48
+290.370,89
+0,00
+1.470,10
+25.707,58
+157
+297,16
+1.722,63
+2.019,79
+290.073,73
+0,00
+123,72
+2.143,51
+Total Ano 14
+3.684,64
+20.552,84
+24.237,48
+286.686,25
+0,00
+1.529,45
+25.766,93
+169
+319,02
+1.700,77
+2.019,79
+286.367,23
+0,00
+130,83
+2.150,62
+Total Ano 15
+3.955,70
+20.281,78
+24.237,48
+282.730,55
+0,00
+1.653,99
+25.891,47
+181
+342,49
+1.677,30
+2.019,79
+282.388,06
+0,00
+141,41
+2.161,20
+Total Ano 16
+4.246,73
+19.990,80
+24.237,53
+278.483,82
+0,00
+1.772,62
+26.010,15
+193
+367,68
+1.652,11
+2.019,79
+278.116,14
+0,00
+150,99
+2.170,78
+Total Ano 17
+4.559,12
+19.678,41
+24.237,53
+273.924,70
+0,00
+1.884,53
+26.122,06
+205
+394,74
+1.625,06
+2.019,80
+273.529,96
+0,00
+160,07
+2.179,87
+Total Ano 18
+4.894,50
+19.343,06
+24.237,56
+269.030,20
+0,00
+1.995,71
+26.233,27
+217
+423,77
+1.596,02
+2.019,79
+268.606,43
+0,00
+169,70
+2.189,49
+Total Ano 19
+5.254,53
+18.983,01
+24.237,54
+263.775,67
+0,00
+2.123,53
+26.361,07
+229
+454,94
+1.564,85
+2.019,79
+263.320,73
+0,00
+180,83
+2.200,62
+Total Ano 20
+5.641,05
+18.596,48
+24.237,53
+258.134,62
+0,00
+2.262,72
+26.500,25
+241
+488,42
+1.531,38
+2.019,80
+257.646,20
+0,00
+192,20
+2.212,00
+Total Ano 21
+6.056,00
+18.181,54
+24.237,54
+252.078,62
+0,00
+2.398,67
+26.636,21
+253
+524,34
+1.495,46
+2.019,80
+251.554,28
+0,00
+203,68
+2.223,48
+Total Ano 22
+6.501,48
+17.736,08
+24.237,56
+245.577,14
+0,00
+2.544,96
+26.782,52
+265
+562,91
+1.456,89
+2.019,80
+245.014,23
+0,00
+216,07
+2.235,87
+Total Ano 23
+6.979,73
+17.257,83
+24.237,56
+238.597,41
+0,00
+2.695,62
+26.933,18
+277
+604,31
+1.415,48
+2.019,79
+237.993,10
+0,00
+228,14
+2.247,93
+Total Ano 24
+7.493,15
+16.744,40
+24.237,55
+231.104,26
+0,00
+2.840,85
+27.078,40
+289
+648,76
+1.371,03
+2.019,79
+230.455,50
+0,00
+240,61
+2.260,40
+Total Ano 25
+8.044,34
+16.193,20
+24.237,54
+223.059,92
+0,00
+2.998,16
+27.235,70
+301
+696,49
+1.323,30
+2.019,79
+222.363,43
+0,00
+253,12
+2.272,91
+Total Ano 26
+8.636,08
+15.601,45
+24.237,53
+214.423,84
+0,00
+3.174,93
+27.412,46
+313
+747,72
+1.272,07
+2.019,79
+213.676,12
+0,00
+271,33
+2.291,12
+Total Ano 27
+9.271,34
+14.966,21
+24.237,55
+205.152,50
+0,00
+3.393,59
+27.631,14
+325
+802,72
+1.217,07
+2.019,79
+204.349,78
+0,00
+282,49
+2.302,28
+Total Ano 28
+9.953,34
+14.284,21
+24.237,55
+195.199,16
+0,00
+3.436,05
+27.673,60
+337
+861,77
+1.158,02
+2.019,79
+194.337,39
+0,00
+287,67
+2.307,46
+Total Ano 29
+10.685,50
+13.552,05
+24.237,55
+184.513,66
+0,00
+3.566,08
+27.803,63
+349
+925,16
+1.094,63
+2.019,79
+183.588,50
+0,00
+298,96
+2.318,75
+Total Ano 30
+11.471,51
+12.766,03
+24.237,54
+173.042,15
+0,00
+3.690,70
+27.928,24
+361
+993,23
+1.026,57
+2.019,80
+172.048,92
+0,00
+307,51
+2.327,31
+Total Ano 31
+12.315,36
+11.922,18
+24.237,54
+160.726,79
+0,00
+3.783,63
+28.021,17
+373
+1.066,28
+953,51
+2.019,79
+159.660,51
+0,00
+315,13
+2.334,92
+Total Ano 32
+13.221,26
+11.016,28
+24.237,54
+147.505,53
+0,00
+3.882,87
+28.120,41
+385
+1.144,72
+875,08
+2.019,80
+146.360,81
+0,00
+321,61
+2.341,41
+Total Ano 33
+14.193,81
+10.043,73
+24.237,54
+133.311,72
+0,00
+3.904,48
+28.142,02
+397
+1.228,93
+790,87
+2.019,80
+132.082,79
+0,00
+317,46
+2.337,26
+Total Ano 34
+15.237,91
+8.999,63
+24.237,54
+118.073,81
+0,00
+3.792,40
+28.029,94
+409
+1.319,32
+700,47
+2.019,79
+116.754,49
+0,00
+306,82
+2.326,61
+Total Ano 35
+16.358,78
+7.878,75
+24.237,53
+101.715,03
+0,00
+3.663,15
+27.900,68
+421
+1.416,38
+603,42
+2.019,80
+100.298,65
+0,00
+292,66
+2.312,46
+Total Ano 36
+17.562,15
+6.675,40
+24.237,55
+84.152,88
+0,00
+3.437,33
+27.674,88
+433
+1.520,55
+499,24
+2.019,79
+82.632,33
+0,00
+268,88
+2.288,67
+Total Ano 37
+18.853,99
+5.383,55
+24.237,54
+65.298,89
+0,00
+3.086,16
+27.323,70
+445
+1.632,40
+387,39
+2.019,79
+63.666,49
+0,00
+233,98
+2.253,77
+Total Ano 38
+20.240,88
+3.996,66
+24.237,54
+45.058,01
+0,00
+2.591,54
+26.829,08
+457
+1.752,48
+267,31
+2.019,79
+43.305,53
+0,00
+185,95
+2.205,74
+Total Ano 39
+21.729,79
+2.507,75
+24.237,54
+23.328,22
+0,00
+1.915,27
+26.152,81
+469
+1.881,40
+138,39
+2.019,79
+21.446,82
+0,00
+120,66
+2.140,45
+
+--- PAGE 16 ---
+^{PSTOCK=paper_0}
+16
+Último Ano
+23.328,22
+909,31
+24.237,53
+0,00
+0,00
+968,98
+25.206,51
+Total Global
+330.000,00
+607.623,11
+937.623,11
+--
+2.026,25
+91.052,38
+1.030.701,74
+Os montantes apresentados em Itálico neste quadro de reembolso podem sofrer alterações.
+O montante da prestação inicial acima indicado manter-se-á inalterado durante os primeiros 6 meses de vigência do contrato,
+variando nos períodos seguintes dependente do indexante e do spread descritos na Secção 3. Principais características do
+empréstimo.
+INFORMAÇÃO ADICIONAL À FINE (FICHA DE INFORMAÇÃO NORMALIZADA EUROPEIA)
+A presente Informação Adicional faz parte integrante da FINE.
+Para efeitos do disposto no n.º 1 do art.º do art.º 57. do Regulamento (EU) 2016/1011 do Parlamento Europeu e do
+Conselho de 8 de junho (o ‘BMR’), o Banco mutuante informa que:
+a) O índice de referência após os primeiros três anos de vigência do contrato é o indexante Euribor a 6 meses;
+b) O administrador do indexante Euribor é o European Money Markets Institute (EMMI), cujo sítio de internet é http://
+www.emmi-benchmarks.eu, encontrando-se inscrito, na presente data, no registo da ESMA referido no artigo 36.º do BMR;
+c) Caso se verifique um evento extraordinário em relação ao indexante Euribor, designadamente a extinção, descontinuação,
+suspensão, restrição ou limitação de publicação, ou a alteração da convenção de cálculo do mesmo, aplicar-se-á um índice
+de referência de substituição ou, se aplicável, uma nova convenção de cálculo;
+d) A substituição do indexante Euribor por outro índice ou taxa de referência, ou da respetiva convenção de cálculo, motivada
+pela ocorrência de determinado evento extraordinário, designadamente, por extinção, descontinuação, suspensão, restrição
+ou limitação de publicação, ou alteração da respetiva convenção de cálculo, poderá implicar uma diferença, material ou não,
+na taxa de juro aplicável ao contrato, com eventual desvio nos encargos e valores de juros que lhe estão associados;
+e) O disposto nas alíneas c) e d) anteriores será aplicável, com as devidas adaptações, a eventos extraordinários,
+designadamente, a extinção, descontinuação, suspensão, restrição ou limitação de publicação, ou alteração da convenção
+de cálculo, que ocorram a respeito de qualquer índice de referência que venha substituir o indexante Euribor.
+
+--- PAGE 17 ---
+^{PSTOCK=paper_0}
+17
+Estimado Cliente,
+Apresentamos esta simulação com base nos elementos apresentados.
+RESUMO - Crédito Habitação Regime Geral
+Prestação 1ºs 36 meses:
+1.134,30€
+Tipo Taxa de Juro:
+Taxa de juro fixa durante 36 prestações.
+Prestação nos períodos
+seguintes:
+1.255,12€
+Taxa de Juro variável no restante período.
+Seguro de vida 1º Titular (1º mês):
+18,19€
+Taxa de Juro Fixa:
+2,750%
+Seguro de vida 2º Titular (1º mês):
+18.05€
+Valor de Euribor 6 meses:
+2,922%
+Seguro Multirriscos (mês):
+33,45€
+Spread contratado:
+0,500%
+Taxa Anual Nominal (TAN):
+3,422%
+TAEG Spread Contratado* :
+4,10%
+TAEG Spread Base* :
+5,60%
+DADOS UTILIZADOS NA REALIZAÇÃO DA SIMULAÇÃO
+Montante financiamento:
+330.000,00€
+Valor aquisição:
+330.000,00€
+Valor estimado avaliação:
+330.000,00€
+Finalidade:
+Aquisição
+Destino da Habitação:
+Habitação Própria Permanente
+Localização imóvel:
+Continente
+Prazo reembolso:
+480 meses
+Data nascimento 1º titular:
+23-10-1998
+Data nascimento 2º titular:
+24-05-1999
+PRESSUPOSTOS DE CÁLCULO DO SPREAD CONSIDERADO NA SIMULAÇÃO
+O spread indicado no valor de 0,500% corresponde ao spread reduzido deste produto. Para obter este spread reduzido, deve domiciliar
+o seu ordenado, bem como os pagamentos do seu contrato de crédito numa conta aberta junto do Santander e subscrever e manter
+duas das seguintes opções de produtos/serviços:
+- Cartão de Crédito;
+- Conta Pacote;
+- Seguro Autónomo do CH.
+Não estando reunidas as condições para beneficiar desta redução de spread, ser-lhe-á aplicável o spread base do produto que é de
+1,90%, conforme detalhe na Secção “8. Obrigações Adicionais”, da FINE junta.
+* TAEG calculada de acordo com as regras previstas no DL 74- A/2017, de 23 de junho.
+O contrato de financiamento será garantido por hipoteca de imóvel e está sujeito à aprovação casuística do Banco. Recordamos que
+o Banco Santander Totta tem várias soluções de crédito que, cremos, se adequarão à sua situação. Ficamos à sua disposição para
+esclarecimentos adicionais através da SuperLinha 217 807 364 (custo de chamada para a rede fixa nacional) ou num dos nossos
+balcões.
+
+--- PAGE 18 ---
+^{PSTOCK=paper_0}
+18
+INFORMAÇÃO PRÉ-CONTRATUAL DE CARÁTER GERAL
+Crédito à Habitação e Crédito Hipotecário - Particulares
+1.
+Observações preliminares
+O presente documento não constitui uma oferta juridicamente vinculativa. Os dados
+quantificados são fornecidos de boa fé e constituem uma descrição exata da oferta que
+o Mutuante estaria em condições de propor em função das condições de mercado atuais
+e com base nas informações apresentadas. É conveniente notar, no entanto, que estes
+dados podem registar flutuações em função das condições do mercado. A comunicação
+destas informações não implica para o Mutuante qualquer obrigação de conceder o crédito.
+Para obter uma informação mais detalhada sobre cada produto de habitação deverão ser
+consultadas as fichas técnicas respetivas.
+2.
+Mutuante
+Banco Santander Totta, S.A.
+Rua Áurea, nº 88, 1100-063 LISBOA
+Matriculado na Conservatória do Registo Comercial de Lisboa sob o número único de registo
+e de identificação fiscal 500 844 321.
+Capital social: 1.391.779.674,00 €
+Contacto telefónico: SuperLinha 217 807 364 (de Portugal e do estrangeiro, atendimento
+24h, todos os dias – custo de chamada para a rede fixa nacional).
+Endereço do sítio de Internet: www.santander.pt
+3.
+Finalidades
+
+Aquisição, Construção e Realização de obras de conservação ordinária, extraordinária
+ou de beneficiação em habitação própria permanente ou secundária, consoante os
+produtos e os regimes de crédito.
+
+Transferências de empréstimos de habitação de outra Instituição de Crédito para o
+Santander.
+
+Diversas, sendo este crédito garantido por hipoteca de imóvel.
+4.
+Tipo de Garantia
+Os empréstimos são garantidos pela primeira hipoteca do imóvel a financiar e/ou
+subsequentes constituídas a favor do Banco, ou outra garantia prevista na lei e aceite pelo
+Banco.
+O empréstimo para aquisição de habitação própria permanente poderá ainda beneficiar
+da garantia pessoal do Estado se se verificarem preenchidos os requisitos previstos no
+Decreto-Lei n.º 44/2024 de 10 de julho e na Portaria n.º 236-A/2024/1, de 27 de setembro:
+a) O Cliente tenha entre 18 (dezoito) e 35 (trinta e cinco) anos de idade (inclusive);
+b) O Cliente tenha domicílio fiscal em Portugal;
+c) O Cliente usufrua de rendimentos que não ultrapassem o 8.º escalão do imposto sobre
+o rendimento das pessoas singulares;
+d) O Cliente não seja proprietário de prédio urbano ou de fração autónoma de prédio urbano
+
+--- PAGE 19 ---
+^{PSTOCK=paper_0}
+19
+habitacional;
+e) O Cliente nunca tenha usufruído da garantia pessoal do Estado ao abrigo do Decreto-
+Lei n.º 44/2024, de 10 de julho;
+f) O valor efetivo da transação (o mínimo entre o preço efetivo de aquisição e o valor
+da avaliação do prédio urbano ou fração autónoma de prédio urbano, no momento da
+contratação do novo crédito) não exceda € 450 000;
+g) O crédito se destine à primeira aquisição de habitação própria permanente do Cliente;
+h) A garantia pessoal do Estado não ultrapasse 15% do valor da transação do prédio
+urbano ou de fração autónoma de prédio urbano (conforme descrito na alínea f) acima),
+devendo esta percentagem ser ajustada para um valor proporcionalmente inferior no caso
+de a instituição de crédito financiar menos de 100% do valor da transação;
+i) A garantia pessoal do Estado destina-se a viabilizar o financiamento da totalidade do
+valor da transação do prédio urbano ou de fração autónoma de prédio urbano, ou um valor
+inferior desde que este seja igual ou superior a 85% do referido valor da transação; e
+j) O Cliente tenha a sua situação fiscal bem como a sua situação à luz do regime
+previdencial que lhe seja aplicável regularizadas.
+Para verificação dos critérios de elegibilidade, o Banco solicitará ao Cliente a apresentação
+dos necessários documentos comprovativos, nomeadamente das declarações emitidas
+pelo Banco, de acordo com os modelos previstos na Portaria n.º 236-A/2024/1, de
+27 de setembro. A verificação dos requisitos afere-se por referência ao momento da
+verificação dos documentos para elaboração das minutas contratuais, considerando a data
+de aprovação do financiamento.
+A prestação de falsas declarações pelo Cliente, nomeadamente no âmbito da prestação de
+informação e apresentação dos comprovativos solicitados pelo Banco, para verificação dos
+critérios de elegibilidade acima descritos, pode implicar responsabilidade civil ou criminal
+nos termos gerais aplicáveis.
+A verificação dos requisitos de elegibilidade acima descritos não prejudica a livre decisão
+de concessão, ou não concessão, do crédito, por parte do Banco, nomeadamente quanto
+à avaliação da taxa de esforço do Cliente, com base na habitual análise de risco de crédito.
+Além disso, a concessão de garantia pelo Estado não prejudica a possibilidade de o Banco
+solicitar ao Cliente outras garantias que considere necessárias à aprovação do crédito.
+Para beneficiar da garantia pessoal concedida pelo Estado, o contrato de crédito deve ser
+formalizados até ao dia 31 de dezembro de 2026.
+5.
+Tipos de Empréstimos à Habitação
+Disponibilizamos aos nossos Clientes os seguintes tipos de empréstimos à Habitação
+Crédito Habitação Taxa Variável
+Solução de taxa variável, em que a taxa aplicada ao empréstimo é indexada à Euribor a
+6 meses, acrescida de spread, sendo revista semestralmente, de acordo com o prazo do
+indexante.
+Crédito Habitação Mista – Swap a 3 anos
+Solução de taxa mista em que, nos primeiros 3 anos, a taxa aplicada ao empréstimo é fixa e
+corresponde à taxa swap do dia útil anterior à data da celebração do contrato, arredondada
+à milésima, acrescida de spread. Durante este período o valor das prestações permanece
+
+--- PAGE 20 ---
+^{PSTOCK=paper_0}
+20
+constante, mas sujeito à revisão semestral do spread. Após o período de 3 anos, será
+aplicada uma taxa variável indexada à Euribor a 6 meses, acrescida de spread, a qual é
+revista semestralmente, de acordo com o prazo do indexante.
+Crédito Habitação Mista - Fixa a 2 anos
+Solução de taxa mista em que, nos primeiros 2 anos, a taxa aplicada ao empréstimo é
+fixa (2,800%)e em que o valor das prestações permanece constante. Após o período de 2
+anos, será aplicada uma taxa variável indexada à Euribor a 6 meses, acrescida de spread,
+a qual é revista semestralmente, de acordo com o prazo do indexante.
+Crédito Habitação Mista - Fixa a 2 anos
+Solução de taxa mista em que, nos primeiros 2 anos, a taxa aplicada ao empréstimo é
+fixa (4,700%)e em que o valor das prestações permanece constante. Após o período de 2
+anos, será aplicada uma taxa variável indexada à Euribor a 6 meses, acrescida de spread,
+a qual é revista semestralmente, de acordo com o prazo do indexante.
+Crédito Habitação Mista - Fixa a 3 anos
+Solução de taxa mista em que, nos primeiros 3 anos, a taxa aplicada ao empréstimo é
+fixa (2,850%)e em que o valor das prestações permanece constante. Após o período de 3
+anos, será aplicada uma taxa variável indexada à Euribor a 6 meses, acrescida de spread,
+a qual é revista semestralmente, de acordo com o prazo do indexante.
+Crédito Habitação Mista - Fixa a 3 anos
+Solução de taxa mista em que, nos primeiros 3 anos, a taxa aplicada ao empréstimo é
+fixa (4,750%)e em que o valor das prestações permanece constante. Após o período de 3
+anos, será aplicada uma taxa variável indexada à Euribor a 6 meses, acrescida de spread,
+a qual é revista semestralmente, de acordo com o prazo do indexante.
+Crédito Habitação Mista - Fixa a 4 anos
+Solução de taxa mista em que, nos primeiros 4 anos, a taxa aplicada ao empréstimo é
+fixa (2,900%)e em que o valor das prestações permanece constante. Após o período de 4
+anos, será aplicada uma taxa variável indexada à Euribor a 6 meses, acrescida de spread,
+a qual é revista semestralmente, de acordo com o prazo do indexante.
+Crédito Habitação Mista - Fixa a 4 anos
+Solução de taxa mista em que, nos primeiros 4 anos, a taxa aplicada ao empréstimo é
+fixa (4,800%)e em que o valor das prestações permanece constante. Após o período de 4
+anos, será aplicada uma taxa variável indexada à Euribor a 6 meses, acrescida de spread,
+a qual é revista semestralmente, de acordo com o prazo do indexante.
+Crédito Habitação Taxa Fixa a 10, 20 ou 30 anos
+Solução de taxa fixa, em que durante um período de 10, 20 ou 30 anos a taxa aplicada ao
+empréstimo é fixa. Durante este período o valor das prestações permanece constante.
+Crédito Habitação para Pessoas com Deficiência
+Solução para Clientes com um determinado grau de deficiência comprovado. A taxa a
+aplicar a este tipo de empréstimo corresponde a 65% da Taxa de Refinanciamento do
+
+--- PAGE 21 ---
+^{PSTOCK=paper_0}
+21
+Banco Central Europeu.
+Crédito Sinal
+Produto de taxa fixa destinado ao financiamento do sinal na aquisição de habitação,
+destinado aos Clientes que pretendam rapidamente a sua nova habitação. Os juros são
+pagos semestralmente, existindo carência de capital até à data da liquidação. A escritura
+do crédito habitação deverá realizar-se obrigatoriamente no prazo máximo de dois anos.
+Crédito Terreno
+Produto de taxa fixa destinado a Clientes que pretendam efetuar a aquisição do terreno
+para construção de habitação. Os juros são pagos semestralmente, existindo carência
+de capital até à data da liquidação. A escritura do crédito habitação deverá realizar-se
+obrigatoriamente no prazo máximo de dois anos.
+Multifunções
+Produto de taxa variável, destinado a Clientes que pretendem utilizar o capital em fins
+diversos, não habitacionais. Pode ser contratado em simultâneo com um crédito habitação
+(multifunções em simultâneo) ou separadamente (multifunções isolado), mas sempre
+garantido por hipoteca de imóvel.
+6.
+Tipos de taxas de juro
+Taxa Variável
+A taxa de juro aplicável corresponde à soma do indexante Euribor a 6 meses e do spread. O
+indexante resulta da média aritmética simples das cotações diárias da Euribor a 6 meses,
+com referência a um ano de 360 dias, do mês anterior ao período da contagem de juros,
+arredondada à milésima. Esta taxa é revista semestralmente, de acordo com o prazo do
+indexante.
+O administrador do indexante Euribor é o European Money Markets Institute (EMMI), cujo
+sítio de internet é http://www.emmi-benchmarks.eu, estando aquele, na presente data,
+inscrito no registo da ESMA.
+A substituição do indexante Euribor por outro índice de referência, ou da respetiva
+convenção de cálculo, motivada pela ocorrência de determinado evento extraordinário,
+designadamente, por extinção, descontinuação, suspensão, restrição ou limitação de
+publicação, ou alteração da respetiva convenção de cálculo, poderá implicar uma diferença,
+material ou não, na taxa de juro aplicável ao contrato, com eventual desvio nos encargos
+e valores de juros que lhe estão associados.
+Nota: No Crédito Habitação para Pessoa com Deficiência a taxa corresponde a 65% da
+taxa mínima de proposta aplicável às operações de refinanciamento pelo Banco Central
+Europeu. Esta taxa será revista de acordo com as variações do indexante.
+Taxa Mista
+No produto taxa mista –Swap a 3 anos, durante os primeiros 3 anos aplica-se uma taxa de
+juro fixa que corresponderá à Taxa Swap a 3 anos do dia útil anterior à data da celebração
+do contrato, arredondada à milésima, acrescida de spread.
+O administrador da Taxa Swap é o ICE Benchmark Administration (IBA), cujo sítio de
+internet é https://www.theice.com/iba, estando aquele, na presente data, inscrito no registo
+
+--- PAGE 22 ---
+^{PSTOCK=paper_0}
+22
+da ESMA.
+No produto taxa mista – fixa:
+- a 2 anos, durante os primeiros 2 anos, aplica-se uma taxa de juro fixa de 2,800%;
+- a 2 anos, durante os primeiros 2 anos, aplica-se uma taxa de juro fixa de 4,700%;
+- a 3 anos, durante os primeiros 3 anos, aplica-se uma taxa de juro fixa de 2,850%;
+- a 3 anos, durante os primeiros 3 anos, aplica-se uma taxa de juro fixa de 4,750%;
+- a 4 anos, durante os primeiros 4 anos, aplica-se uma taxa de juro fixa de 2,900%;
+- a 4 anos, durante os primeiros 4 anos, aplica-se uma taxa de juro fixa de 4,800%;
+Nestes produtos (Taxa Mista – Swap e Taxa Mista – Fixa), após o período inicial de taxa
+fixa, aplica-se uma taxa variável que corresponde à soma do indexante Euribor a 6 meses e
+do spread. O indexante resulta da média aritmética simples das cotações diárias da Euribor
+a 6 meses, com referência a um ano de 360 dias, do mês anterior ao da contagem de juros,
+arredondada à milésima. Esta taxa é revista semestralmente, de acordo com o prazo do
+indexante.
+O administrador do indexante Euribor a 6 meses é o European Money Markets Institute
+(EMMI), cujo sítio de internet é http://www.emmi-benchmarks.eu, estando aquele, na
+presente data, inscrito no registo da ESMA.
+A substituição do indexante Euribor por outro índice de referência, ou da respetiva
+convenção de cálculo, motivada pela ocorrência de determinado evento extraordinário,
+designadamente, por extinção, descontinuação, suspensão, restrição ou limitação de
+publicação, ou alteração da respetiva convenção de cálculo, poderá implicar uma diferença,
+material ou não, na taxa de juro aplicável ao contrato, com eventual desvio nos encargos
+e valores de juros que lhe estão associados.
+Taxa fixa
+A quantia mutuada vencerá juros a uma taxa de juros fixa durante a vigência do contrato.
+7.
+Taxa anual de encargos efetiva global e montante imputado ao consumidor
+O custo de um Crédito à Habitação pode ser medido através da taxa anual de encargos
+efetiva global (TAEG) e do montante total imputado ao consumidor (MTIC).
+A TAEG mede o custo do empréstimo, por ano, em percentagem do montante emprestado
+e tem em conta o conjunto de despesas inerentes ao Crédito Habitação, que são refletidos
+pela taxa de juro aplicada (taxa anual nominal) e pelos custos indicados no ponto 8.
+Exemplos representativos:
+TAEG 4,4% | Taxa Variável spread 0,8% (com produtos contratados, spread reduzido)
+1 2
+Exemplo, com outros produtos facultativamente contratados no banco, para um crédito de
+150 000,00€ para a compra de casa, com hipoteca do imóvel a financiar, com relação
+financiamento/garantia de 80% e prazo de 30 anos. TAN de 3,722% (a média mensal da
+Euribor a 6 meses, de setembro de 2026 de 2,922%, arredondada à milésima, acrescida
+de spread de 0,800%) 360 prestações mensais de capital e juros no valor de 692,29€. O
+montante total imputado ao consumidor é de 266 789,67€. O valor médio anual do seguro
+
+--- PAGE 23 ---
+^{PSTOCK=paper_0}
+23
+de vida é de 281,63€, considerando um titular de 30 anos, e de 231,12€ para o seguro
+multirriscos.
+TAEG 5,5% | Taxa Variável spread 1,9% (sem produtos contratados, spread base) 3
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel a
+financiar, com relação financiamento/garantia de 80% e prazo de 30 anos. TAN de 4,822%
+(a média mensal da Euribor a 6 meses, de setembro de 2026 de 2,922%, arredondada à
+milésima, acrescida de spread de 1,900%) 360 prestações mensais de capital e juros no
+valor de 788,99€. O montante total imputado ao consumidor é de 302 163,66€. O valor
+médio anual do seguro de vida é de 300,34€, considerando um titular de 30 anos, e de
+231,12€ para o seguro multirriscos.
+TAEG 4,5% | Taxa Mista-Swap a 3 anos - spread 0,8% (com produtos contratados,
+spread reduzido) 1 2
+Exemplo, com outros produtos facultativamente contratados no banco, para um crédito de
+150 000,00€ para a compra de casa, com hipoteca do imóvel a financiar, com relação
+financiamento/garantia de 80% e prazo de 30 anos. TAN de 4,223% nos primeiros 3 anos
+(Taxa fixa a 3 anos, de 3,423%, valor de 13 de outubro de 2026, acrescida de spread de
+0,800%) e de 3,722% nos períodos seguintes (a média mensal da Euribor a 6 meses, de
+setembro de 2026 de 2,922%, arredondada à milésima, acrescida de spread de 0,800%)
+36 prestações mensais de capital e juros no valor de 735,54€ e 324 prestações mensais
+de capital e juros no valor de 695,61€. O montante total imputado ao consumidor é de 269
+461,59€. O valor médio anual do seguro de vida é de 282,95€, considerando um titular de
+30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 5,7% | Taxa Mista-Swap a 3 anos - spread 1,9% (sem produtos contratados,
+spread base) 3
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel a
+financiar, com relação financiamento/garantia de 80% e prazo de 30 anos. TAN de 5,323%
+nos primeiros 3 anos (Taxa fixa a 3 anos, de 3,423%, valor de 13 de outubro de 2026,
+acrescida de spread de 1,900%) e de 4,822% nos períodos seguintes (a média mensal da
+Euribor a 6 meses, de setembro de 2026 de 2,922%, arredondada à milésima, acrescida
+de spread de 1,900%) 36 prestações mensais de capital e juros no valor de 835,10€ e
+324 prestações mensais de capital e juros no valor de 792,25€. O montante total imputado
+ao consumidor é de 304 914,06€. O valor médio anual do seguro de vida é de 301,55€,
+considerando um titular de 30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 4,3% | Taxa Mista - Fixa a 2 anos (2,80%) (com produtos contratados, spread
+reduzido)
+Exemplo, com outros produtos facultativamente contratados no banco, para um crédito de
+150 000,00€ para a compra de casa, com hipoteca do imóvel a financiar, com relação
+financiamento/garantia de 80% e prazo de 30 anos. TAN de 2,800% nos primeiros 2 anos
+(taxa fixa de referência a 2 anos de 2,800%) e de 3,722% nos períodos seguintes (a média
+mensal da Euribor a 6 meses, de setembro de 2026 de 2,922%, arredondada à milésima,
+acrescida de spread de 0,800%). 24 prestações mensais de capital e juros no valor de
+616,34€ e 336 prestações mensais de capital e juros no valor de 687,88€. O montante total
+imputado ao consumidor é de 263 433,52€. O valor médio anual do seguro de vida é de
+279,88€, considerando um titular de 30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 5,5% | Taxa Mista - Fixa a 2 anos (4,70%) (sem produtos contratados, spread
+base)
+
+--- PAGE 24 ---
+^{PSTOCK=paper_0}
+24
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel a
+financiar, com relação financiamento/garantia de 80% e prazo de 30 anos. TAN de 4,700%
+nos primeiros 2 anos (taxa fixa de referência a 2 anos de 2,800% acrescida de spread de
+1,900%) e de 4,822% nos períodos seguintes (a média mensal da Euribor a 6 meses, de
+setembro de 2026 de 2,922%, arredondada à milésima, acrescida de spread de 1,900%).
+24 prestações mensais de capital e juros no valor de 777,95€ e 336 prestações mensais
+de capital e juros no valor de 788,45€. O montante total imputado ao consumidor é de 301
+709,56€. O valor médio anual do seguro de vida é de 300,14€, considerando um titular de
+30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 4,2% | Taxa Mista - Fixa a 3 anos (2,85%) (com produtos contratados, spread
+reduzido)
+Exemplo, com outros produtos facultativamente contratados no banco, para um crédito de
+150 000,00€ para a compra de casa, com hipoteca do imóvel a financiar, com relação
+financiamento/garantia de 80% e prazo de 30 anos. TAN de 2,850% nos primeiros 3 anos
+(taxa fixa de referência a 3 anos de 2,850%) e de 3,722% nos períodos seguintes (a média
+mensal da Euribor a 6 meses, de setembro de 2026 de 2,922%, arredondada à milésima,
+acrescida de spread de 0,800%). 36 prestações mensais de capital e juros no valor de
+620,33€ e 324 prestações mensais de capital e juros no valor de 686,02€. O montante total
+imputado ao consumidor é de 262 094,24€. O valor médio anual do seguro de vida é de
+279,16€, considerando um titular de 30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 5,5% | Taxa Mista - Fixa a 3 anos (4,75%) (sem produtos contratados, spread
+base)
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel a
+financiar, com relação financiamento/garantia de 80% e prazo de 30 anos. TAN de 4,750%
+nos primeiros 3 anos (taxa fixa de referência a 3 anos de 2,850% acrescida de spread de
+1,900%) e de 4,822% nos períodos seguintes (a média mensal da Euribor a 6 meses, de
+setembro de 2026 de 2,922%, arredondada à milésima, acrescida de spread de 1,900%).
+36 prestações mensais de capital e juros no valor de 782,47€ e 324 prestações mensais
+de capital e juros no valor de 788,50€. O montante total imputado ao consumidor é de 301
+765,77€. O valor médio anual do seguro de vida é de 300,16€, considerando um titular de
+30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 4,2% | Taxa Mista - Fixa a 4 anos (2,90%) (com produtos contratados, spread
+reduzido)
+Exemplo, com outros produtos facultativamente contratados no banco, para um crédito de
+150 000,00€ para a compra de casa, com hipoteca do imóvel a financiar, com relação
+financiamento/garantia de 80% e prazo de 30 anos. TAN de 2,900% nos primeiros 4 anos
+(taxa fixa de referência a 4 anos de 2,900%) e de 3,722% nos períodos seguintes (a média
+mensal da Euribor a 6 meses, de setembro de 2026 de 2,922%, arredondada à milésima,
+acrescida de spread de 0,800%). 48 prestações mensais de capital e juros no valor de
+624,34€ e 312 prestações mensais de capital e juros no valor de 684,39€. O montante total
+imputado ao consumidor é de 260 970,54€. O valor médio anual do seguro de vida é de
+278,55€, considerando um titular de 30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 5,5% | Taxa Mista - Fixa a 4 anos (4,80%) (sem produtos contratados, spread
+base)
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel a
+financiar, com relação financiamento/garantia de 80% e prazo de 30 anos. TAN de 4,800%
+nos primeiros 4 anos (taxa fixa de referência a 4 anos de 2,900% acrescida de spread de
+
+--- PAGE 25 ---
+^{PSTOCK=paper_0}
+25
+1,900%) e de 4,822% nos períodos seguintes (a média mensal da Euribor a 6 meses, de
+setembro de 2026 de 2,922%, arredondada à milésima, acrescida de spread de 1,900%).
+48 prestações mensais de capital e juros no valor de 786,99€ e 312 prestações mensais
+de capital e juros no valor de 788,79€. O montante total imputado ao consumidor é de 302
+003,71€. O valor médio anual do seguro de vida é de 300,27€, considerando um titular de
+30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 5,1% | Taxa Fixa a 30 anos
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel
+a financiar, com relação financiamento/garantia de 80% e prazo de 30 anos, Taxa Fixa de
+4,400%. 360 prestações mensais de capital e juros no valor de 751,14€. O montante total
+imputado ao consumidor é de 288 322,04€. O valor médio anual do seguro de vida é de
+293,19€, considerando um titular de 30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 5,1% | Taxa Fixa a 20 anos
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel
+a financiar, com relação financiamento/garantia de 80% e prazo de 20 anos, Taxa Fixa de
+4,400%. 240 prestações mensais de capital e juros no valor de 940,89€. O montante total
+imputado ao consumidor é de 235 983,83€. O valor médio anual do seguro de vida é de
+168,24€, considerando um titular de 30 anos, e de 231,12€ para o seguro multirriscos.
+TAEG 5,2% | Taxa Fixa a 10 anos
+Exemplo para um crédito de 150 000,00€ para a compra de casa, com hipoteca do imóvel
+a financiar, com relação financiamento/garantia de 80% e prazo de 10 anos, Taxa Fixa de
+4,400%. 120 prestações mensais de capital e juros no valor de 1 547,35€. O montante total
+imputado ao consumidor é de 191 256,74€. O valor médio anual do seguro de vida é de
+108,15€, considerando um titular de 30 anos, e de 231,12€ para o seguro multirriscos.
+As TAEG e MTIC apresentados incluem as Comissões de Formalização (725,00€), Dossier
+(280,00€), Avaliação (230,00€) e respetivos impostos, os custos da cópia certificada do
+contrato (35,00€), do Depósito de Documento Particular Autenticado (20,00€), do registo
+de hipoteca (225,00€), do Imposto do Selo sobre a verba (900,00€) e os prémios de Seguro
+de Vida e de Seguro Multirriscos, para um titular de 30 anos.
+Indexante calculado tendo por base a média aritmética simples das cotações diárias da
+Euribor a 6 meses, com referência a um ano de 360 dias, do mês anterior ao período da
+contagem de juros, arredondado à milésima.
+TAEG calculada de acordo com o Anexo 2 do Decreto-Lei nº 74-A/2017 de 23 de junho.
+Base de cálculo dos juros 30/360. O eventual valor negativo da taxa de juro (em função
+da evolução do respetivo indexante) em cada período relevante será deduzido ao capital
+em dívida na próxima prestação.
+O spread a aplicar irá depender das caraterísticas do empréstimo e dos Clientes.
+1 Spread contratado/reduzido: Poderá beneficiar deste spread desde que cumpra as
+condições previstas no ponto 13, na secção “Vendas associadas obrigatórias”.
+2 Para mais informações consulte santander.pt/cliente-select.
+3 Spread base: O spread que será aplicável caso não reúna as condições para beneficiar
+da redução do spread (cfr. ponto 13).
+
+--- PAGE 26 ---
+^{PSTOCK=paper_0}
+26
+8.
+Custos incluídos no cálculo da TAEG
+Comissões devidas
+As comissões devidas são, nomeadamente, os seguintes: comissão de avaliação1 e
+comissão de formalização2.
+1 Comissões devidas independentemente da aprovação do crédito.
+2 Comissão cobrada no momento da contratação do crédito.
+Os valores das comissões aplicáveis são os previstos no Preçário em vigor a cada
+momento, o qual se encontra devidamente publicitado em todos os balcões do Banco e
+em santander.pt/precario, nos termos do Aviso do Banco de Portugal n.º 8/2009.
+Seguros
+Incluem-se ainda nos custos associados à contratação de um Crédito à Habitação o valor
+do prémio de Seguro de Vida3 e do prémio de Seguro Multirriscos4.
+3 O tarifário a aplicar varia de acordo com o capital seguro (valor de financiamento) e a idade
+dos Clientes.
+4 O tarifário a aplicar varia de acordo com o ano de construção do imóvel e o valor de capital
+seguro (valor de reconstrução do imóvel).
+Encargos legais
+Os custos legais associados à contratação de um Crédito Habitação são, nomeadamente,
+os seguintes: Imposto do Selo sobre a Utilização do Crédito (0,5% do valor do
+financiamento para prazos entre 1 e 5 anos, e 0,6% do valor do financiamento para prazos
+iguais ou superiores a 5 anos), Escritura ou Documento Particular e Despesas de Registos.
+O valor destes encargos varia em função de alguns parâmetros, como o montante do
+empréstimo ou o valor de aquisição do imóvel. Os respetivos valores estão incluídos nos
+custos apresentados na Simulação de Crédito Habitação, consoante o caso aplicável.
+9.
+Custos não incluídos no cálculo da TAEG
+Existem encargos legais que não estão incluídos no cálculo da TAEG pelo facto de serem
+cobrados independentemente da concessão do crédito, como o Imposto Municipal sobre
+as Transmissões (IMT) e o Imposto do Selo sobre a Compra (0,8% do valor de aquisição
+do imóvel).
+No seguimento da autorização estabelecida na Lei n.º 30-A/2024, de 20 de junho, a primeira
+aquisição de habitação própria e permanente por jovens com idade igual ou inferior a 35
+ano e não dependentes encontra-se isenta de imposto sobre as transmissões onerosas de
+imóveis e de imposto do selo, quando aplicável.
+Terá de pagar emolumentos pelo registo da compra no valor de: 225,00€ (pressuposto de
+registo online) no momento da formalização do empréstimo, sem prejuízo da informação
+abaixo.
+Nos termos do disposto no Decreto-Lei 48-D/2024, de 31 de julho, está isento de
+emolumento o registo da primeira aquisição de habitação própria e permanente, cujo valor
+não exceda o valor máximo do 4.º escalão do IMT (atualmente, 324.058 euros), a favor
+de jovens com idade igual ou inferior a 35 anos à data da transmissão, e que, no ano
+da transmissão, não sejam considerados dependentes para efeitos do Código do Imposto
+sobre o Rendimento das Pessoas Singulares (IRS).
+
+--- PAGE 27 ---
+^{PSTOCK=paper_0}
+27
+10.
+Reembolso do empréstimo
+
+Prazo Mínimo: de 1 a 5 anos, consoante o produto.
+
+Prazo Máximo: dependendo do produto e da idade dos titulares no início do
+empréstimo, poderá variar entre:
+
+Até 40 anos de duração, para titulares com idade inferior ou igual a 35 anos.
+
+Até 35 anos de duração, para titulares com idade superior a 35 anos.
+No final do contrato, nenhum dos Clientes poderá ter mais de 75 anos (Idade + Prazo ≤
+75 anos).
+
+Prestações constantes de capital e juros.
+
+Periodicidade das prestações: mensal.
+
+O número de prestações depende do prazo escolhido.
+11.
+Reembolso antecipado
+A quantia em dívida poderá ser total ou parcialmente reembolsada, cobrando o Banco, na
+data de reembolso, a comissão de 0,5% sobre o capital reembolsado, caso o reembolso
+tenha lugar no período de taxa variável, ou de 2% caso o reembolso tenha lugar no período
+de taxa fixa.
+De acordo com o disposto no artigo 23.º do Decreto-Lei n.º 74-A/2017, os casos de
+reembolso por motivos de morte, desemprego ou deslocação profissional estão isentos
+desta comissão.
+Os empréstimos em Regime de Crédito Habitação aplicável a Pessoas com Deficiência
+estão também isentos.
+Os reembolsos parciais devem coincidir obrigatoriamente com a data de vencimento das
+prestações e ser precedidos de pré-aviso de sete dias úteis ao Banco. Os reembolsos
+totais podem ser feitos em qualquer altura mediante pré-aviso de dez dias úteis ao Banco.
+12.
+Avaliação do imóvel
+A avaliação do imóvel a hipotecar é obrigatória, uma vez que a concessão do crédito e o
+seu montante máximo também dependem deste valor.
+As avaliações são efetuadas pelo Banco, através de peritos certificados por uma entidade
+oficial e indicados pelo Banco, os quais determinam, de forma rigorosa, o valor do imóvel
+e o custo estimado da sua reconstrução.
+Por cada avaliação realizada (salvo se a reavaliação for da iniciativa do Banco e decorrer
+do cumprimento de normais legais e regulamentares), será cobrada ao Cliente a comissão
+de avaliação, independentemente da aprovação do crédito, cujo valor se encontra previsto
+no Preçário em vigor a cada momento.
+13.
+Outras condições
+O Banco exige que contrate e mantenha uma conta de depósitos à ordem, podendo o
+Cliente optar por domiciliar a conta junto do Banco ou de outra instituição de crédito.
+O Banco exige ainda que contrate e mantenha um Seguro de Vida e um Seguro Multirriscos
+associados ao Crédito Habitação, os quais podem ser contratados junto de um segurador
+da preferência do Cliente, desde que salvaguardem um nível de garantia equivalente ao
+dos seguros propostos pelo Banco.
+Vendas associadas facultativas
+
+--- PAGE 28 ---
+^{PSTOCK=paper_0}
+28
+O Cliente poderá beneficiar de um spread contratado (spread reduzido), caso se verifique,
+a o todo momento, que mantém os seguros obrigatórios e cumpre cumulativamente as
+condições seguintes:
+a) Ter domiciliado o seu ordenado em conta aberta junto do Banco, da qual seja primeiro
+titular;
+b) Os pagamentos decorrentes do contrato de crédito estarem domiciliados numa conta
+aberta junto do Banco, da qual seja primeiro titular;
+c) Verificação do cumprimento de duas das seguintes condições:
+(i) Ser titular de um cartão de crédito ativo junto do Banco;
+(ii) Ser titular junto do Banco de uma conta de depósitos à ordem “Conta Pacote”;
+(iii) Contratar um seguro de proteção comercializado pelo Banco distinto dos seguros
+obrigatórios associados ao empréstimo, de entre os seguros que, a cada momento,
+sejam elegíveis para este efeito.
+14.
+Análise de solvabilidade
+O Banco efetua uma análise de solvabilidade do Cliente procurando avaliar a sua
+capacidade para cumprir as obrigações decorrentes do contrato de crédito. Para tal,
+solicita ao Cliente a prestação de informações consideradas necessárias para essa análise,
+bem como a entrega de documentos que comprovem a veracidade e atualidade dessas
+informações (por exemplo, extratos bancários).
+A não prestação das informações ou a não entrega dos documentos solicitados, no prazo
+indicado, bem como a prestação de informações falsas ou desatualizadas tem como
+consequência a não concessão do crédito.
+15.
+Incumprimento
+O atraso ou a falta de pagamento das prestações mensais poderá ter consequências para
+o Cliente.
+Se vier a ter dificuldades em pagar as prestações, deverá contactar o Banco imediatamente,
+a fim de serem estudadas as soluções possíveis.
+Consequências da falta de pagamento:
+
+Pagamento de juros de mora, calculados à taxa de juros remuneratória em vigor à data
+da constituição da mora, acrescida da sobretaxa máxima legalmente permitida, que,
+atualmente, é de 3% ao ano;
+
+Perda de benefício do prazo ou resolução do contrato de crédito;
+
+Comunicação da situação de incumprimento à Central de Responsabilidades de
+Crédito do Banco de Portugal; e
+
+Execução e venda judicial do imóvel dado em garantia.
+Poderá obter mais informações em qualquer Balcão do Banco ou em www.santander.pt.
+16.
+Benefícios fiscais
+Possibilidade de dedução para efeitos de IRS de prémios de seguros de vida no caso de
+portadores de deficiência prevista no respetivo Código ou de contribuintes cuja profissão
+é de desgaste rápido.
+
+--- PAGE 29 ---
+^{PSTOCK=paper_0}
+29
+Redução de 50% nos Emolumentos Registrais de Aquisição, se o Cliente for titular de uma
+Conta de Poupança Habitação.
+Isenção de pagamento do Imposto do Selo sobre os juros para empréstimos concedidos
+para Aquisição, Obras ou Construção de Habitação própria.
+17.
+Período de reflexão
+O Banco permanece vinculado à proposta contratual apresentada ao Cliente durante um
+prazo mínimo de 30 dias. Os Clientes não podem aceitar a proposta contratual durante os
+primeiros 7 dias a partir do dia em que recebem a referida proposta, de forma a observar
+um período mínimo de reflexão antes da celebração do contrato de crédito.
+O período máximo de reflexão é de 90 dias.
+18.
+Adesão ao Código de Conduta
+Seguindo uma política de apoio ao Cliente, transparência e rigor na informação prestada,
+o Banco aderiu ao Código Europeu de Conduta Voluntário do Crédito Habitação.
+O Código de Conduta Voluntário contém toda a informação sobre os diferentes produtos de
+Crédito Habitação e encontra-se disponível nos balcões do Banco e em www.santander.pt.
+
+--- PAGE 30 ---
+^{PSTOCK=paper_0}
+30
+Informação relativa ao direito ao esquecimento na negociação
+e contratação de crédito à habitação / crédito pessoal
+Nos termos da Lei n.º 75/2021, de 18 de novembro, as pessoas que tenha ultrapassado ou mitigado
+situações de doença grave ou deficiência beneficiam do chamado direito ao esquecimento na
+contratação de crédito à habitação e de crédito aos consumidores (crédito pessoal ou crédito automóvel).
+Isto significa que o Santander não pode solicitar, recolher, nem tratar a informação de saúde relacionada
+com essas situações, desde que tenham decorrido, de forma ininterrupta, os seguintes prazos:
+1) Se a doença ou deficiência em causa constar da Grelha de Referência anexa ao Decreto-Lei n.º
+79/2026, de 17 de março, os prazos a considerar são os indicados nessa grelha;
+2) Se não estiver incluída na referida Grelha, aplicam-se os seguintes prazos:
+i.
+10 anos desde a conclusão do tratamento (ou 5 anos, se a doença ou deficiência ocorreu
+antes dos 21 anos de idade), se a doença grave ou a deficiência tiver sido superada;
+ii.
+2 anos de tratamento continuado e eficaz, se a doença grave ou a deficiência tiver sido
+mitigada.
+Quando se verifiquem estas condições e tiverem decorrido o prazo aplicável:
+
+se o Santander tiver conhecimento dessas informações de saúde, não poderá utilizar essa
+informação na análise de risco de crédito;
+
+Caso contrate um seguro associado ao crédito, e a seguradora lhe fizer quaisquer perguntas sobre
+a situação de doença grave ou deficiência superadas ou mitigadas, pode responder negativamente,
+nomeadamente na declaração de saúde ou no questionário médico.
+
