@@ -2640,22 +2640,22 @@
             // --- MODELO 2: IKEA SKANSNÄS (Castanho Faia + Assento Corda de Papel Natural: 48 x 51 x 78 cm) ---
             const sLegGeoF = new THREE.CylinderGeometry(0.016, 0.013, 0.43, 12);
             [[-0.20, 0.19], [0.20, 0.19]].forEach(([lx, lz]) => {
-                const fl = new THREE.Mesh(sLegGeoF, matSkansnasBeech);
+                const fl = new THREE.Mesh(sLegGeoF, matAshWood);
                 fl.position.set(lx, 0.215, lz);
                 addChairPart(skansnasSub, fl);
             });
             const sLegGeoB = new THREE.CylinderGeometry(0.016, 0.013, 0.78, 12);
             [[-0.19, -0.20], [0.19, -0.20]].forEach(([lx, lz]) => {
-                const bl = new THREE.Mesh(sLegGeoB, matSkansnasBeech);
+                const bl = new THREE.Mesh(sLegGeoB, matAshWood);
                 bl.position.set(lx, 0.39, lz);
                 bl.rotation.x = -0.04;
                 addChairPart(skansnasSub, bl);
             });
             // Aro estrutural do assento em faia castanha
-            addChairPart(skansnasSub, createBox(-0.22, 0.40, -0.20, 0.22, 0.435, -0.16, matSkansnasBeech));
-            addChairPart(skansnasSub, createBox(-0.22, 0.40, 0.17, 0.22, 0.435, 0.21, matSkansnasBeech));
-            addChairPart(skansnasSub, createBox(-0.22, 0.40, -0.18, -0.18, 0.435, 0.19, matSkansnasBeech));
-            addChairPart(skansnasSub, createBox(0.18, 0.40, -0.18, 0.22, 0.435, 0.19, matSkansnasBeech));
+            addChairPart(skansnasSub, createBox(-0.22, 0.40, -0.20, 0.22, 0.435, -0.16, matAshWood));
+            addChairPart(skansnasSub, createBox(-0.22, 0.40, 0.17, 0.22, 0.435, 0.21, matAshWood));
+            addChairPart(skansnasSub, createBox(-0.22, 0.40, -0.18, -0.18, 0.435, 0.19, matAshWood));
+            addChairPart(skansnasSub, createBox(0.18, 0.40, -0.18, 0.22, 0.435, 0.19, matAshWood));
             // Assento entrelaçado em corda de papel natural (44 x 40 cm, topo a 45 cm)
             addChairPart(skansnasSub, createBox(-0.20, 0.415, -0.18, 0.20, 0.45, 0.19, matSkansnasCord));
             // Encosto curvo característico SKANSNÄS em faia maciça (Y=0.65 a 0.78 m)
@@ -2672,7 +2672,7 @@
                 bevelThickness: 0.005
             });
             skansBackGeo.rotateX(-Math.PI / 2);
-            const skansBack = new THREE.Mesh(skansBackGeo, matSkansnasBeech);
+            const skansBack = new THREE.Mesh(skansBackGeo, matAshWood);
             skansBack.position.set(0, 0.65, -0.02);
             addChairPart(skansnasSub, skansBack);
 
@@ -3527,19 +3527,25 @@
             petraTop.position.set(0, 0.37, 0); // Topo final a 38 cm
             addPetraPart(petraTop);
 
-            // 3 pés escultóricos orgânicos em magnésia efeito pedra (Y=0.00 a 0.34 m)
-            const petraLegPositions = [
-                { x: -0.06, z: -0.25, rx: 0.11, rz: 0.13 },
-                { x:  0.10, z:  0.05, rx: 0.12, rz: 0.11 },
-                { x: -0.05, z:  0.27, rx: 0.10, rz: 0.12 }
-            ];
-            petraLegPositions.forEach(lp => {
-                const legGeo = new THREE.CylinderGeometry(0.9, 1.0, 0.34, 24);
-                legGeo.scale(lp.rx, 1.0, lp.rz);
-                const legMesh = new THREE.Mesh(legGeo, matPetraStone);
-                legMesh.position.set(lp.x, 0.17, lp.z);
-                addPetraPart(legMesh);
-            });
+            // Base monolítica escultórica contínua em magnésia efeito mármore (funde-se organicamente com o tampo)
+            const petraSlices = 12;
+            const petraBaseH = 0.345;
+            const sliceH = petraBaseH / petraSlices;
+            for (let s = 0; s < petraSlices; s++) {
+                const t = s / (petraSlices - 1);
+                // Perfil orgânico curvo contínuo: base larga, ligeira cintura escultórica a meia altura e alargamento suave até ao tampo
+                const profileScale = 0.68 - 0.14 * Math.sin(t * Math.PI) + 0.18 * Math.pow(t, 2);
+                const sliceGeo = new THREE.ExtrudeGeometry(petraShape, {
+                    depth: sliceH + 0.004,
+                    bevelEnabled: false,
+                    steps: 1
+                });
+                sliceGeo.rotateX(Math.PI / 2);
+                const sliceMesh = new THREE.Mesh(sliceGeo, matPetraStone);
+                sliceMesh.scale.set(profileScale, 1.0, profileScale * 0.94);
+                sliceMesh.position.set(0, (s + 1) * sliceH, 0);
+                addPetraPart(sliceMesh);
+            }
 
             // Apontamento decorativo sobre a Mesa Petra (livro de arte e vela cerâmica)
             addPetraPart(createBox(-0.08, 0.38, -0.14, 0.10, 0.405, 0.08, matSanitary));
