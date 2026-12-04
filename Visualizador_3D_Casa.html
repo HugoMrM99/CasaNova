@@ -7,6 +7,7 @@
     <!-- Three.js e OrbitControls via CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1035,8 +1036,7 @@
 
                 <div>
                     <div class="section-title">Sofá Keen com Chaise Longue (<span id="sofa-width-label">3,00 m</span>)</div>
-                    <div class="btn-group" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;">
-                        <button class="btn" id="btn-sofa-260" onclick="setSofaWidth(2.60)">2,60 m</button>
+                    <div class="btn-group" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;">
                         <button class="btn" id="btn-sofa-280" onclick="setSofaWidth(2.80)">2,80 m</button>
                         <button class="btn active" id="btn-sofa-300" onclick="setSofaWidth(3.00)">3,00 m</button>
                         <button class="btn" id="btn-sofa-320" onclick="setSofaWidth(3.20)">3,20 m</button>
@@ -4670,7 +4670,7 @@
             buildSofaKeen(width);
             const lbl = document.getElementById('sofa-width-label');
             if (lbl) lbl.textContent = width.toFixed(2).replace('.', ',') + ' m';
-            [2.60, 2.80, 3.00, 3.20].forEach(w => {
+            [2.80, 3.00, 3.20].forEach(w => {
                 const id = 'btn-sofa-' + Math.round(w * 100);
                 const btn = document.getElementById(id);
                 if (btn) btn.classList.toggle('active', Math.abs(w - width) < 0.01);
@@ -5494,7 +5494,23 @@
 
             const imgTopUrl = c2d.toDataURL('image/png');
 
-            // Restaurar iluminação original da cena 3D
+            // --------------------------------------------------------
+            // IMAGENS 2 & 3: VISTAS EYE-LEVEL (1,65 m) EXATAS DA CONFIGURAÇÃO ATUAL + OPÇÃO SIMULAÇÃO IA
+            // --------------------------------------------------------
+            const perspCam = new THREE.PerspectiveCamera(56, W / H, 0.1, 60);
+            perspCam.position.set(5.45, 1.65, 7.95);
+            perspCam.lookAt(2.05, 1.02, 11.45);
+            perspCam.updateMatrixWorld();
+            offRenderer.render(scene, perspCam);
+            const imgEntrance3DUrl = offRenderer.domElement.toDataURL('image/jpeg', 0.92);
+
+            perspCam.position.set(4.32, 1.65, 14.08);
+            perspCam.lookAt(1.75, 1.02, 10.45);
+            perspCam.updateMatrixWorld();
+            offRenderer.render(scene, perspCam);
+            const imgCorner3DUrl = offRenderer.domElement.toDataURL('image/jpeg', 0.92);
+
+            // Restaurar iluminação original da cena 3D (após renderizar as 3 vistas)
             ambientLight.intensity = prevAmb;
             sunLight.intensity = prevSun;
             sunLight.position.copy(prevSunPos);
@@ -5505,10 +5521,6 @@
             envRT.dispose();
             offRenderer.dispose();
 
-            // --------------------------------------------------------
-            // IMAGENS 2 & 3: RENDERS FOTORREALISTAS DE DESIGN DE INTERIORES (MODO NOTURNO)
-            // Seleciona automaticamente a variante A ou B consoante a configuração escolhida
-            // --------------------------------------------------------
             let scoreB = 0;
             if (currentFloorLamp === 'hektar') scoreB++;
             if (currentSideboardMirror === 'grid') scoreB++;
@@ -5516,47 +5528,281 @@
             if (currentBookcaseCols === 1) scoreB++;
             const useVariantB = (scoreB >= 2);
 
-            const imgEntranceUrl = useVariantB ? 'renders/render_entrada_b.jpg' : 'renders/render_entrada_a.jpg';
-            const imgCornerUrl   = useVariantB ? 'renders/render_canto_b.jpg'   : 'renders/render_canto_a.jpg';
+            const imgEntranceAiUrl = useVariantB ? 'renders/render_entrada_b.jpg' : 'renders/render_entrada_a.jpg';
+            const imgCornerAiUrl   = useVariantB ? 'renders/render_canto_b.jpg'   : 'renders/render_canto_a.jpg';
 
-            const cfgSummary = `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m • Mesa ${tableLenCm} cm • ${currentBookcaseCols} ${currentBookcaseCols === 1 ? 'Coluna' : 'Colunas'} • ${currentFloorLamp === 'arstid' ? 'ÅRSTID' : 'HEKTAR'} • ${currentSideboardMirror === 'round' ? 'Espelho Artístico' : 'Espelho 4×3'} • ${currentChairModel === 'aura' ? 'Aura' : 'SKANSNÄS'}`;
-            if (statusEl) statusEl.textContent = `Modo Luz Noturna ativo • Configuração: ${cfgSummary}`;
+            const cfgSummary = `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m • Mesa ${tableLenCm} cm • ${currentBookcaseCols} ${currentBookcaseCols === 1 ? 'Coluna' : 'Colunas'} • ${currentFloorLamp === 'arstid' ? 'ÅRSTID' : 'HEKTAR'} • ${currentChairModel === 'aura' ? 'Aura' : 'SKANSNÄS'}`;
+            if (statusEl) statusEl.textContent = `Configuração exata renderizada: ${cfgSummary}`;
 
             const renders = [
                 {
-                    title: '1. Vista de Topo (Luz Noturna + Cotas H & V)',
-                    desc: 'Planta com iluminação noturna de contraste e todas as medidas horizontais e verticais atualizadas.',
+                    title: '1. Vista de Topo (Planta Realista + Cotas H & V)',
+                    desc: 'Planta com iluminação equilibrada, sombras de contacto e medidas horizontais e verticais sem sobreposição.',
                     url: imgTopUrl,
-                    file: 'Sala_Topo_Distancias_Noturno.png'
+                    aiUrl: null,
+                    file: 'Sala_Topo_Distancias.png'
                 },
                 {
-                    title: '2. Render Fotorrealista (1,65 m) — Entrada',
-                    desc: `Simulação profissional de design de interiores em luz noturna (${useVariantB ? 'Variante HEKTAR / 4×3 / SKANSNÄS' : 'Variante ÅRSTID / Espelho Latão / Aura'}).`,
-                    url: imgEntranceUrl,
-                    file: useVariantB ? 'Sala_Render_Entrada_B.jpg' : 'Sala_Render_Entrada_A.jpg'
+                    title: '2. Vista Eye-Level (1,65 m) — Entrada',
+                    desc: 'Perspetiva exata da configuração selecionada ao entrar na sala (podes alternar com a Simulação IA).',
+                    url: imgEntrance3DUrl,
+                    aiUrl: imgEntranceAiUrl,
+                    file: 'Sala_Entrada_Exata.jpg'
                 },
                 {
-                    title: '3. Render Fotorrealista (1,65 m) — Canto Inferior Direito',
-                    desc: 'Simulação profissional a partir do canto Sudeste em luz noturna com os artigos reais da sala.',
-                    url: imgCornerUrl,
-                    file: useVariantB ? 'Sala_Render_Canto_Sudeste_B.jpg' : 'Sala_Render_Canto_Sudeste_A.jpg'
+                    title: '3. Vista Eye-Level (1,65 m) — Canto Inferior Direito',
+                    desc: 'Perspetiva exata a partir do canto Sudeste da sala (podes alternar com a Simulação IA).',
+                    url: imgCorner3DUrl,
+                    aiUrl: imgCornerAiUrl,
+                    file: 'Sala_Canto_Sudeste_Exato.jpg'
                 }
             ];
 
             grid.innerHTML = '';
-            renders.forEach(r => {
+            renders.forEach((r, idx) => {
                 const card = document.createElement('div');
                 card.className = 'render-card';
+                const toggleBtnHtml = r.aiUrl
+                    ? `<button class="btn" onclick="toggleCardAiMode(${idx}, '${r.url}', '${r.aiUrl}', this)" style="margin-top: 4px;">✨ Ver Simulação IA</button>`
+                    : '';
                 card.innerHTML = `
-                    <img src="${r.url}" alt="${r.title}">
+                    <img id="render-img-${idx}" src="${r.url}" alt="${r.title}">
                     <div class="render-card-body">
                         <div class="render-card-title">${r.title}</div>
                         <div class="render-card-desc">${r.desc}</div>
-                        <a class="btn active" href="${r.url}" download="${r.file}" style="text-decoration: none; margin-top: 4px;">📥 Descarregar PNG</a>
+                        <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                            <a id="render-dl-${idx}" class="btn active" href="${r.url}" download="${r.file}" style="text-decoration: none; margin-top: 4px; flex: 1;">📥 Descarregar</a>
+                            ${toggleBtnHtml}
+                        </div>
                     </div>
                 `;
                 grid.appendChild(card);
             });
+        }
+
+        function toggleCardAiMode(idx, exactUrl, aiUrl, btn) {
+            const img = document.getElementById(`render-img-${idx}`);
+            const dl = document.getElementById(`render-dl-${idx}`);
+            if (!img) return;
+            const showingAi = (img.dataset.mode === 'ai');
+            if (showingAi) {
+                img.src = exactUrl;
+                img.dataset.mode = 'exact';
+                if (dl) dl.href = exactUrl;
+                btn.textContent = '✨ Ver Simulação IA';
+            } else {
+                img.src = aiUrl;
+                img.dataset.mode = 'ai';
+                if (dl) dl.href = aiUrl;
+                btn.textContent = '📐 Ver Modelo Exato';
+            }
+        }
+
+        function snapTableAndChairsImmediate() {
+            tableExtensionProgress = targetTableExtension;
+            if (tableWest220Group) tableWest220Group.position.x = -0.30 * tableExtensionProgress;
+            if (tableEast220Group) tableEast220Group.position.x = 0.30 * tableExtensionProgress;
+            if (tableWest180Group) tableWest180Group.position.x = -0.30 * tableExtensionProgress;
+            if (tableEast180Group) tableEast180Group.position.x = 0.30 * tableExtensionProgress;
+            if (tableCenterLeafGroup) {
+                tableCenterLeafGroup.scale.x = Math.max(0.001, tableExtensionProgress);
+                tableCenterLeafGroup.visible = (tableExtensionProgress > 0.01);
+            }
+            const tP = tableExtensionProgress;
+            for (let i = 0; i < animatedChairs.length; i++) {
+                const c = animatedChairs[i];
+                if (!c.userData.posRetracted || !c.userData.posExtended) continue;
+                const isPulled = c.userData.isPulled;
+                const rPos = isPulled ? c.userData.posRetracted.pulled : c.userData.posRetracted.tucked;
+                const ePos = isPulled ? c.userData.posExtended.pulled : c.userData.posExtended.tucked;
+                c.position.x = THREE.MathUtils.lerp(rPos.x, ePos.x, tP);
+                c.position.z = THREE.MathUtils.lerp(rPos.z, ePos.z, tP);
+                c.rotation.y = THREE.MathUtils.lerp(c.userData.posRetracted.rotY, c.userData.posExtended.rotY, tP);
+            }
+        }
+
+        async function generateAll96CombinationsZip() {
+            if (typeof JSZip === 'undefined') {
+                alert('A biblioteca JSZip ainda está a carregar ou indisponível.');
+                return;
+            }
+            const btn = document.getElementById('btn-batch-96');
+            const statusEl = document.getElementById('render-status-text');
+            if (btn) btn.disabled = true;
+
+            // Guardar seleções atuais do utilizador para restaurar no fim
+            const origTableModel = currentTableModel;
+            const origTableExt = isTableExtended;
+            const origCols = currentBookcaseCols;
+            const origSofaW = currentSofaWidth;
+            const origChair = currentChairModel;
+            const origLamp = currentFloorLamp;
+
+            const tableConfigs = [
+                { model: 180, ext: false, tag: 'Mesa180' },
+                { model: 180, ext: true,  tag: 'Mesa240' },
+                { model: 220, ext: false, tag: 'Mesa220' },
+                { model: 220, ext: true,  tag: 'Mesa280' }
+            ];
+            const colOptions = [1, 2];
+            const sofaOptions = [2.80, 3.00, 3.20];
+            const chairOptions = ['aura', 'skansnas'];
+            const lampOptions = ['arstid', 'hektar'];
+
+            const W = 1280, H = 800;
+            const offRenderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+            offRenderer.setSize(W, H);
+            offRenderer.shadowMap.enabled = true;
+            offRenderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            offRenderer.toneMapping = THREE.ACESFilmicToneMapping;
+            offRenderer.toneMappingExposure = 0.96;
+            offRenderer.outputEncoding = THREE.sRGBEncoding;
+
+            const prevEnv = scene.environment;
+            const prevBg = scene.background.clone();
+            const prevAmb = ambientLight.intensity;
+            const prevSun = sunLight.intensity;
+            const prevSunPos = sunLight.position.clone();
+            const prevFill = fillLight.intensity;
+            const prevNight = nightSpotsGroup.children.map(l => l.intensity);
+
+            ambientLight.intensity = 0.34;
+            sunLight.intensity = 1.05;
+            sunLight.position.set(-3.5, 6.5, 16.5);
+            fillLight.intensity = 0.28;
+            nightSpotsGroup.children.forEach(l => l.intensity = 0.85);
+            const envRT = createInteriorEnvTexture(offRenderer);
+            scene.environment = envRT.texture;
+            scene.background = new THREE.Color(0x0D121D);
+
+            const aspect = W / H;
+            const viewH = 8.9, viewW = viewH * aspect;
+            const cxTop = 2.45, czTop = 10.85;
+            const orthoCam = new THREE.OrthographicCamera(-viewW / 2, viewW / 2, viewH / 2, -viewH / 2, 0.1, 30);
+            orthoCam.position.set(cxTop, 12.0, czTop);
+            orthoCam.up.set(0, 0, -1);
+            orthoCam.lookAt(cxTop, 0, czTop);
+            orthoCam.updateMatrixWorld();
+
+            const camEnt = new THREE.PerspectiveCamera(56, W / H, 0.1, 60);
+            camEnt.position.set(5.45, 1.65, 7.95);
+            camEnt.lookAt(2.05, 1.02, 11.45);
+            camEnt.updateMatrixWorld();
+
+            const camCor = new THREE.PerspectiveCamera(56, W / H, 0.1, 60);
+            camCor.position.set(4.32, 1.65, 14.08);
+            camCor.lookAt(1.75, 1.02, 10.45);
+            camCor.updateMatrixWorld();
+
+            const c2d = document.createElement('canvas');
+            c2d.width = W; c2d.height = H;
+            const ctx = c2d.getContext('2d');
+            function w2px(wx, wz) {
+                return [((wx - cxTop) / viewW + 0.5) * W, ((wz - czTop) / viewH + 0.5) * H];
+            }
+
+            const zip = new JSZip();
+            let count = 0;
+            const total = 96;
+
+            function dataUrlToBlobBase64(dataUrl) {
+                return dataUrl.split(',')[1];
+            }
+
+            for (const tc of tableConfigs) {
+                setTableModel(tc.model);
+                setTableExtension(tc.ext);
+                snapTableAndChairsImmediate();
+
+                for (const cols of colOptions) {
+                    setTvBookcaseColumns(cols);
+
+                    for (const sw of sofaOptions) {
+                        setSofaWidth(sw);
+
+                        for (const ch of chairOptions) {
+                            setChairModel(ch);
+
+                            for (const lp of lampOptions) {
+                                setFloorLampModel(lp);
+                                count++;
+                                const folderName = `${tc.tag}_Est${cols}_Sofa${Math.round(sw*100)}_${ch}_${lp}`;
+                                if (statusEl) statusEl.textContent = `A renderizar combinação ${count}/${total}: ${folderName}...`;
+
+                                // 1. Topo com cotas
+                                offRenderer.render(scene, orthoCam);
+                                ctx.drawImage(offRenderer.domElement, 0, 0);
+                                const tableHalfLen = (tc.model === 220 ? 1.10 : 0.90) + (tc.ext ? 0.30 : 0.0);
+                                const tableXMin = 2.40 - tableHalfLen;
+                                const tableXMax = 2.40 + tableHalfLen;
+                                const tableLenCm = Math.round(tableHalfLen * 200);
+                                const distIldaraToTableCm = Math.round((tableXMin - 0.45) * 100);
+                                const distTableToEastCm = Math.round((4.70 - tableXMax) * 100);
+                                const sofaHalf = sw / 2;
+                                const sofaZMin = 12.25 - sofaHalf;
+                                const sofaZMax = 12.25 + sofaHalf;
+                                const tvLenM = (cols === 2 ? '4,00 m' : '3,10 m');
+                                const tvZMin = cols === 2 ? 10.25 : 10.70;
+                                const tvZMax = cols === 2 ? 14.25 : 13.80;
+
+                                const [p1x, p1y] = w2px(0.00, 14.80); const [p2x, p2y] = w2px(4.70, 14.80);
+                                drawDimensionLine(ctx, p1x, p1y, p2x, p2y, 'Largura Sala: 4,70 m', '#60A5FA', 0, 14);
+                                const [t1x, t1y] = w2px(0.45, 8.65); const [t2x, t2y] = w2px(tableXMin, 8.65);
+                                drawDimensionLine(ctx, t1x, t1y, t2x, t2y, `${distIldaraToTableCm} cm`, '#FBBF24', 0, -15);
+                                const [t3x, t3y] = w2px(tableXMax, 8.65); const [t4x, t4y] = w2px(4.70, 8.65);
+                                drawDimensionLine(ctx, t3x, t3y, t4x, t4y, `${distTableToEastCm} cm`, '#FBBF24', 0, -15);
+                                const [tm1x, tm1y] = w2px(tableXMin, 7.50); const [tm2x, tm2y] = w2px(tableXMax, 7.50);
+                                drawDimensionLine(ctx, tm1x, tm1y, tm2x, tm2y, `Mesa ${tableLenCm} × 110 cm`, '#F472B6', 0, -12);
+                                const [sf1x, sf1y] = w2px(5.00, sofaZMin); const [sf2x, sf2y] = w2px(5.00, sofaZMax);
+                                drawDimensionLine(ctx, sf1x, sf1y, sf2x, sf2y, `Sofá ${sw.toFixed(2).replace('.', ',')} m`, '#A78BFA', 0, 0, true);
+                                const [tv1x, tv1y] = w2px(-0.28, tvZMin); const [tv2x, tv2y] = w2px(-0.28, tvZMax);
+                                drawDimensionLine(ctx, tv1x, tv1y, tv2x, tv2y, `TV+Est: ${tvLenM}`, '#FBBF24', 0, 0, true);
+
+                                zip.file(`${folderName}/1_Topo_Cotas.jpg`, dataUrlToBlobBase64(c2d.toDataURL('image/jpeg', 0.88)), { base64: true });
+
+                                // 2. Entrada
+                                offRenderer.render(scene, camEnt);
+                                zip.file(`${folderName}/2_Entrada.jpg`, dataUrlToBlobBase64(offRenderer.domElement.toDataURL('image/jpeg', 0.88)), { base64: true });
+
+                                // 3. Canto Sudeste
+                                offRenderer.render(scene, camCor);
+                                zip.file(`${folderName}/3_Canto_Sudeste.jpg`, dataUrlToBlobBase64(offRenderer.domElement.toDataURL('image/jpeg', 0.88)), { base64: true });
+
+                                if (count % 4 === 0) await new Promise(r => setTimeout(r, 0));
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (statusEl) statusEl.textContent = 'A compactar todas as 288 imagens em Nova_Casa_96_Combinacoes.zip...';
+            const content = await zip.generateAsync({ type: 'blob' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(content);
+            a.download = 'Nova_Casa_96_Combinacoes.zip';
+            a.click();
+
+            // Restaurar estado original
+            ambientLight.intensity = prevAmb;
+            sunLight.intensity = prevSun;
+            sunLight.position.copy(prevSunPos);
+            fillLight.intensity = prevFill;
+            nightSpotsGroup.children.forEach((l, idx) => { l.intensity = prevNight[idx]; });
+            scene.environment = prevEnv;
+            scene.background = prevBg;
+            envRT.dispose();
+            offRenderer.dispose();
+
+            setTableModel(origTableModel);
+            setTableExtension(origTableExt);
+            snapTableAndChairsImmediate();
+            setTvBookcaseColumns(origCols);
+            setSofaWidth(origSofaW);
+            setChairModel(origChair);
+            setFloorLampModel(origLamp);
+
+            if (btn) btn.disabled = false;
+            if (statusEl) statusEl.textContent = '✅ Todas as 96 combinações (288 imagens) descarregadas em Nova_Casa_96_Combinacoes.zip!';
         }
 
         animate();
@@ -5572,8 +5818,9 @@
                         A gerar imagens de alta resolução com iluminação PBR, reflexos e as dimensões atuais selecionadas...
                     </p>
                 </div>
-                <div style="display: flex; gap: 8px;">
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
                     <button class="btn" onclick="generateSalaRenders()">🔄 Atualizar Renders</button>
+                    <button class="btn active" id="btn-batch-96" onclick="generateAll96CombinationsZip()">📦 Gerar Todas as 96 Combinações (.ZIP)</button>
                     <button class="btn" onclick="closeRenderStudio()" style="background: rgba(239, 68, 68, 0.2); border-color: rgba(239, 68, 68, 0.5);">✕ Fechar</button>
                 </div>
             </div>
