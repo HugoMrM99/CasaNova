@@ -5281,18 +5281,18 @@
             return envRT;
         }
 
-        function drawDimensionLine(ctx, x1, y1, x2, y2, label, color = '#38BDF8', offsetLabelX = 0, offsetLabelY = -10) {
+        function drawDimensionLine(ctx, x1, y1, x2, y2, label, color = '#38BDF8', offsetLabelX = 0, offsetLabelY = 0, rotateVertical = false) {
             ctx.save();
             ctx.strokeStyle = color;
             ctx.fillStyle = color;
-            ctx.lineWidth = 2;
+            ctx.lineWidth = 1.8;
             ctx.beginPath();
             ctx.moveTo(x1, y1);
             ctx.lineTo(x2, y2);
             ctx.stroke();
 
             const angle = Math.atan2(y2 - y1, x2 - x1);
-            const tick = 6;
+            const tick = 5;
             [[x1, y1], [x2, y2]].forEach(([px, py]) => {
                 ctx.beginPath();
                 ctx.moveTo(px - Math.sin(angle) * tick, py + Math.cos(angle) * tick);
@@ -5302,18 +5302,23 @@
 
             const mx = (x1 + x2) / 2 + offsetLabelX;
             const my = (y1 + y2) / 2 + offsetLabelY;
-            ctx.font = 'bold 13px "Plus Jakarta Sans", sans-serif';
+
+            ctx.translate(mx, my);
+            if (rotateVertical) {
+                ctx.rotate(-Math.PI / 2);
+            }
+            ctx.font = 'bold 12px "Plus Jakarta Sans", sans-serif';
             const metrics = ctx.measureText(label);
-            const padX = 6, padY = 4;
+            const padX = 6, padY = 3;
             ctx.fillStyle = 'rgba(11, 15, 25, 0.90)';
-            ctx.fillRect(mx - metrics.width / 2 - padX, my - 10 - padY / 2, metrics.width + padX * 2, 16 + padY);
+            ctx.fillRect(-metrics.width / 2 - padX, -9 - padY / 2, metrics.width + padX * 2, 16 + padY);
             ctx.strokeStyle = color;
             ctx.lineWidth = 1;
-            ctx.strokeRect(mx - metrics.width / 2 - padX, my - 10 - padY / 2, metrics.width + padX * 2, 16 + padY);
+            ctx.strokeRect(-metrics.width / 2 - padX, -9 - padY / 2, metrics.width + padX * 2, 16 + padY);
             ctx.fillStyle = '#F8FAFC';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
-            ctx.fillText(label, mx, my - 1);
+            ctx.fillText(label, 0, -1);
             ctx.restore();
         }
 
@@ -5322,7 +5327,7 @@
             const statusEl = document.getElementById('render-status-text');
             if (!grid) return;
 
-            if (statusEl) statusEl.textContent = 'A gerar planta cotada em modo noturno e a selecionar renders fotorrealistas...';
+            if (statusEl) statusEl.textContent = 'A gerar planta realista com iluminação equilibrada e cotas sem sobreposição...';
 
             const W = 1440, H = 900;
             const offRenderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -5330,46 +5335,36 @@
             offRenderer.shadowMap.enabled = true;
             offRenderer.shadowMap.type = THREE.PCFSoftShadowMap;
             offRenderer.toneMapping = THREE.ACESFilmicToneMapping;
-            offRenderer.toneMappingExposure = 1.42;
+            offRenderer.toneMappingExposure = 0.96;
             offRenderer.outputEncoding = THREE.sRGBEncoding;
 
-            // Guardar estado atual de iluminação e ativar Modo Noturno (maior contraste e brilho quente dos focos LED)
+            // Guardar estado atual de iluminação e configurar luz arquitetónica equilibrada (alto contraste sem estourar brancos)
             const prevEnv = scene.environment;
             const prevBg = scene.background.clone();
             const prevAmb = ambientLight.intensity;
             const prevSun = sunLight.intensity;
+            const prevSunPos = sunLight.position.clone();
             const prevFill = fillLight.intensity;
             const prevNightIntensities = nightSpotsGroup.children.map(l => l.intensity);
 
-            ambientLight.intensity = 0.55;
-            sunLight.intensity = 0.25;
-            fillLight.intensity = 0.35;
-            nightSpotsGroup.children.forEach(l => l.intensity = 2.6);
+            ambientLight.intensity = 0.34;
+            sunLight.intensity = 1.05;
+            sunLight.position.set(-3.5, 6.5, 16.5); // Luz lateral da varanda Sul a projetar sombras suaves nos móveis
+            fillLight.intensity = 0.28;
+            nightSpotsGroup.children.forEach(l => l.intensity = 0.85);
 
             const envRT = createInteriorEnvTexture(offRenderer);
             scene.environment = envRT.texture;
-            scene.background = new THREE.Color(0x090D16);
-
-            // Luzes quentes adicionais para máximo contraste arquitetónico na planta de topo
-            const renderLightsGroup = new THREE.Group();
-            const topWarm1 = new THREE.PointLight(0xFFE7C2, 1.35, 11.0);
-            topWarm1.position.set(2.4, 2.45, 8.65);
-            renderLightsGroup.add(topWarm1);
-
-            const topWarm2 = new THREE.PointLight(0xFFE7C2, 1.45, 11.0);
-            topWarm2.position.set(2.4, 2.45, 12.25);
-            renderLightsGroup.add(topWarm2);
-
-            scene.add(renderLightsGroup);
+            scene.background = new THREE.Color(0x0D121D);
 
             // --------------------------------------------------------
-            // IMAGEM 1: VISTA DE TOPO (MODO NOTURNO) COM COTAS HORIZONTAIS E VERTICAIS
+            // IMAGEM 1: VISTA DE TOPO REALISTA COM COTAS HORIZONTAIS E VERTICAIS LIMPAS
             // --------------------------------------------------------
             const aspect = W / H;
-            const viewH = 8.6;
+            const viewH = 8.9;
             const viewW = viewH * aspect;
             const orthoCam = new THREE.OrthographicCamera(-viewW / 2, viewW / 2, viewH / 2, -viewH / 2, 0.1, 30);
-            const cxTop = 2.35, czTop = 10.82;
+            const cxTop = 2.45, czTop = 10.85;
             orthoCam.position.set(cxTop, 12.0, czTop);
             orthoCam.up.set(0, 0, -1);
             orthoCam.lookAt(cxTop, 0, czTop);
@@ -5388,6 +5383,32 @@
                 return [px, py];
             }
 
+            // Sombras suaves de contacto arquitetónico (Ambient Occlusion 2D) para destacar o mobiliário como num render de planta
+            function drawContactShadow(x1, z1, x2, z2, blur = 18, alpha = 0.28) {
+                const [px1, py1] = w2px(x1, z1);
+                const [px2, py2] = w2px(x2, z2);
+                ctx.save();
+                ctx.shadowColor = `rgba(10, 8, 6, ${alpha})`;
+                ctx.shadowBlur = blur;
+                ctx.fillStyle = 'rgba(0,0,0,0)';
+                ctx.strokeStyle = `rgba(10, 8, 6, ${alpha * 0.5})`;
+                ctx.lineWidth = 2;
+                ctx.strokeRect(px1, py1, px2 - px1, py2 - py1);
+                ctx.restore();
+            }
+
+            // Gradiente suave de luz natural da portada Sul (como na imagem de referência)
+            const [winX1, winY1] = w2px(0.30, 14.43);
+            const [winX2, winY2] = w2px(4.50, 11.20);
+            const winGrad = ctx.createLinearGradient(0, winY1, 0, winY2);
+            winGrad.addColorStop(0, 'rgba(255, 248, 232, 0.16)');
+            winGrad.addColorStop(1, 'rgba(255, 248, 232, 0.0)');
+            ctx.fillStyle = winGrad;
+            ctx.fillRect(winX1, winY2, winX2 - winX1, winY1 - winY2);
+
+            // Realçar profundidade das paredes interiores e sombras de contacto
+            drawContactShadow(0.00, 7.20, 4.70, 14.43, 24, 0.35);
+
             // Cotas reais baseadas nas seleções atuais
             const tableHalfLen = (currentTableModel === 220 ? 1.10 : 0.90) + (isTableExtended ? 0.30 : 0.0);
             const tableXMin = 2.40 - tableHalfLen;
@@ -5402,85 +5423,81 @@
             const tvZMin = currentBookcaseCols === 2 ? 10.25 : 10.70;
             const tvZMax = currentBookcaseCols === 2 ? 14.25 : 13.80;
 
-            // --- MEDIDAS HORIZONTAIS (Oeste <-> Este) ---
-            const [pSalaW1x, pSalaW1y] = w2px(0.00, 14.72);
-            const [pSalaW2x, pSalaW2y] = w2px(4.70, 14.72);
-            drawDimensionLine(ctx, pSalaW1x, pSalaW1y, pSalaW2x, pSalaW2y, 'Largura Sala: 4,70 m', '#60A5FA', 0, 15);
+            // --- MEDIDAS HORIZONTAIS (sem sobreposição) ---
+            const [pSalaW1x, pSalaW1y] = w2px(0.00, 14.80);
+            const [pSalaW2x, pSalaW2y] = w2px(4.70, 14.80);
+            drawDimensionLine(ctx, pSalaW1x, pSalaW1y, pSalaW2x, pSalaW2y, 'Largura Sala: 4,70 m', '#60A5FA', 0, 14);
 
             const [r1x, r1y] = w2px(0.00, 13.95);
             const [r2x, r2y] = w2px(0.65, 13.95);
-            drawDimensionLine(ctx, r1x, r1y, r2x, r2y, '65 cm', '#34D399', 0, -12);
+            drawDimensionLine(ctx, r1x, r1y, r2x, r2y, '65 cm', '#34D399', 0, -14);
             const [r3x, r3y] = w2px(4.05, 13.95);
             const [r4x, r4y] = w2px(4.70, 13.95);
-            drawDimensionLine(ctx, r3x, r3y, r4x, r4y, '65 cm', '#34D399', 0, -12);
+            drawDimensionLine(ctx, r3x, r3y, r4x, r4y, '65 cm', '#34D399', 0, -14);
 
             const [t1x, t1y] = w2px(0.45, 8.65);
             const [t2x, t2y] = w2px(tableXMin, 8.65);
-            drawDimensionLine(ctx, t1x, t1y, t2x, t2y, `${distIldaraToTableCm} cm`, '#FBBF24', 0, -13);
+            drawDimensionLine(ctx, t1x, t1y, t2x, t2y, `${distIldaraToTableCm} cm`, '#FBBF24', 0, -15);
 
             const [t3x, t3y] = w2px(tableXMax, 8.65);
             const [t4x, t4y] = w2px(4.70, 8.65);
-            drawDimensionLine(ctx, t3x, t3y, t4x, t4y, `${distTableToEastCm} cm`, '#FBBF24', 0, -13);
+            drawDimensionLine(ctx, t3x, t3y, t4x, t4y, `${distTableToEastCm} cm`, '#FBBF24', 0, -15);
 
-            const [tm1x, tm1y] = w2px(tableXMin, 7.80);
-            const [tm2x, tm2y] = w2px(tableXMax, 7.80);
-            drawDimensionLine(ctx, tm1x, tm1y, tm2x, tm2y, `Mesa ${tableLenCm} × 110 cm`, '#F472B6', 0, -11);
+            const [tm1x, tm1y] = w2px(tableXMin, 7.50);
+            const [tm2x, tm2y] = w2px(tableXMax, 7.50);
+            drawDimensionLine(ctx, tm1x, tm1y, tm2x, tm2y, `Mesa ${tableLenCm} × 110 cm`, '#F472B6', 0, -12);
 
             const [pt1x, pt1y] = w2px(0.46, 12.25);
             const [pt2x, pt2y] = w2px(1.83, 12.25);
-            drawDimensionLine(ctx, pt1x, pt1y, pt2x, pt2y, '137 cm', '#38BDF8', 0, -12);
+            drawDimensionLine(ctx, pt1x, pt1y, pt2x, pt2y, '137 cm', '#38BDF8', 0, -14);
 
             const [pt3x, pt3y] = w2px(2.47, 12.25);
             const [pt4x, pt4y] = w2px(3.42, 12.25);
-            drawDimensionLine(ctx, pt3x, pt3y, pt4x, pt4y, '95 cm (assentos)', '#38BDF8', 0, -12);
+            drawDimensionLine(ctx, pt3x, pt3y, pt4x, pt4y, '95 cm', '#38BDF8', 0, -14);
 
-            const [ch1x, ch1y] = w2px(2.47, 13.10);
-            const [ch2x, ch2y] = w2px(2.90, 13.10);
+            const [ch1x, ch1y] = w2px(2.47, 13.30);
+            const [ch2x, ch2y] = w2px(2.90, 13.30);
             drawDimensionLine(ctx, ch1x, ch1y, ch2x, ch2y, '43 cm', '#34D399', 0, 14);
 
-            // --- MEDIDAS VERTICAIS (Norte <-> Sul) ---
-            const [vTot1x, vTot1y] = w2px(5.35, 7.20);
-            const [vTot2x, vTot2y] = w2px(5.35, 14.43);
-            drawDimensionLine(ctx, vTot1x, vTot1y, vTot2x, vTot2y, 'Comp. Sala: 7,23 m', '#60A5FA', 0, 0);
+            // --- MEDIDAS VERTICAIS (cada cota na sua faixa vertical própria com texto vertical limpo) ---
+            const [vTot1x, vTot1y] = w2px(5.55, 7.20);
+            const [vTot2x, vTot2y] = w2px(5.55, 14.43);
+            drawDimensionLine(ctx, vTot1x, vTot1y, vTot2x, vTot2y, 'Comp. Sala: 7,23 m', '#60A5FA', 0, 0, true);
 
-            const [vNT1x, vNT1y] = w2px(2.40, 7.20);
-            const [vNT2x, vNT2y] = w2px(2.40, 8.10);
-            drawDimensionLine(ctx, vNT1x, vNT1y, vNT2x, vNT2y, '90 cm', '#F472B6', 38, 0);
+            const [sf1x, sf1y] = w2px(5.00, sofaZMin);
+            const [sf2x, sf2y] = w2px(5.00, sofaZMax);
+            drawDimensionLine(ctx, sf1x, sf1y, sf2x, sf2y, `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m`, '#A78BFA', 0, 0, true);
 
-            const [vTD1x, vTD1y] = w2px(2.40, 8.10);
-            const [vTD2x, vTD2y] = w2px(2.40, 9.20);
-            drawDimensionLine(ctx, vTD1x, vTD1y, vTD2x, vTD2y, '110 cm', '#F472B6', 42, 0);
+            const [vNT1x, vNT1y] = w2px(4.10, 7.20);
+            const [vNT2x, vNT2y] = w2px(4.10, 8.10);
+            drawDimensionLine(ctx, vNT1x, vNT1y, vNT2x, vNT2y, '90 cm', '#F472B6', 22, 0, false);
 
-            const [vTR1x, vTR1y] = w2px(2.40, 9.20);
-            const [vTR2x, vTR2y] = w2px(2.40, 10.40);
-            drawDimensionLine(ctx, vTR1x, vTR1y, vTR2x, vTR2y, '120 cm', '#34D399', 42, 0);
+            const [vTD1x, vTD1y] = w2px(4.10, 8.10);
+            const [vTD2x, vTD2y] = w2px(4.10, 9.20);
+            drawDimensionLine(ctx, vTD1x, vTD1y, vTD2x, vTD2y, '110 cm', '#F472B6', 26, 0, false);
+
+            const [vTR1x, vTR1y] = w2px(4.10, 9.20);
+            const [vTR2x, vTR2y] = w2px(4.10, 10.40);
+            drawDimensionLine(ctx, vTR1x, vTR1y, vTR2x, vTR2y, '120 cm', '#34D399', 26, 0, false);
 
             const [vRug1x, vRug1y] = w2px(0.85, 10.40);
             const [vRug2x, vRug2y] = w2px(0.85, 14.10);
-            drawDimensionLine(ctx, vRug1x, vRug1y, vRug2x, vRug2y, 'Tapete: 3,70 m', '#34D399', 62, 0);
+            drawDimensionLine(ctx, vRug1x, vRug1y, vRug2x, vRug2y, 'Tapete: 3,70 m', '#34D399', 0, 0, true);
 
-            const [vPet1x, vPet1y] = w2px(2.15, 11.75);
-            const [vPet2x, vPet2y] = w2px(2.15, 12.75);
-            drawDimensionLine(ctx, vPet1x, vPet1y, vPet2x, vPet2y, 'Petra: 100 cm', '#38BDF8', 0, 0);
+            const [vIld1x, vIld1y] = w2px(-0.28, 7.80);
+            const [vIld2x, vIld2y] = w2px(-0.28, 9.50);
+            drawDimensionLine(ctx, vIld1x, vIld1y, vIld2x, vIld2y, 'Ildara: 170 cm', '#FBBF24', 0, 0, true);
 
-            const [vIld1x, vIld1y] = w2px(0.22, 7.20);
-            const [vIld2x, vIld2y] = w2px(0.22, 7.80);
-            drawDimensionLine(ctx, vIld1x, vIld1y, vIld2x, vIld2y, '60 cm', '#FBBF24', -34, 0);
-
-            const [sf1x, sf1y] = w2px(4.85, sofaZMin);
-            const [sf2x, sf2y] = w2px(4.85, sofaZMax);
-            drawDimensionLine(ctx, sf1x, sf1y, sf2x, sf2y, `Sofá ${currentSofaWidth.toFixed(2).replace('.', ',')} m`, '#A78BFA', 0, 0);
-
-            const [tv1x, tv1y] = w2px(-0.32, tvZMin);
-            const [tv2x, tv2y] = w2px(-0.32, tvZMax);
-            drawDimensionLine(ctx, tv1x, tv1y, tv2x, tv2y, `TV+Est: ${tvLenM}`, '#FBBF24', -10, 0);
+            const [tv1x, tv1y] = w2px(-0.28, tvZMin);
+            const [tv2x, tv2y] = w2px(-0.28, tvZMax);
+            drawDimensionLine(ctx, tv1x, tv1y, tv2x, tv2y, `TV+Est: ${tvLenM}`, '#FBBF24', 0, 0, true);
 
             const imgTopUrl = c2d.toDataURL('image/png');
 
             // Restaurar iluminação original da cena 3D
-            scene.remove(renderLightsGroup);
             ambientLight.intensity = prevAmb;
             sunLight.intensity = prevSun;
+            sunLight.position.copy(prevSunPos);
             fillLight.intensity = prevFill;
             nightSpotsGroup.children.forEach((l, idx) => { l.intensity = prevNightIntensities[idx]; });
             scene.environment = prevEnv;
