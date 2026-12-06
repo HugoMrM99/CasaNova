@@ -1075,6 +1075,22 @@
 
 
                 <div>
+                    <div class="section-title">Candeeiros de Jantar (Zelvon)</div>
+                    <div style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 4px;">Candeeiro 1 (Mais baixo):</div>
+                    <div class="btn-group" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px;">
+                        <button class="btn" id="btn-z1-40" onclick="setZelvonSizes(40, currentZelvon2Size)">40 cm</button>
+                        <button class="btn active" id="btn-z1-60" onclick="setZelvonSizes(60, currentZelvon2Size)">60 cm</button>
+                        <button class="btn" id="btn-z1-80" onclick="setZelvonSizes(80, currentZelvon2Size)">80 cm</button>
+                    </div>
+                    <div style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 4px;">Candeeiro 2 (Mais elevado):</div>
+                    <div class="btn-group" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;">
+                        <button class="btn active" id="btn-z2-40" onclick="setZelvonSizes(currentZelvon1Size, 40)">40 cm</button>
+                        <button class="btn" id="btn-z2-60" onclick="setZelvonSizes(currentZelvon1Size, 60)">60 cm</button>
+                        <button class="btn" id="btn-z2-80" onclick="setZelvonSizes(currentZelvon1Size, 80)">80 cm</button>
+                    </div>
+                </div>
+
+                <div>
                     <div class="section-title">Cadeiras de Jantar</div>
                     <div class="btn-group">
                         <button class="btn active" id="btn-chair-aura" onclick="setChairModel('aura')">🪑 Aura (Bege)</button>
@@ -2565,9 +2581,12 @@
         const sideboardMirrorRoundGroup = new THREE.Group();
         const sideboardMirrorGridGroup = new THREE.Group();
         const mirrorClickableObjects = [];
+        const zelvonGroup = new THREE.Group();
         const zelvonClickableObjects = [];
         let zelvonPointLight = null;
         let isZelvonBright = true;
+        let currentZelvon1Size = 60;
+        let currentZelvon2Size = 40;
         let currentSideboardMirror = 'round';
 
         // Sofá Keen Dinâmico (Largura variável, Chaise a Sul, centrado com a TV Z=12.25)
@@ -3787,60 +3806,9 @@
             // Jarra com flores no centro da Mesa de Jantar Nuveta (tons coordenados com a sala)
             diningTableMasterGroup.add(createFlowerVase(0, 0.76, 0, 1.0));
 
-            // 4. DOIS CANDEEIROS PENDENTES ZELVON (SKLUM: 60 cm + 40 cm em tecido branco, sobrepostos, o menor mais elevado)
-            const zelvonGroup = new THREE.Group();
+            // 4. DOIS CANDEEIROS PENDENTES ZELVON (SKLUM: 40, 60 ou 80 cm selecionáveis)
             looseFurnitureGroup.add(zelvonGroup);
-
-            function createZelvonLamp(cx, cy, cz, widthM, depthM, heightM) {
-                const lampGrp = new THREE.Group();
-                lampGrp.position.set(cx, cy, cz);
-
-                function regZelvon(m) {
-                    m.userData = { type: 'zelvon' };
-                    m.castShadow = true;
-                    m.receiveShadow = true;
-                    lampGrp.add(m);
-                    zelvonClickableObjects.push(m);
-                    return m;
-                }
-
-                // Cúpula orgânica ovalada estilo "nuvem" em tecido branco (perfil achatado curvo)
-                const shadeGeo = new THREE.SphereGeometry(0.5, 36, 20);
-                shadeGeo.scale(widthM, heightM * 1.15, depthM);
-                const shadeMesh = new THREE.Mesh(shadeGeo, matZelvonFabric);
-                regZelvon(shadeMesh);
-
-                // Difusor LED inferior 3000K integrado
-                const ledGeo = new THREE.CylinderGeometry(widthM * 0.24, widthM * 0.24, 0.012, 24);
-                ledGeo.scale(1.0, 1.0, depthM / widthM);
-                const ledMesh = new THREE.Mesh(ledGeo, matZelvonLed);
-                ledMesh.position.y = -heightM * 0.52;
-                regZelvon(ledMesh);
-
-                // Cabo de suspensão fino até ao teto (Y=2.60 m) + florão de teto
-                const cordLen = 2.60 - cy;
-                const cordGeo = new THREE.CylinderGeometry(0.004, 0.004, cordLen, 8);
-                const cordMesh = new THREE.Mesh(cordGeo, matFrames);
-                cordMesh.position.y = cordLen / 2;
-                lampGrp.add(cordMesh);
-
-                const canopyGeo = new THREE.CylinderGeometry(0.055, 0.055, 0.024, 24);
-                const canopyMesh = new THREE.Mesh(canopyGeo, matZelvonFabric);
-                canopyMesh.position.y = cordLen - 0.012;
-                lampGrp.add(canopyMesh);
-
-                return lampGrp;
-            }
-
-            // Candeeiro 1: Zelvon 60 cm (60 x 55 x 13 cm) a Y=1.58 m
-            zelvonGroup.add(createZelvonLamp(2.26, 1.58, 8.63, 0.60, 0.55, 0.13));
-            // Candeeiro 2: Zelvon 40 cm (40 x 36 x 10 cm) ligeiramente sobreposto e mais elevado a Y=1.76 m
-            zelvonGroup.add(createZelvonLamp(2.62, 1.76, 8.73, 0.40, 0.36, 0.10));
-
-            // Luz quente 3000K dos candeeiros Zelvon sobre a mesa de jantar
-            zelvonPointLight = new THREE.PointLight(0xFFE6BD, 0.45, 5.5);
-            zelvonPointLight.position.set(2.42, 1.48, 8.66);
-            zelvonGroup.add(zelvonPointLight);
+            buildZelvonLamps(60, 40);
 
             // 3. 6 CADEIRAS DE JANTAR AURA (adaptadas a ambos os modelos 180↔240 e 220↔280)
             const chairsConfig = [
@@ -4688,6 +4656,78 @@
         }
 
         let currentChairModel = 'aura';
+        const ZELVON_SPECS = {
+            40: { w: 0.40, d: 0.36, h: 0.10 },
+            60: { w: 0.60, d: 0.55, h: 0.13 },
+            80: { w: 0.80, d: 0.74, h: 0.16 }
+        };
+
+        function createZelvonLampMesh(cx, cy, cz, spec) {
+            const lampGrp = new THREE.Group();
+            lampGrp.position.set(cx, cy, cz);
+
+            function regZelvon(m) {
+                m.userData = { type: 'zelvon' };
+                m.castShadow = true;
+                m.receiveShadow = true;
+                lampGrp.add(m);
+                zelvonClickableObjects.push(m);
+                return m;
+            }
+
+            const shadeGeo = new THREE.SphereGeometry(0.5, 36, 20);
+            shadeGeo.scale(spec.w, spec.h * 1.15, spec.d);
+            regZelvon(new THREE.Mesh(shadeGeo, matZelvonFabric));
+
+            const ledGeo = new THREE.CylinderGeometry(spec.w * 0.24, spec.w * 0.24, 0.012, 24);
+            ledGeo.scale(1.0, 1.0, spec.d / spec.w);
+            const ledMesh = new THREE.Mesh(ledGeo, matZelvonLed);
+            ledMesh.position.y = -spec.h * 0.52;
+            regZelvon(ledMesh);
+
+            const cordLen = 2.60 - cy;
+            const cordMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, cordLen, 8), matFrames);
+            cordMesh.position.y = cordLen / 2;
+            lampGrp.add(cordMesh);
+
+            const canopyMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.024, 24), matZelvonFabric);
+            canopyMesh.position.y = cordLen - 0.012;
+            lampGrp.add(canopyMesh);
+
+            return lampGrp;
+        }
+
+        function buildZelvonLamps(size1, size2) {
+            currentZelvon1Size = size1;
+            currentZelvon2Size = size2;
+            zelvonGroup.clear();
+            zelvonClickableObjects.length = 0;
+
+            const s1 = ZELVON_SPECS[size1] || ZELVON_SPECS[60];
+            const s2 = ZELVON_SPECS[size2] || ZELVON_SPECS[40];
+
+            // Ligeiramente sobrepostos e centrados sobre a mesa (X=2.40 m), com o 2.º mais elevado
+            const sep = (s1.w + s2.w) * 0.36;
+            const x1 = 2.40 - sep * 0.42;
+            const x2 = 2.40 + sep * 0.58;
+
+            zelvonGroup.add(createZelvonLampMesh(x1, 1.58, 8.61, s1));
+            zelvonGroup.add(createZelvonLampMesh(x2, 1.76, 8.71, s2));
+
+            zelvonPointLight = new THREE.PointLight(0xFFE6BD, isZelvonBright ? 0.55 : 0.05, 5.5);
+            zelvonPointLight.position.set(2.40, 1.48, 8.65);
+            zelvonGroup.add(zelvonPointLight);
+        }
+
+        function setZelvonSizes(size1, size2) {
+            buildZelvonLamps(size1, size2);
+            [40, 60, 80].forEach(sz => {
+                document.getElementById(`btn-z1-${sz}`)?.classList.toggle('active', sz === size1);
+                document.getElementById(`btn-z2-${sz}`)?.classList.toggle('active', sz === size2);
+            });
+            showFridgeToast(`💡 Candeeiros Zelvon: ${size1} cm (baixo) + ${size2} cm (elevado)`);
+        }
+
         function setChairModel(model) {
             currentChairModel = model;
             const isAura = (model === 'aura');
