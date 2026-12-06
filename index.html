@@ -2137,6 +2137,11 @@
             emissive: 0xFFE7C2,
             emissiveIntensity: 0.28
         });
+        const matZelvonHardware = new THREE.MeshStandardMaterial({
+            color: 0xF8F8F6,
+            roughness: 0.42,
+            metalness: 0.05
+        });
         const matZelvonLed = new THREE.MeshStandardMaterial({
             color: 0xFFF5E0,
             roughness: 0.30,
@@ -4685,14 +4690,23 @@
             ledMesh.position.y = -spec.h * 0.52;
             regZelvon(ledMesh);
 
+            // Cabo branco, florão de teto branco e aplique/remate superior branco (conforme SKLUM Zelvon)
             const cordLen = 2.60 - cy;
-            const cordMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, cordLen, 8), matFrames);
+            const cordMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, cordLen, 10), matZelvonHardware);
             cordMesh.position.y = cordLen / 2;
             lampGrp.add(cordMesh);
 
-            const canopyMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.024, 24), matZelvonFabric);
-            canopyMesh.position.y = cordLen - 0.012;
+            const canopyMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.052, 0.056, 0.026, 24), matZelvonHardware);
+            canopyMesh.position.y = cordLen - 0.013;
             lampGrp.add(canopyMesh);
+
+            const canopyCollar = new THREE.Mesh(new THREE.CylinderGeometry(0.010, 0.012, 0.018, 12), matZelvonHardware);
+            canopyCollar.position.y = cordLen - 0.032;
+            lampGrp.add(canopyCollar);
+
+            const shadeTopCap = new THREE.Mesh(new THREE.CylinderGeometry(0.020, 0.028, 0.016, 16), matZelvonHardware);
+            shadeTopCap.position.y = spec.h * 0.56;
+            lampGrp.add(shadeTopCap);
 
             return lampGrp;
         }
