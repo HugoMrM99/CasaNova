@@ -2581,6 +2581,11 @@
         const sideboardMirrorRoundGroup = new THREE.Group();
         const sideboardMirrorGridGroup = new THREE.Group();
         const mirrorClickableObjects = [];
+        const ZELVON_SPECS = {
+            40: { w: 0.40, d: 0.36, h: 0.10 },
+            60: { w: 0.60, d: 0.55, h: 0.13 },
+            80: { w: 0.80, d: 0.74, h: 0.16 }
+        };
         const zelvonGroup = new THREE.Group();
         const zelvonClickableObjects = [];
         let zelvonPointLight = null;
@@ -4656,11 +4661,6 @@
         }
 
         let currentChairModel = 'aura';
-        const ZELVON_SPECS = {
-            40: { w: 0.40, d: 0.36, h: 0.10 },
-            60: { w: 0.60, d: 0.55, h: 0.13 },
-            80: { w: 0.80, d: 0.74, h: 0.16 }
-        };
 
         function createZelvonLampMesh(cx, cy, cz, spec) {
             const lampGrp = new THREE.Group();
