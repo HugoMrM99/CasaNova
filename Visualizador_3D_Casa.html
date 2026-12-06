@@ -2113,6 +2113,21 @@
             emissiveIntensity: 0.65
         });
 
+        // Materiais Candeeiros Pendentes Zelvon (SKLUM: Tecido branco curvo + LED 3000K)
+        const matZelvonFabric = new THREE.MeshStandardMaterial({
+            color: 0xFAF8F4,
+            roughness: 0.86,
+            metalness: 0.0,
+            emissive: 0xFFE7C2,
+            emissiveIntensity: 0.28
+        });
+        const matZelvonLed = new THREE.MeshStandardMaterial({
+            color: 0xFFF5E0,
+            roughness: 0.30,
+            emissive: 0xFFE0A8,
+            emissiveIntensity: 0.85
+        });
+
         const matMirror = new THREE.MeshPhysicalMaterial({
             color: 0xDCE3EA,
             metalness: 0.65,
@@ -2550,6 +2565,9 @@
         const sideboardMirrorRoundGroup = new THREE.Group();
         const sideboardMirrorGridGroup = new THREE.Group();
         const mirrorClickableObjects = [];
+        const zelvonClickableObjects = [];
+        let zelvonPointLight = null;
+        let isZelvonBright = true;
         let currentSideboardMirror = 'round';
 
         // Sofá Keen Dinâmico (Largura variável, Chaise a Sul, centrado com a TV Z=12.25)
@@ -3768,6 +3786,61 @@
 
             // Jarra com flores no centro da Mesa de Jantar Nuveta (tons coordenados com a sala)
             diningTableMasterGroup.add(createFlowerVase(0, 0.76, 0, 1.0));
+
+            // 4. DOIS CANDEEIROS PENDENTES ZELVON (SKLUM: 60 cm + 40 cm em tecido branco, sobrepostos, o menor mais elevado)
+            const zelvonGroup = new THREE.Group();
+            looseFurnitureGroup.add(zelvonGroup);
+
+            function createZelvonLamp(cx, cy, cz, widthM, depthM, heightM) {
+                const lampGrp = new THREE.Group();
+                lampGrp.position.set(cx, cy, cz);
+
+                function regZelvon(m) {
+                    m.userData = { type: 'zelvon' };
+                    m.castShadow = true;
+                    m.receiveShadow = true;
+                    lampGrp.add(m);
+                    zelvonClickableObjects.push(m);
+                    return m;
+                }
+
+                // Cúpula orgânica ovalada estilo "nuvem" em tecido branco (perfil achatado curvo)
+                const shadeGeo = new THREE.SphereGeometry(0.5, 36, 20);
+                shadeGeo.scale(widthM, heightM * 1.15, depthM);
+                const shadeMesh = new THREE.Mesh(shadeGeo, matZelvonFabric);
+                regZelvon(shadeMesh);
+
+                // Difusor LED inferior 3000K integrado
+                const ledGeo = new THREE.CylinderGeometry(widthM * 0.24, widthM * 0.24, 0.012, 24);
+                ledGeo.scale(1.0, 1.0, depthM / widthM);
+                const ledMesh = new THREE.Mesh(ledGeo, matZelvonLed);
+                ledMesh.position.y = -heightM * 0.52;
+                regZelvon(ledMesh);
+
+                // Cabo de suspensão fino até ao teto (Y=2.60 m) + florão de teto
+                const cordLen = 2.60 - cy;
+                const cordGeo = new THREE.CylinderGeometry(0.004, 0.004, cordLen, 8);
+                const cordMesh = new THREE.Mesh(cordGeo, matFrames);
+                cordMesh.position.y = cordLen / 2;
+                lampGrp.add(cordMesh);
+
+                const canopyGeo = new THREE.CylinderGeometry(0.055, 0.055, 0.024, 24);
+                const canopyMesh = new THREE.Mesh(canopyGeo, matZelvonFabric);
+                canopyMesh.position.y = cordLen - 0.012;
+                lampGrp.add(canopyMesh);
+
+                return lampGrp;
+            }
+
+            // Candeeiro 1: Zelvon 60 cm (60 x 55 x 13 cm) a Y=1.58 m
+            zelvonGroup.add(createZelvonLamp(2.26, 1.58, 8.63, 0.60, 0.55, 0.13));
+            // Candeeiro 2: Zelvon 40 cm (40 x 36 x 10 cm) ligeiramente sobreposto e mais elevado a Y=1.76 m
+            zelvonGroup.add(createZelvonLamp(2.62, 1.76, 8.73, 0.40, 0.36, 0.10));
+
+            // Luz quente 3000K dos candeeiros Zelvon sobre a mesa de jantar
+            zelvonPointLight = new THREE.PointLight(0xFFE6BD, 0.45, 5.5);
+            zelvonPointLight.position.set(2.42, 1.48, 8.66);
+            zelvonGroup.add(zelvonPointLight);
 
             // 3. 6 CADEIRAS DE JANTAR AURA (adaptadas a ambos os modelos 180↔240 e 220↔280)
             const chairsConfig = [
@@ -5027,7 +5100,8 @@
                     ...loungeClickableObjects,
                     ...curtainClickableObjects,
                     ...lampClickableObjects,
-                    ...mirrorClickableObjects
+                    ...mirrorClickableObjects,
+                    ...zelvonClickableObjects
                 ];
                 const hits = raycaster.intersectObjects(allClickables, true);
                 if (hits.length > 0) {
@@ -5062,6 +5136,14 @@
                         setFloorLampModel(currentFloorLamp === 'arstid' ? 'hektar' : 'arstid');
                     } else if (uType === 'sideboard-mirror') {
                         setSideboardMirror(currentSideboardMirror === 'round' ? 'grid' : 'round');
+                    } else if (uType === 'zelvon') {
+                        isZelvonBright = !isZelvonBright;
+                        if (zelvonPointLight) zelvonPointLight.intensity = isZelvonBright ? 0.95 : 0.05;
+                        matZelvonLed.emissiveIntensity = isZelvonBright ? 0.85 : 0.10;
+                        matZelvonFabric.emissiveIntensity = isZelvonBright ? 0.28 : 0.04;
+                        showFridgeToast(isZelvonBright
+                            ? '💡 Candeeiros Zelvon (60 cm + 40 cm): LED 3000K Ligado'
+                            : '💡 Candeeiros Zelvon (60 cm + 40 cm): Desligado');
                     } else if (uType === 'petra-table') {
                         showFridgeToast('🪨 Mesa de Centro Orgânica Petra (Gato Preto: 100 × 64 × 38 cm)');
                     } else if (uType === 'dining-table') {
@@ -5099,7 +5181,8 @@
                     ...loungeClickableObjects,
                     ...curtainClickableObjects,
                     ...lampClickableObjects,
-                    ...mirrorClickableObjects
+                    ...mirrorClickableObjects,
+                    ...zelvonClickableObjects
                 ];
                 const hits = raycaster.intersectObjects(allClickables, true);
                 container.style.cursor = hits.length > 0 ? 'pointer' : 'default';
