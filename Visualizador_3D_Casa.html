@@ -4706,13 +4706,14 @@
             const s1 = ZELVON_SPECS[size1] || ZELVON_SPECS[60];
             const s2 = ZELVON_SPECS[size2] || ZELVON_SPECS[40];
 
-            // Ligeiramente sobrepostos e centrados sobre a mesa (X=2.40 m), com o 2.º mais elevado
+            // Ligeiramente sobrepostos na mesma linha horizontal (Z=8.65 m), com o candeeiro maior mais perto da entrada (+X)
             const sep = (s1.w + s2.w) * 0.36;
-            const x1 = 2.40 - sep * 0.42;
-            const x2 = 2.40 + sep * 0.58;
+            const lamp1CloserToEntry = (size1 >= size2);
+            const x1 = lamp1CloserToEntry ? (2.40 + sep * 0.48) : (2.40 - sep * 0.52);
+            const x2 = lamp1CloserToEntry ? (2.40 - sep * 0.52) : (2.40 + sep * 0.48);
 
-            zelvonGroup.add(createZelvonLampMesh(x1, 1.58, 8.61, s1));
-            zelvonGroup.add(createZelvonLampMesh(x2, 1.76, 8.71, s2));
+            zelvonGroup.add(createZelvonLampMesh(x1, 1.58, 8.65, s1));
+            zelvonGroup.add(createZelvonLampMesh(x2, 1.76, 8.65, s2));
 
             zelvonPointLight = new THREE.PointLight(0xFFE6BD, isZelvonBright ? 0.55 : 0.05, 5.5);
             zelvonPointLight.position.set(2.40, 1.48, 8.65);
