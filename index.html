@@ -323,6 +323,50 @@
             box-shadow: 0 4px 14px var(--accent-glow);
         }
 
+        .sofa-color-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .sofa-color-dot {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            flex-shrink: 0;
+            background-color: #6E7B58;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
+            transition: background-color 0.2s ease;
+        }
+
+        .sofa-select {
+            width: 100%;
+            background: rgba(15, 23, 42, 0.85);
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            padding: 8px 10px;
+            border-radius: 10px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            cursor: pointer;
+            outline: none;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .sofa-select:hover,
+        .sofa-select:focus {
+            border-color: #60A5FA;
+            background: rgba(15, 23, 42, 0.98);
+        }
+
+        .sofa-select optgroup,
+        .sofa-select option {
+            background-color: #0F172A;
+            color: #F8FAFC;
+        }
+
         .room-nav-list {
             display: flex;
             flex-direction: column;
@@ -1041,6 +1085,38 @@
                         <button class="btn active" id="btn-sofa-300" onclick="setSofaWidth(3.00)">3,00 m</button>
                         <button class="btn" id="btn-sofa-320" onclick="setSofaWidth(3.20)">3,20 m</button>
                     </div>
+                    <div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 10px;">Cor do Tecido (Estofo):</div>
+                    <div class="sofa-color-row">
+                        <span class="sofa-color-dot" id="sofa-color-preview" title="Cor selecionada"></span>
+                        <select id="sofa-color-select" class="sofa-select" onchange="setSofaColor(this.value)">
+                            <optgroup label="Elastron — Macau Collection">
+                                <option value="#2E473B">Macau Forest (Verde Floresta)</option>
+                                <option value="#6E7B58" selected>Macau Moss (Verde Musgo)</option>
+                            </optgroup>
+                            <optgroup label="1.ª Fila (Kiero — Veludo)">
+                                <option value="#90A390">F1 · Verde Menta Claro</option>
+                                <option value="#424C38">F1 · Verde Musgo Escuro</option>
+                            </optgroup>
+                            <optgroup label="2.ª Fila (Elastron — Trama)">
+                                <option value="#86947A">F2 · Verde Sálvia Claro</option>
+                            </optgroup>
+                            <optgroup label="3.ª Fila (Marpa — Chenille)">
+                                <option value="#6F7F65">F3 · Verde Eucalipto</option>
+                            </optgroup>
+                            <optgroup label="4.ª Fila (Elastron / Acualine)">
+                                <option value="#1D2D20">F4 · Verde Pinheiro</option>
+                                <option value="#758A7A">F4 · Verde Sálvia / Água</option>
+                                <option value="#606B43">F4 · Verde Azeitona</option>
+                                <option value="#757658">F4 · Verde Pistácio Suave</option>
+                            </optgroup>
+                            <optgroup label="5.ª Fila (Linho Texturizado)">
+                                <option value="#85A48B">F5 · Verde Menta</option>
+                                <option value="#74937A">F5 · Verde Sálvia Médio</option>
+                                <option value="#636751">F5 · Caqui Esverdeado</option>
+                                <option value="#4B4E3C">F5 · Verde Azeitona / Musgo</option>
+                            </optgroup>
+                        </select>
+                    </div>
                     <div style="font-size: 0.70rem; color: var(--text-muted); margin-top: 6px;">
                         *Chaise-longue a Sul e sempre centrado com a TV (77S95H). Clica na chaise ou nos assentos no 3D.
                     </div>
@@ -1054,39 +1130,6 @@
                     </div>
                     <div style="font-size: 0.70rem; color: var(--text-muted); margin-top: 6px;">
                         *1 ou 2 colunas à direita da TV; o móvel ajusta à esquerda para manter a TV centrada.
-                    </div>
-                </div>
-
-                <div>
-                    <div class="section-title">Mesa de Jantar Nuveta</div>
-                    <div class="btn-group">
-                        <button class="btn" id="btn-table-180" onclick="setTableModel(180)">🍽️ 180 ↔ 240 cm</button>
-                        <button class="btn active" id="btn-table-220" onclick="setTableModel(220)">🍽️ 220 ↔ 280 cm</button>
-                    </div>
-                    <div style="font-size: 0.70rem; color: var(--text-muted); margin-top: 6px;">
-                        *Alterna entre os dois modelos da mesa Nuveta e clica na mesa no 3D para estender ou recolher.
-                    </div>
-                </div>
-
-
-
-
-
-
-
-                <div>
-                    <div class="section-title">Candeeiros de Jantar (Zelvon)</div>
-                    <div style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 4px;">Candeeiro 1 (Mais baixo):</div>
-                    <div class="btn-group" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px;">
-                        <button class="btn" id="btn-z1-40" onclick="setZelvonSizes(40, currentZelvon2Size)">40 cm</button>
-                        <button class="btn active" id="btn-z1-60" onclick="setZelvonSizes(60, currentZelvon2Size)">60 cm</button>
-                        <button class="btn" id="btn-z1-80" onclick="setZelvonSizes(80, currentZelvon2Size)">80 cm</button>
-                    </div>
-                    <div style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 4px;">Candeeiro 2 (Mais elevado):</div>
-                    <div class="btn-group" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;">
-                        <button class="btn active" id="btn-z2-40" onclick="setZelvonSizes(currentZelvon1Size, 40)">40 cm</button>
-                        <button class="btn" id="btn-z2-60" onclick="setZelvonSizes(currentZelvon1Size, 60)">60 cm</button>
-                        <button class="btn" id="btn-z2-80" onclick="setZelvonSizes(currentZelvon1Size, 80)">80 cm</button>
                     </div>
                 </div>
 
@@ -1114,6 +1157,17 @@
                     </div>
                     <div style="font-size: 0.70rem; color: var(--text-muted); margin-top: 6px;">
                         *Alterna entre o candeeiro ÅRSTID (155 cm) e o HEKTAR com 3 projetores (176 cm) à direita do sofá.
+                    </div>
+                </div>
+
+                <div>
+                    <div class="section-title">Cama da Suite (160×200 cm)</div>
+                    <div class="btn-group">
+                        <button class="btn active" id="btn-bed-fler" onclick="setSuiteBedModel('fler')">🛏️ Kenay Fler (Bege)</button>
+                        <button class="btn" id="btn-bed-vente" onclick="setSuiteBedModel('vente')">🛏️ Vente-unique (Terracota)</button>
+                    </div>
+                    <div style="font-size: 0.70rem; color: var(--text-muted); margin-top: 6px;">
+                        *Sommier 160×200 cm com bordas de 5 cm (170 cm), centrado no quarto. Clica nas portas do roupeiro, janela ou cortinas.
                     </div>
                 </div>
 
@@ -2369,12 +2423,12 @@
                 // Sofá Chaise Longue com Arrumação KEEN - Tecido Keen Bamboo (AQUINOS / Gato Preto)
         // Tom fiel Verde Bamboo / Sage acinzentado (#7E8675)
         const matSofaGreen = new THREE.MeshStandardMaterial({ 
-            color: 0x7E8675, 
+            color: 0x6E7B58, 
             roughness: 0.86, 
             metalness: 0.02 
         });
         const matSofaCushion = new THREE.MeshStandardMaterial({ 
-            color: 0x8A9280, 
+            color: 0x7A8665, 
             roughness: 0.88, 
             metalness: 0.02 
         });
@@ -2571,6 +2625,17 @@
         let isCurtainsOpen = false;
         let targetCurtainScale = 1.0;
 
+        // Cortinas, Roupeiro e Camas da Suite Principal
+        let suiteCurtainLeftGroup = null;
+        let suiteCurtainRightGroup = null;
+        let isSuiteCurtainsOpen = false;
+        let targetSuiteCurtainScale = 1.0;
+        const wardrobeDoorClickableObjects = [];
+        const suiteWardrobeDoors = [];
+        const suiteBedFlerGroup = new THREE.Group();
+        const suiteBedVenteGroup = new THREE.Group();
+        let currentSuiteBed = 'fler';
+
         // Móvel de TV & Estante à Direita (1 ou 2 colunas, TV sempre centrada)
         let tvUnitGroup = new THREE.Group();
         let currentBookcaseCols = 2;
@@ -2596,7 +2661,7 @@
         let zelvonPointLight = null;
         let isZelvonBright = true;
         let currentZelvon1Size = 60;
-        let currentZelvon2Size = 40;
+        let currentZelvon2Size = 60;
         let currentSideboardMirror = 'round';
 
         // Sofá Keen Dinâmico (Largura variável, Chaise a Sul, centrado com a TV Z=12.25)
@@ -2994,10 +3059,10 @@
             // ----------------------------------------------------
             // 3. FACHADA NORTE (JANELAS DOS 3 QUARTOS)
             // ----------------------------------------------------
-            fixedArchitectureGroup.add(createBox(0.0, 0.0, -EXT_WT, 0.63, WALL_H, 0.0, matWallExterior));
-            fixedArchitectureGroup.add(createBox(0.63, 0.0, -EXT_WT, 2.43, 0.90, 0.0, matWallExterior)); // Peitoril Janela Suite (centro X=1.53)
-            fixedArchitectureGroup.add(createBox(0.63, 2.30, -EXT_WT, 2.43, WALL_H, 0.0, matWallExterior)); // Verga
-            fixedArchitectureGroup.add(createBox(2.43, 0.0, -EXT_WT, 3.81, WALL_H, 0.0, matWallExterior)); // Parede sobre divisória 1 (X=3.06-3.18)
+            // Suite Principal: Janela a toda a largura da parede (X=0.0 a 3.06 m), 3 painéis com o do meio basculante
+            fixedArchitectureGroup.add(createBox(0.0, 0.0, -EXT_WT, 3.06, 0.90, 0.0, matWallExterior)); // Peitoril Janela Suite (3.06 m)
+            fixedArchitectureGroup.add(createBox(0.0, 2.30, -EXT_WT, 3.06, WALL_H, 0.0, matWallExterior)); // Verga Suite
+            fixedArchitectureGroup.add(createBox(3.06, 0.0, -EXT_WT, 3.81, WALL_H, 0.0, matWallExterior)); // Parede sobre divisória 1 (X=3.06-3.18)
             fixedArchitectureGroup.add(createBox(3.81, 0.0, -EXT_WT, 5.61, 0.90, 0.0, matWallExterior)); // Peitoril Quarto Meio (centro X=4.71)
             fixedArchitectureGroup.add(createBox(3.81, 2.30, -EXT_WT, 5.61, WALL_H, 0.0, matWallExterior)); // Verga
             fixedArchitectureGroup.add(createBox(5.61, 0.0, -EXT_WT, 6.99, WALL_H, 0.0, matWallExterior)); // Parede sobre divisória 2 (X=6.24-6.36)
@@ -3005,9 +3070,51 @@
             fixedArchitectureGroup.add(createBox(6.99, 2.30, -EXT_WT, 8.79, WALL_H, 0.0, matWallExterior)); // Verga
             fixedArchitectureGroup.add(createBox(8.79, 0.0, -EXT_WT, 9.54, WALL_H, 0.0, matWallExterior));
 
-            // Vidros e Caixilharias Norte Interativas (alinhadas ao centro exato de cada quarto)
+            // Janela Panorâmica da Suite Principal (X=0.0 a 3.06 m, 3 painéis de 1.02 m, painel central basculante)
+            {
+                const sx1 = 0.0, sx2 = 3.06;
+                const p1End = 1.02, p2End = 2.04;
+                // Aro exterior fixo
+                fixedArchitectureGroup.add(createBox(sx1, 0.90, -0.16, sx1 + 0.05, 2.30, -0.09, matFrames));
+                fixedArchitectureGroup.add(createBox(sx2 - 0.05, 0.90, -0.16, sx2, 2.30, -0.09, matFrames));
+                fixedArchitectureGroup.add(createBox(sx1, 0.90, -0.16, sx2, 0.96, -0.09, matFrames));
+                fixedArchitectureGroup.add(createBox(sx1, 2.24, -0.16, sx2, 2.30, -0.09, matFrames));
+                // Prumos verticais divisórios dos 3 painéis
+                fixedArchitectureGroup.add(createBox(p1End - 0.025, 0.96, -0.16, p1End + 0.025, 2.24, -0.09, matFrames));
+                fixedArchitectureGroup.add(createBox(p2End - 0.025, 0.96, -0.16, p2End + 0.025, 2.24, -0.09, matFrames));
+
+                const addSuiteWinFixed = (m) => {
+                    m.userData = { type: 'window', windowId: 'suite', label: 'Suite Principal' };
+                    fixedArchitectureGroup.add(m);
+                    windowClickableObjects.push(m);
+                };
+                // Painel Esquerdo (fixo) e Painel Direito (fixo)
+                addSuiteWinFixed(createBox(sx1 + 0.05, 0.96, -0.145, p1End - 0.025, 2.24, -0.135, matGlass));
+                addSuiteWinFixed(createBox(p2End + 0.025, 0.96, -0.145, sx2 - 0.05, 2.24, -0.135, matGlass));
+
+                // Painel Central Basculante (eixo de rotação na base Y=0.96, Z=-0.125)
+                const suiteTiltGroup = new THREE.Group();
+                suiteTiltGroup.position.set(0, 0.96, -0.125);
+                windowStates.suite.currentGroup = suiteTiltGroup;
+                fixedArchitectureGroup.add(suiteTiltGroup);
+
+                const addSuiteTiltPart = (m) => {
+                    m.userData = { type: 'window', windowId: 'suite', label: 'Suite Principal' };
+                    suiteTiltGroup.add(m);
+                    windowClickableObjects.push(m);
+                };
+                const tiltH = 2.24 - 0.96; // 1.28 m
+                addSuiteTiltPart(createBox(p1End + 0.025, 0.0, -0.005, p2End - 0.025, tiltH, 0.005, matGlass));
+                // Caixilho da folha basculante + puxador superior
+                addSuiteTiltPart(createBox(p1End + 0.025, 0.0, -0.02, p2End - 0.025, 0.035, 0.02, matFrames));
+                addSuiteTiltPart(createBox(p1End + 0.025, tiltH - 0.035, -0.02, p2End - 0.025, tiltH, 0.02, matFrames));
+                addSuiteTiltPart(createBox(p1End + 0.025, 0.0, -0.02, p1End + 0.06, tiltH, 0.02, matFrames));
+                addSuiteTiltPart(createBox(p2End - 0.06, 0.0, -0.02, p2End - 0.025, tiltH, 0.02, matFrames));
+                addSuiteTiltPart(createBox(1.50, tiltH - 0.08, 0.018, 1.56, tiltH - 0.04, 0.045, matFrames));
+            }
+
+            // Vidros e Caixilharias Norte Interativas (Quarto do Meio e Quarto 2)
             const bedroomWinDefs = [
-                { x1: 0.63, x2: 2.43, id: 'suite', label: 'Suite Principal' },
                 { x1: 3.81, x2: 5.61, id: 'bedroomMid', label: 'Quarto do Meio' },
                 { x1: 6.99, x2: 8.79, id: 'bedroom2', label: 'Quarto 2' }
             ];
@@ -3178,7 +3285,53 @@
 
             // SUITE PRINCIPAL (14,06 m²):
             // Roupeiro embutido de 4 portas encostado ao LADO ESQUERDO da suite (X=0.0 a 2.00m, Z=3.34 a 3.94m, altura 2.60m)
-            fixedArchitectureGroup.add(createBox(0.0, 0.0, 3.34, 2.00, WALL_H, 3.94, matWardrobe));
+            // Caixa interior + prateleiras + varão + 4 portas articuladas clicáveis
+            fixedArchitectureGroup.add(createBox(0.0, 0.0, 3.90, 2.00, WALL_H, 3.94, matDoor)); // costas
+            fixedArchitectureGroup.add(createBox(0.0, 0.0, 3.38, 0.03, WALL_H, 3.94, matDoor)); // lateral esquerda
+            fixedArchitectureGroup.add(createBox(1.97, 0.0, 3.38, 2.00, WALL_H, 3.94, matDoor)); // lateral direita
+            fixedArchitectureGroup.add(createBox(0.985, 0.0, 3.38, 1.015, 2.46, 3.90, matDoor)); // divisória central
+            fixedArchitectureGroup.add(createBox(0.0, 2.46, 3.34, 2.00, WALL_H, 3.94, matDoor)); // sanca superior
+            fixedArchitectureGroup.add(createBox(0.03, 0.0, 3.38, 1.97, 0.04, 3.90, matDoor)); // base
+            // Prateleiras e varões interiores
+            [0.50, 1.00, 1.95].forEach(shY => {
+                fixedArchitectureGroup.add(createBox(0.03, shY, 3.40, 0.985, shY + 0.025, 3.89, matFloorWood));
+            });
+            fixedArchitectureGroup.add(createBox(1.015, 1.95, 3.40, 1.97, 1.975, 3.89, matFloorWood));
+            const rodGeo = new THREE.CylinderGeometry(0.012, 0.012, 0.93, 12);
+            rodGeo.rotateZ(Math.PI / 2);
+            const rod = new THREE.Mesh(rodGeo, matInox);
+            rod.position.set(1.49, 1.82, 3.65);
+            fixedArchitectureGroup.add(rod);
+
+            // 4 portas articuladas (pares: 0..0.50, 0.50..1.00, 1.00..1.50, 1.50..2.00)
+            const doorDefs = [
+                { hingeX: 0.015, dir: 1, openSign: 1 },    // Porta 1 (abre p/ esquerda: +rotY? pivot em X=0, porta vai de 0 a +0.49; para abrir para -Z roda +Math.PI/2)
+                { hingeX: 0.990, dir: -1, openSign: -1 },  // Porta 2
+                { hingeX: 1.010, dir: 1, openSign: 1 },    // Porta 3
+                { hingeX: 1.985, dir: -1, openSign: -1 }   // Porta 4
+            ];
+            doorDefs.forEach((dd, idx) => {
+                const dGroup = new THREE.Group();
+                dGroup.position.set(dd.hingeX, 0.04, 3.355);
+                const doorW = 0.488;
+                const xStart = dd.dir > 0 ? 0.002 : -doorW;
+                const xEnd = dd.dir > 0 ? doorW : -0.002;
+                const doorMesh = createBox(xStart, 0.0, -0.015, xEnd, 2.41, 0.015, matDoor);
+                doorMesh.userData = { type: 'wardrobe-door', doorIndex: idx };
+                dGroup.add(doorMesh);
+                wardrobeDoorClickableObjects.push(doorMesh);
+
+                // Puxador discreto vertical
+                const handleX = dd.dir > 0 ? doorW - 0.035 : -doorW + 0.035;
+                const hMesh = createBox(handleX - 0.006, 0.95, -0.028, handleX + 0.006, 1.25, -0.015, matInox);
+                hMesh.userData = { type: 'wardrobe-door', doorIndex: idx };
+                dGroup.add(hMesh);
+                wardrobeDoorClickableObjects.push(hMesh);
+
+                dGroup.userData = { isOpen: false, targetRotY: 0.0, openAngle: dd.openSign * 1.55 };
+                fixedArchitectureGroup.add(dGroup);
+                suiteWardrobeDoors.push(dGroup);
+            });
             // Verga superior da passagem aberta para o vestíbulo (X=2.00 a 3.06m)
             fixedArchitectureGroup.add(createBox(2.00, DOOR_H, 3.94, 3.06, WALL_H, 3.94 + WT, matWallInterior));
             // Parede Este do vestíbulo da suite com VÃO LIVRE da porta da Suite (X=3.06 a 3.18, Z=3.94 a 5.25 - SEM folha de porta)
@@ -4041,7 +4194,7 @@
             // 3. Planta verde semelhante à direita dos quadros (X=3.85 m, Z=7.58 m)
             looseFurnitureGroup.add(createPottedPlant(3.85, 7.58, 0.20, 0.44, 1.52, matPlantPot, true));
 
-            // 4. CONSOLA DE ENTRADA NIREIMI (SKLUM: 60 x 25 x 8 cm em madeira de acácia) E ESPELHO CONVEXO SVARTBJÖRK (IKEA: Ø41 cm, preto)
+            // 4. CONSOLA DE ENTRADA NIREIMI (SKLUM: 60 x 25 x 8 cm em madeira de acácia) E ESPELHO OVAL MICAELA (Hôma: 55 x 35 cm, prateado)
             // Posicionados à direita da planta na Parede Norte junto à entrada da sala (X=4.65 m, Z=7.20 m)
             const entryGroup = new THREE.Group();
             looseFurnitureGroup.add(entryGroup);
@@ -4083,29 +4236,200 @@
             keyBowl.castShadow = true;
             entryGroup.add(keyBowl);
 
-            // Espelho Convexo Decorativo SVARTBJÖRK (IKEA: Ø41 cm, profundidade 5 cm, moldura preta)
-            const svartFrameGeo = new THREE.CylinderGeometry(0.205, 0.205, 0.032, 36);
-            svartFrameGeo.rotateX(Math.PI / 2);
-            const svartFrame = new THREE.Mesh(svartFrameGeo, matFrames);
-            svartFrame.position.set(4.95, 1.42, 7.216);
-            svartFrame.castShadow = true;
-            entryGroup.add(svartFrame);
+            // Espelho de Parede Oval/Cápsula MICAELA Prateado (Hôma / Atmosphera: 55 x 35 x 2 cm)
+            const matSilverFrame = new THREE.MeshStandardMaterial({
+                color: 0xE2E8F0,
+                roughness: 0.14,
+                metalness: 0.92
+            });
+            const micaelaGroup = new THREE.Group();
+            micaelaGroup.position.set(4.95, 1.44, 7.213);
 
-            // Superfície convexa espelhada saliente (+5 cm)
-            const svartDomeGeo = new THREE.SphereGeometry(0.36, 32, 24, 0, Math.PI * 2, 0, 0.56);
-            svartDomeGeo.rotateX(Math.PI / 2);
-            const svartDome = new THREE.Mesh(svartDomeGeo, matMirror);
-            svartDome.position.set(4.95, 1.42, 6.90);
-            entryGroup.add(svartDome);
+            const mRc = 0.162;      // Raio da linha central (2*(0.162+0.013) = 0.35 m largura)
+            const mTube = 0.013;    // Raio do tubo cromado
+            const mHalfH = 0.100;   // Metade da zona reta (0.20 + 0.35 = 0.55 m altura)
 
-            // 2. SUITE PRINCIPAL: CAMA ENCOSTADA AO LADO ESQUERDO (PAREDE OESTE)
+            // Vidro espelhado em formato cápsula (pista)
+            const micaelaShape = new THREE.Shape();
+            micaelaShape.absarc(0, mHalfH, mRc, 0, Math.PI, false);
+            micaelaShape.absarc(0, -mHalfH, mRc, Math.PI, Math.PI * 2, false);
+            micaelaShape.closePath();
+            const micaelaGlassGeo = new THREE.ExtrudeGeometry(micaelaShape, {
+                depth: 0.008,
+                bevelEnabled: false,
+                curveSegments: 32
+            });
+            const micaelaGlass = new THREE.Mesh(micaelaGlassGeo, matMirror);
+            micaelaGlass.position.z = -0.004;
+            micaelaGroup.add(micaelaGlass);
+
+            // Moldura tubular cromada com os dois vincos simétricos característicos
+            const addMicaelaCyl = (x, y1, y2) => {
+                const len = Math.abs(y2 - y1);
+                const m = new THREE.Mesh(new THREE.CylinderGeometry(mTube, mTube, len, 16), matSilverFrame);
+                m.position.set(x, (y1 + y2) / 2, 0);
+                m.castShadow = true;
+                micaelaGroup.add(m);
+            };
+            const addMicaelaCap = (x, y) => {
+                const s = new THREE.Mesh(new THREE.SphereGeometry(mTube, 16, 14), matSilverFrame);
+                s.position.set(x, y, 0);
+                s.castShadow = true;
+                micaelaGroup.add(s);
+            };
+
+            const topArch = new THREE.Mesh(new THREE.TorusGeometry(mRc, mTube, 16, 36, Math.PI), matSilverFrame);
+            topArch.position.set(0, mHalfH, 0);
+            topArch.castShadow = true;
+            micaelaGroup.add(topArch);
+
+            const botArch = new THREE.Mesh(new THREE.TorusGeometry(mRc, mTube, 16, 36, Math.PI), matSilverFrame);
+            botArch.rotation.z = Math.PI;
+            botArch.position.set(0, -mHalfH, 0);
+            botArch.castShadow = true;
+            micaelaGroup.add(botArch);
+
+            // Segmento superior (esquerdo + arco topo + direito até vinco y=+0.07)
+            addMicaelaCyl(-mRc, -0.057, mHalfH);
+            addMicaelaCyl(mRc, 0.083, mHalfH);
+            addMicaelaCap(-mRc, -0.057);
+            addMicaelaCap(mRc, 0.083);
+
+            // Segmento inferior (direito + arco base + esquerdo até vinco y=-0.07)
+            addMicaelaCyl(mRc, -mHalfH, 0.057);
+            addMicaelaCyl(-mRc, -mHalfH, -0.083);
+            addMicaelaCap(mRc, 0.057);
+            addMicaelaCap(-mRc, -0.083);
+
+            entryGroup.add(micaelaGroup);
+
+            // 2. SUITE PRINCIPAL: CORTINAS, CAMA CENTRADA (160x200 + BORDAS 5cm), INTERRUPTORES (195cm) E MESAS DE CABECEIRA
             // ----------------------------------------------------
-            looseFurnitureGroup.add(createBox(0.05, 0.0, 0.90, 0.16, 1.05, 2.70, matFurnitureFabric));
-            looseFurnitureGroup.add(createBox(0.16, 0.0, 1.00, 2.16, 0.55, 2.60, matBedLinen));
-            looseFurnitureGroup.add(createBox(0.18, 0.55, 1.15, 0.65, 0.68, 1.70, matFurnitureFabric));
-            looseFurnitureGroup.add(createBox(0.18, 0.55, 1.90, 0.65, 0.68, 2.45, matFurnitureFabric));
-            looseFurnitureGroup.add(createBox(0.05, 0.0, 0.35, 0.55, 0.45, 0.85, matFloorWood));
-            looseFurnitureGroup.add(createBox(0.05, 0.0, 2.75, 0.55, 0.45, 3.20, matFloorWood));
+            // Cortinas Brancas até ao chão na Janela da Suite (X=0.02 a 3.04 m, abrem ao meio em X=1.53 m)
+            looseFurnitureGroup.add(createBox(0.02, 2.57, 0.04, 3.04, 2.60, 0.10, matFrames));
+            suiteCurtainLeftGroup = new THREE.Group();
+            suiteCurtainLeftGroup.position.set(0.02, 0, 0.07);
+            looseFurnitureGroup.add(suiteCurtainLeftGroup);
+            suiteCurtainRightGroup = new THREE.Group();
+            suiteCurtainRightGroup.position.set(3.04, 0, 0.07);
+            looseFurnitureGroup.add(suiteCurtainRightGroup);
+
+            const addSuiteCurtainPart = (group, mesh) => {
+                mesh.userData = { type: 'suite-curtain' };
+                mesh.castShadow = true;
+                mesh.receiveShadow = true;
+                group.add(mesh);
+                curtainClickableObjects.push(mesh);
+                return mesh;
+            };
+            const suiteCurtainPanelW = 1.51; // 0.02..1.53 e 1.53..3.04
+            addSuiteCurtainPart(suiteCurtainLeftGroup, buildWavyCurtainMesh(0, suiteCurtainPanelW));
+            addSuiteCurtainPart(suiteCurtainRightGroup, buildWavyCurtainMesh(-suiteCurtainPanelW, 0));
+
+            // Centro exato entre parede Norte (Z=0.00) e roupeiro Sul (Z=3.34): Z = 1.67 m
+            const suiteBedZCenter = 1.67;
+
+            // Interruptores e Tomadas em cada extremidade da cama (espaçamento exato de 195 cm: Z=0.695 e Z=2.645)
+            const matSwitchPlate = new THREE.MeshStandardMaterial({ color: 0xF8FAFC, roughness: 0.35, metalness: 0.05 });
+            const matSwitchInner = new THREE.MeshStandardMaterial({ color: 0xCBD5E1, roughness: 0.45, metalness: 0.1 });
+            [suiteBedZCenter - 0.975, suiteBedZCenter + 0.975].forEach(sz => {
+                // Espelho duplo (interruptor + tomada) a Y=0.68 m na parede Oeste (X=0.00)
+                looseFurnitureGroup.add(createBox(0.00, 0.635, sz - 0.08, 0.015, 0.725, sz + 0.08, matSwitchPlate));
+                // Interruptor
+                looseFurnitureGroup.add(createBox(0.015, 0.655, sz - 0.055, 0.024, 0.705, sz - 0.010, matSwitchPlate));
+                // Tomada Schuko
+                looseFurnitureGroup.add(createBox(0.015, 0.655, sz + 0.010, 0.022, 0.705, sz + 0.060, matSwitchInner));
+            });
+
+            // Mesas de Cabeceira simétricas (Z=0.32..0.72 e Z=2.62..3.02)
+            looseFurnitureGroup.add(createBox(0.03, 0.0, 0.32, 0.45, 0.48, 0.72, matFloorWood));
+            looseFurnitureGroup.add(createBox(0.03, 0.0, 2.62, 0.45, 0.48, 3.02, matFloorWood));
+
+            // Materiais das duas camas (Estrado 160x200 + bordas 5 cm = 170 cm largura: Z=0.82 a 2.52 m)
+            const matFlerBeige = new THREE.MeshStandardMaterial({ color: 0xDDD4C6, roughness: 0.88, metalness: 0.0 });
+            const matFlerDuvet = new THREE.MeshStandardMaterial({ color: 0xEAE3D7, roughness: 0.90, metalness: 0.0 });
+            const matFlerPiping = new THREE.MeshStandardMaterial({ color: 0x1A1A1A, roughness: 0.55, metalness: 0.1 });
+            const matFlerAccent = new THREE.MeshStandardMaterial({ color: 0xA85A3A, roughness: 0.85, metalness: 0.0 });
+
+            const matVenteTerra = new THREE.MeshStandardMaterial({ color: 0xA65E50, roughness: 0.92, metalness: 0.0 });
+            const matVenteDuvet = new THREE.MeshStandardMaterial({ color: 0xF2EDE4, roughness: 0.88, metalness: 0.0 });
+            const matVenteThrow = new THREE.MeshStandardMaterial({ color: 0xB36835, roughness: 0.90, metalness: 0.0 });
+
+            // --- OPÇÃO 1: CAMA KENAY "FLER" (Cabeceira estofada bege com vivo preto + sommier 160x200 bordas 5cm) ---
+            {
+                // Cabeceira curva ligeiramente arqueada no topo (largura 1.80 m: Z=0.77 a 2.57 m)
+                const hbShape = new THREE.Shape();
+                hbShape.moveTo(-0.90, 0.0);
+                hbShape.lineTo(0.90, 0.0);
+                hbShape.lineTo(0.90, 1.12);
+                hbShape.quadraticCurveTo(0.0, 1.24, -0.90, 1.12);
+                hbShape.closePath();
+                const hbGeo = new THREE.ExtrudeGeometry(hbShape, { depth: 0.09, bevelEnabled: false, curveSegments: 24 });
+                hbGeo.rotateY(Math.PI / 2);
+                const hbMesh = new THREE.Mesh(hbGeo, matFlerBeige);
+                hbMesh.position.set(0.01, 0.0, suiteBedZCenter);
+                hbMesh.castShadow = true;
+                suiteBedFlerGroup.add(hbMesh);
+
+                // Vivo preto (acabamento preto a contornar a cabeceira)
+                const pipShape = new THREE.Shape();
+                pipShape.moveTo(-0.912, 0.0);
+                pipShape.lineTo(-0.912, 1.128);
+                pipShape.quadraticCurveTo(0.0, 1.252, 0.912, 1.128);
+                pipShape.lineTo(0.912, 0.0);
+                pipShape.lineTo(0.892, 0.0);
+                pipShape.lineTo(0.892, 1.118);
+                pipShape.quadraticCurveTo(0.0, 1.236, -0.892, 1.118);
+                pipShape.lineTo(-0.892, 0.0);
+                pipShape.closePath();
+                const pipGeo = new THREE.ExtrudeGeometry(pipShape, { depth: 0.025, bevelEnabled: false, curveSegments: 24 });
+                pipGeo.rotateY(Math.PI / 2);
+                const pipMesh = new THREE.Mesh(pipGeo, matFlerPiping);
+                pipMesh.position.set(0.082, 0.0, suiteBedZCenter);
+                suiteBedFlerGroup.add(pipMesh);
+
+                // Sommier 160x200 + bordas 5 cm (Z=0.82..2.52, X=0.10..2.15)
+                suiteBedFlerGroup.add(createBox(0.10, 0.02, 0.82, 2.15, 0.34, 2.52, matFlerBeige));
+                // Colchão 160x200 (Z=0.87..2.47, X=0.10..2.10) + Edredão bege linho caído
+                suiteBedFlerGroup.add(createBox(0.10, 0.34, 0.87, 2.10, 0.56, 2.47, matBedLinen));
+                suiteBedFlerGroup.add(createBox(0.45, 0.24, 0.83, 2.13, 0.59, 2.51, matFlerDuvet));
+                // Almofadas bege + almofada decorativa terracota
+                suiteBedFlerGroup.add(createBox(0.13, 0.56, 0.95, 0.32, 0.84, 1.62, matFlerBeige));
+                suiteBedFlerGroup.add(createBox(0.13, 0.56, 1.72, 0.32, 0.84, 2.39, matFlerBeige));
+                suiteBedFlerGroup.add(createBox(0.32, 0.56, 1.38, 0.44, 0.78, 1.96, matFlerAccent));
+            }
+            suiteBedFlerGroup.visible = true;
+            looseFurnitureGroup.add(suiteBedFlerGroup);
+
+            // --- OPÇÃO 2: CAMA VENTE-UNIQUE ARRUMAÇÃO TERRACOTA (Cabeceira em gomos acolchoados + sommier 160x200 bordas 5cm) ---
+            {
+                // Base da cabeceira (1.70 m largura: Z=0.82..2.52, altura 1.24 m)
+                suiteBedVenteGroup.add(createBox(0.01, 0.0, 0.82, 0.08, 1.24, 2.52, matVenteTerra));
+                // Gomos acolchoados (3 filas x 4 colunas)
+                for (let r = 0; r < 3; r++) {
+                    for (let c = 0; c < 4; c++) {
+                        const y1 = 0.42 + r * 0.27;
+                        const y2 = y1 + 0.255;
+                        const z1 = 0.83 + c * 0.422;
+                        const z2 = z1 + 0.405;
+                        suiteBedVenteGroup.add(createBox(0.08, y1, z1, 0.13, y2, z2, matVenteTerra));
+                    }
+                }
+                // Sommier arrumação com bordas 5 cm (Z=0.82..2.52, X=0.12..2.17)
+                suiteBedVenteGroup.add(createBox(0.12, 0.02, 0.82, 2.17, 0.36, 0.87, matVenteTerra)); // borda esquerda
+                suiteBedVenteGroup.add(createBox(0.12, 0.02, 2.47, 2.17, 0.36, 2.52, matVenteTerra)); // borda direita
+                suiteBedVenteGroup.add(createBox(2.12, 0.02, 0.82, 2.17, 0.36, 2.52, matVenteTerra)); // borda pés (5 cm)
+                suiteBedVenteGroup.add(createBox(0.12, 0.02, 0.87, 2.12, 0.30, 2.47, matVenteTerra)); // estrado interior
+                // Colchão 160x200 (Z=0.87..2.47, X=0.12..2.12)
+                suiteBedVenteGroup.add(createBox(0.12, 0.30, 0.87, 2.12, 0.56, 2.47, matVenteDuvet));
+                // Manta terracota/caramelo aos pés da cama
+                suiteBedVenteGroup.add(createBox(1.42, 0.55, 0.86, 2.08, 0.585, 2.48, matVenteThrow));
+                // Almofadas brancas
+                suiteBedVenteGroup.add(createBox(0.16, 0.56, 0.96, 0.42, 0.72, 1.60, matVenteDuvet));
+                suiteBedVenteGroup.add(createBox(0.16, 0.56, 1.74, 0.42, 0.72, 2.38, matVenteDuvet));
+            }
+            suiteBedVenteGroup.visible = false;
+            looseFurnitureGroup.add(suiteBedVenteGroup);
 
             // ----------------------------------------------------
             // 3. QUARTO DO MEIO: CAMA ENCOSTADA AO LADO ESQUERDO (X=3.18 a 6.24m)
@@ -4809,6 +5133,21 @@
             showFridgeToast(`🛋️ Sofá Keen: Largura ${width.toFixed(2).replace('.', ',')} m (centrado com a TV)`);
         }
 
+        function setSofaColor(hexStr) {
+            const baseColor = new THREE.Color(hexStr);
+            matSofaGreen.color.copy(baseColor);
+            // Almofadas ligeiramente mais claras (+8%) para manter contraste subtil
+            const cushionColor = baseColor.clone().lerp(new THREE.Color(0xFFFFFF), 0.08);
+            matSofaCushion.color.copy(cushionColor);
+
+            const preview = document.getElementById('sofa-color-preview');
+            if (preview) preview.style.backgroundColor = hexStr;
+
+            const sel = document.getElementById('sofa-color-select');
+            const label = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : hexStr;
+            showFridgeToast(`🎨 Cor do Sofá: ${label}`);
+        }
+
         function setTableModel(model) {
             currentTableModel = model;
             const is220 = (model === 220);
@@ -4844,6 +5183,18 @@
 
         function updateSofaUIButtons() {
             // Animações acionadas exclusivamente por clique direto no modelo 3D
+        }
+
+        function setSuiteBedModel(model) {
+            currentSuiteBed = model;
+            const isFler = (model === 'fler');
+            if (suiteBedFlerGroup) suiteBedFlerGroup.visible = isFler;
+            if (suiteBedVenteGroup) suiteBedVenteGroup.visible = !isFler;
+            document.getElementById('btn-bed-fler')?.classList.toggle('active', isFler);
+            document.getElementById('btn-bed-vente')?.classList.toggle('active', !isFler);
+            showFridgeToast(isFler
+                ? '🛏️ Cama da Suite: Kenay Fler (Bege c/ Vivo Preto • 160×200)'
+                : '🛏️ Cama da Suite: Vente-unique Arrumação (Terracota • 160×200)');
         }
 
         function setLighting(mode) {
@@ -5094,8 +5445,8 @@
                 w.targetX = w.isOpen ? -0.90 : 0.0;
                 showFridgeToast(w.isOpen ? '🪟 Portada Panorâmica da Sala: Aberta para a Varanda' : '🪟 Portada da Sala: Fechada');
             } else if (winId === 'suite') {
-                w.targetX = w.isOpen ? -0.75 : 0.0;
-                showFridgeToast(w.isOpen ? '🪟 Janela da Suite Principal: Aberta' : '🪟 Janela da Suite: Fechada');
+                w.targetRotX = w.isOpen ? 0.35 : 0.0;
+                showFridgeToast(w.isOpen ? '🪟 Janela da Suite (Basculante Central): Aberta' : '🪟 Janela da Suite: Fechada');
             } else if (winId === 'bedroomMid') {
                 w.targetX = w.isOpen ? -0.75 : 0.0;
                 showFridgeToast(w.isOpen ? '🪟 Janela do Quarto do Meio: Aberta' : '🪟 Janela do Quarto do Meio: Fechada');
@@ -5154,6 +5505,7 @@
                     ...acClickableObjects,
                     ...loungeClickableObjects,
                     ...curtainClickableObjects,
+                    ...wardrobeDoorClickableObjects,
                     ...lampClickableObjects,
                     ...mirrorClickableObjects,
                     ...zelvonClickableObjects
@@ -5187,6 +5539,17 @@
                         isCurtainsOpen = !isCurtainsOpen;
                         targetCurtainScale = isCurtainsOpen ? 0.22 : 1.0;
                         showFridgeToast(isCurtainsOpen ? '🪟 Cortinas Brancas: Abertas ao meio' : '🪟 Cortinas Brancas: Fechadas');
+                    } else if (uType === 'suite-curtain') {
+                        isSuiteCurtainsOpen = !isSuiteCurtainsOpen;
+                        targetSuiteCurtainScale = isSuiteCurtainsOpen ? 0.22 : 1.0;
+                        showFridgeToast(isSuiteCurtainsOpen ? '🪟 Cortinas da Suite: Abertas ao meio' : '🪟 Cortinas da Suite: Fechadas');
+                    } else if (uType === 'wardrobe-door') {
+                        const dGroup = cur.parent;
+                        if (dGroup && dGroup.userData) {
+                            dGroup.userData.isOpen = !dGroup.userData.isOpen;
+                            dGroup.userData.targetRotY = dGroup.userData.isOpen ? dGroup.userData.openAngle : 0.0;
+                            showFridgeToast(dGroup.userData.isOpen ? '🚪 Porta do Roupeiro da Suite: Aberta' : '🚪 Porta do Roupeiro da Suite: Fechada');
+                        }
                     } else if (uType === 'floor-lamp') {
                         setFloorLampModel(currentFloorLamp === 'arstid' ? 'hektar' : 'arstid');
                     } else if (uType === 'sideboard-mirror') {
@@ -5235,6 +5598,7 @@
                     ...acClickableObjects,
                     ...loungeClickableObjects,
                     ...curtainClickableObjects,
+                    ...wardrobeDoorClickableObjects,
                     ...lampClickableObjects,
                     ...mirrorClickableObjects,
                     ...zelvonClickableObjects
@@ -5275,11 +5639,15 @@
                 ovenInteriorPointLight.intensity = THREE.MathUtils.lerp(ovenInteriorPointLight.intensity, targetOvenLight, 0.10);
             }
 
-            // Animação suave (lerp) das janelas de correr (Cozinha, Portada da Sala e Quartos)
+            // Animação suave (lerp) das janelas de correr e basculante (Cozinha, Portada da Sala e Quartos)
             for (const winKey in windowStates) {
                 const win = windowStates[winKey];
                 if (win.currentGroup) {
-                    win.currentGroup.position.x = THREE.MathUtils.lerp(win.currentGroup.position.x, win.targetX, 0.10);
+                    if (winKey === 'suite') {
+                        win.currentGroup.rotation.x = THREE.MathUtils.lerp(win.currentGroup.rotation.x, win.targetRotX || 0, 0.10);
+                    } else {
+                        win.currentGroup.position.x = THREE.MathUtils.lerp(win.currentGroup.position.x, win.targetX, 0.10);
+                    }
                 }
             }
 
@@ -5327,10 +5695,19 @@
                 lillesaterGroup.rotation.y = THREE.MathUtils.lerp(lillesaterGroup.rotation.y, lillesaterSwivelTargetRot, 0.10);
             }
 
-            // Abertura e fecho suave (lerp) ao meio das cortinas brancas da sala
+            // Abertura e fecho suave (lerp) ao meio das cortinas brancas da sala e da suite
             if (curtainLeftGroup && curtainRightGroup) {
                 curtainLeftGroup.scale.x = THREE.MathUtils.lerp(curtainLeftGroup.scale.x, targetCurtainScale, 0.10);
                 curtainRightGroup.scale.x = THREE.MathUtils.lerp(curtainRightGroup.scale.x, targetCurtainScale, 0.10);
+            }
+            if (suiteCurtainLeftGroup && suiteCurtainRightGroup) {
+                suiteCurtainLeftGroup.scale.x = THREE.MathUtils.lerp(suiteCurtainLeftGroup.scale.x, targetSuiteCurtainScale, 0.10);
+                suiteCurtainRightGroup.scale.x = THREE.MathUtils.lerp(suiteCurtainRightGroup.scale.x, targetSuiteCurtainScale, 0.10);
+            }
+            // Abertura e fecho suave (lerp) das 4 portas do roupeiro da suite
+            for (let i = 0; i < suiteWardrobeDoors.length; i++) {
+                const d = suiteWardrobeDoors[i];
+                d.rotation.y = THREE.MathUtils.lerp(d.rotation.y, d.userData.targetRotY || 0, 0.10);
             }
 
             const nowWalk = performance.now();
