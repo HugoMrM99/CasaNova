@@ -1052,8 +1052,9 @@
                         <button class="btn active" id="btn-orbit" onclick="setCameraView('iso')">🛰️ Isométrica</button>
                         <button class="btn" id="btn-top" onclick="setCameraView('top')">📐 Planta Topo</button>
                     </div>
-                    <div class="btn-group" style="margin-top: 6px;">
+                    <div class="btn-group" style="margin-top: 6px; grid-template-columns: 1fr;">
                         <button class="btn" id="btn-walkthrough" onclick="toggleWalkthroughMode()" style="width: 100%;">🚶 Visita Guiada (1.ª Pessoa)</button>
+                        <button class="btn" id="btn-walkthrough-suite" onclick="toggleSuiteWalkthroughMode()" style="width: 100%;">🛏️ 1.ª Pessoa (Entrada da Suite)</button>
                     </div>
                 </div>
 
@@ -3520,11 +3521,11 @@
                 return mesh;
             }
 
-            // Base / Pé Slim One Connect da Samsung 77S95H recuada para a parte traseira do móvel (Y=0.45 m, centro Z=12.25)
-            addTvPart(tvGroup, createBox(0.04, 0.45, 11.88, 0.26, 0.466, 12.62, matFrames));
-            addTvPart(tvGroup, createBox(0.075, 0.466, 12.16, 0.13, 0.85, 12.34, matFrames));
-            addTvPart(tvGroup, createBox(0.125, 0.49, 11.358, 0.152, 1.54, 13.142, matFrames));
-            addTvPart(tvGroup, createBox(0.152, 0.498, 11.366, 0.155, 1.532, 13.134, matOledScreen));
+            // Base / Pé Slim One Connect da Samsung 77S95H assente no novo móvel de 35 cm de profundidade e 37 cm de altura (centro Z=12.25)
+            addTvPart(tvGroup, createBox(0.04, 0.37, 11.88, 0.25, 0.386, 12.62, matFrames));
+            addTvPart(tvGroup, createBox(0.075, 0.386, 12.16, 0.13, 0.77, 12.34, matFrames));
+            addTvPart(tvGroup, createBox(0.125, 0.41, 11.358, 0.152, 1.46, 13.142, matFrames));
+            addTvPart(tvGroup, createBox(0.152, 0.418, 11.366, 0.155, 1.452, 13.134, matOledScreen));
 
             // Inicializa o conjunto Móvel de TV + Estante com 2 colunas (ajustando o lado esquerdo para centrar a TV)
             buildTvUnit(2);
@@ -4598,25 +4599,38 @@
         let lastWalkMouseX = null;
         let lastWalkMouseY = null;
 
-        function enterWalkthroughMode() {
+        let currentWalkStart = 'hall';
+
+        function enterWalkthroughMode(startLocation = 'hall') {
             isWalkthroughActive = true;
+            currentWalkStart = startLocation;
             animProgress = 1.0;
             controls.enabled = false;
             lastWalkMouseX = null;
             lastWalkMouseY = null;
 
-            // Começa na Entrada Principal da casa (Hall de Entrada, à altura dos olhos 1,65 m, virado para a Sala)
-            camera.position.set(6.65, 1.65, 8.00);
-            walkYaw = Math.PI / 2;
-            walkPitch = -0.04;
+            if (startLocation === 'suite') {
+                // Entrada da Suite Principal (X=2.55, Z=3.65, altura dos olhos 1,65 m, virado para a cama e janela)
+                camera.position.set(2.55, 1.65, 3.65);
+                walkYaw = 0.71;
+                walkPitch = -0.12;
+            } else {
+                // Começa na Entrada Principal da casa (Hall de Entrada, à altura dos olhos 1,65 m, virado para a Sala)
+                camera.position.set(6.65, 1.65, 8.00);
+                walkYaw = Math.PI / 2;
+                walkPitch = -0.04;
+            }
             camera.rotation.order = 'YXZ';
             camera.rotation.set(walkPitch, walkYaw, 0);
 
-            document.getElementById('btn-walkthrough')?.classList.add('active');
+            document.getElementById('btn-walkthrough')?.classList.toggle('active', startLocation === 'hall');
+            document.getElementById('btn-walkthrough-suite')?.classList.toggle('active', startLocation === 'suite');
             document.getElementById('btn-orbit')?.classList.remove('active');
             document.getElementById('btn-top')?.classList.remove('active');
 
-            showFridgeToast('🚶 Visita Guiada (Entrada): Botão esquerdo + rato para olhar • Setas (↑↓←→) para andar • ESC para sair');
+            showFridgeToast(startLocation === 'suite'
+                ? '🛏️ 1.ª Pessoa (Entrada da Suite): Botão esquerdo + rato para olhar • Setas (↑↓←→) para andar • ESC para sair'
+                : '🚶 Visita Guiada (Entrada): Botão esquerdo + rato para olhar • Setas (↑↓←→) para andar • ESC para sair');
         }
 
         function exitWalkthroughMode(resetToIso = false) {
@@ -4629,14 +4643,20 @@
             camera.rotation.order = 'XYZ';
             controls.enabled = true;
             document.getElementById('btn-walkthrough')?.classList.remove('active');
+            document.getElementById('btn-walkthrough-suite')?.classList.remove('active');
             if (resetToIso) {
                 setCameraView('iso');
             }
         }
 
         function toggleWalkthroughMode() {
-            if (isWalkthroughActive) exitWalkthroughMode(true);
-            else enterWalkthroughMode();
+            if (isWalkthroughActive && currentWalkStart === 'hall') exitWalkthroughMode(true);
+            else enterWalkthroughMode('hall');
+        }
+
+        function toggleSuiteWalkthroughMode() {
+            if (isWalkthroughActive && currentWalkStart === 'suite') exitWalkthroughMode(true);
+            else enterWalkthroughMode('suite');
         }
 
         window.addEventListener('keydown', (e) => {
@@ -4891,101 +4911,94 @@
             currentBookcaseCols = cols;
             tvUnitGroup.clear();
 
+            // Dimensões exatas do móvel de referência: 350 x 211.9 x 35 cm
+            // Parte baixa (sem estante): 280 cm (8 x 35 cm), centrada no eixo vertical da TV e do Sofá (Z=12.25 m -> Z=10.85 a 13.65 m)
             const tvCenterZ = 12.25;
-            const colW = 0.45; // 45 cm por coluna da estante
-            const zBookcaseEnd = 11.15; // Junção entre a estante (direita/Norte) e o corpo central da TV
-            const zBookcaseStart = zBookcaseEnd - cols * colW; // 1 col: 10.70 m | 2 cols: 10.25 m
+            const modW = 0.35;       // 35 cm por módulo cubo
+            const depthX = 0.35;     // 35 cm profundidade (X=0.02 a 0.37 m)
+            const x0 = 0.02;
+            const x1 = x0 + depthX;  // 0.37 m
+            const footH = 0.02;
+            const lowH = 0.35;
+            const lowTop = footH + lowH; // 0.37 m
+            const t = 0.018;         // espessura dos painéis
 
-            // O lado esquerdo (Sul) ajusta simetricamente ao redor de Z=12.25 para a TV ficar sempre centrada!
-            // 1 col: 10.70..13.80 m (3,10 m) | 2 cols: 10.25..14.25 m (4,00 m)
-            const halfSpan = tvCenterZ - zBookcaseStart;
-            const zUnitMax = tvCenterZ + halfSpan;
+            const zLowStart = tvCenterZ - 1.40; // 10.85 m
 
-            // 1. Móvel de TV contínuo (base em toda a extensão zBookcaseStart .. zUnitMax)
-            tvUnitGroup.add(createBox(0.04, 0.0, zBookcaseStart, 0.45, 0.42, zUnitMax, matAshWood));
-            tvUnitGroup.add(createBox(0.03, 0.42, zBookcaseStart, 0.46, 0.45, zUnitMax, matAshWood));
+            function addCubeModule(yBot, h, zStart, w, hasDoor, isMediaDouble = false) {
+                if (yBot === footH) {
+                    tvUnitGroup.add(createBox(x0 + 0.02, 0.0, zStart + 0.02, x0 + 0.05, footH, zStart + 0.05, matFrames));
+                    tvUnitGroup.add(createBox(x1 - 0.05, 0.0, zStart + 0.02, x1 - 0.02, footH, zStart + 0.05, matFrames));
+                    tvUnitGroup.add(createBox(x0 + 0.02, 0.0, zStart + w - 0.05, x0 + 0.05, footH, zStart + w - 0.02, matFrames));
+                    tvUnitGroup.add(createBox(x1 - 0.05, 0.0, zStart + w - 0.05, x1 - 0.02, footH, zStart + w - 0.02, matFrames));
+                }
+                tvUnitGroup.add(createBox(x0, yBot, zStart, x1, yBot + t, zStart + w, matAshWood));
+                tvUnitGroup.add(createBox(x0, yBot + h - t, zStart, x1, yBot + h, zStart + w, matAshWood));
+                tvUnitGroup.add(createBox(x0, yBot + t, zStart, x1, yBot + h - t, zStart + t, matAshWood));
+                tvUnitGroup.add(createBox(x0, yBot + t, zStart + w - t, x1, yBot + h - t, zStart + w, matAshWood));
+                tvUnitGroup.add(createBox(x0, yBot + t, zStart + t, x0 + 0.014, yBot + h - t, zStart + w - t, matAshWood));
 
-            // 2. Estante à direita da TV (zBookcaseStart .. zBookcaseEnd, altura Y=0.45 a 2.15 m)
-            tvUnitGroup.add(createBox(0.03, 0.45, zBookcaseStart, 0.05, 2.15, zBookcaseEnd, matAshWood)); // Traseira
-            tvUnitGroup.add(createBox(0.04, 0.45, zBookcaseStart, 0.42, 2.15, zBookcaseStart + 0.03, matAshWood)); // Lateral Norte
-            tvUnitGroup.add(createBox(0.04, 0.45, zBookcaseEnd - 0.03, 0.42, 2.15, zBookcaseEnd, matAshWood)); // Lateral junto à TV
-
-            if (cols === 2) {
-                // Divisória vertical central separando as 2 colunas
-                tvUnitGroup.add(createBox(0.05, 0.45, zBookcaseStart + colW - 0.015, 0.41, 2.12, zBookcaseStart + colW + 0.015, matAshWood));
+                if (isMediaDouble) {
+                    const midY = yBot + h * 0.45;
+                    tvUnitGroup.add(createBox(x0 + 0.014, midY, zStart + t, x1 - 0.005, midY + t, zStart + w - t, matAshWood));
+                    tvUnitGroup.add(createBox(x1 - 0.018, yBot + t + 0.004, zStart + t + 0.004, x1 + 0.004, midY - 0.004, zStart + w - t - 0.004, matAshWood));
+                } else if (hasDoor) {
+                    tvUnitGroup.add(createBox(x1 - 0.018, yBot + t + 0.003, zStart + t + 0.003, x1 + 0.004, yBot + h - t - 0.003, zStart + w - t - 0.003, matAshWood));
+                }
             }
 
-            // Prateleiras horizontais da estante
-            [0.86, 1.27, 1.68, 2.12].forEach(sy => {
-                tvUnitGroup.add(createBox(0.05, sy, zBookcaseStart + 0.03, 0.42, sy + 0.03, zBookcaseEnd - 0.03, matAshWood));
-            });
+            // 1. PARTE BAIXA SEM ESTANTE (280 cm centrada em Z=12.25 m: Z=10.85 a 13.65 m)
+            addCubeModule(footH, lowH, 13.30, modW, true);
+            addCubeModule(footH, lowH, 12.95, modW, true);
+            addCubeModule(footH, lowH, 12.60, modW, false);
+            addCubeModule(footH, lowH, 11.90, modW * 2, false, true);
+            addCubeModule(footH, lowH, 11.55, modW, false);
+            addCubeModule(footH, lowH, 11.20, modW, true);
+            addCubeModule(footH, lowH, 10.85, modW, true);
 
-            // Decoração da Coluna 1 (sempre presente: zCol1 = zBookcaseEnd - colW .. zBookcaseEnd)
-            const zC1 = zBookcaseEnd - colW;
-            // Prateleira 1: Caixa decorativa + livros
-            tvUnitGroup.add(createBox(0.14, 0.45, zC1 + 0.06, 0.34, 0.56, zC1 + 0.24, matPlantPot));
+            // 2. TORRE DE ESTANTE À DIREITA DA TV (1 ou 2 colunas de 35 cm, altura total 211.9 cm)
+            const towerW = cols * modW;
+            const zTowerStart = zLowStart - towerW; // 2 cols: 10.15 m | 1 col: 10.50 m
+            addCubeModule(footH, lowH, zTowerStart, towerW, true);
+
+            for (let row = 0; row < 5; row++) {
+                const ry = lowTop + row * modW;
+                const zColNearTv = zLowStart - modW; // 10.50 .. 10.85 m
+                addCubeModule(ry, modW, zColNearTv, modW, row === 2);
+
+                if (cols === 2) {
+                    const zColOuter = zTowerStart; // 10.15 .. 10.50 m
+                    addCubeModule(ry, modW, zColOuter, modW, row === 1);
+                }
+            }
+
+            // Decoração nos cubos abertos da torre
             [
-                { dz: 0.26, w: 0.035, h: 0.23, m: matBookNavy },
-                { dz: 0.295, w: 0.035, h: 0.20, m: matBookBeige },
-                { dz: 0.33, w: 0.04, h: 0.24, m: matBookTerra }
-            ].forEach(b => tvUnitGroup.add(createBox(0.14, 0.45, zC1 + b.dz, 0.34, 0.45 + b.h, zC1 + b.dz + b.w, b.m)));
+                { dz: 0.05, w: 0.032, h: 0.22, m: matBookNavy },
+                { dz: 0.082, w: 0.030, h: 0.19, m: matBookBeige },
+                { dz: 0.112, w: 0.035, h: 0.24, m: matBookTerra }
+            ].forEach(b => tvUnitGroup.add(createBox(0.10, lowTop + t, 10.50 + b.dz, 0.30, lowTop + t + b.h, 10.50 + b.dz + b.w, b.m)));
+            const vT1 = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.055, 0.18, 18), matPlantPot);
+            vT1.position.set(0.20, lowTop + t + 0.09, 10.74);
+            tvUnitGroup.add(vT1);
 
-            // Prateleira 2: Livros verticais + pequena jarra
-            [
-                { dz: 0.05, w: 0.035, h: 0.23, m: matBookDark },
-                { dz: 0.085, w: 0.035, h: 0.26, m: matBookBeige },
-                { dz: 0.12, w: 0.03, h: 0.21, m: matBookNavy },
-                { dz: 0.15, w: 0.035, h: 0.24, m: matBookTerra }
-            ].forEach(b => tvUnitGroup.add(createBox(0.14, 0.89, zC1 + b.dz, 0.34, 0.89 + b.h, zC1 + b.dz + b.w, b.m)));
-            const vC1 = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.06, 0.20, 20), matPlantPotDark);
-            vC1.position.set(0.24, 0.99, zC1 + 0.31);
-            tvUnitGroup.add(vC1);
+            const orbT = new THREE.Mesh(new THREE.SphereGeometry(0.052, 18, 18), matInox);
+            orbT.position.set(0.20, lowTop + 3 * modW + t + 0.052, 10.68);
+            tvUnitGroup.add(orbT);
 
-            // Prateleira 3: Esfera metálica + livros
-            const orbC1 = new THREE.Mesh(new THREE.SphereGeometry(0.06, 20, 20), matInox);
-            orbC1.position.set(0.24, 1.36, zC1 + 0.12);
-            tvUnitGroup.add(orbC1);
-            [
-                { dz: 0.24, w: 0.035, h: 0.24, m: matSofaGreen },
-                { dz: 0.275, w: 0.03, h: 0.20, m: matBookBeige },
-                { dz: 0.305, w: 0.035, h: 0.23, m: matBookDark }
-            ].forEach(b => tvUnitGroup.add(createBox(0.14, 1.30, zC1 + b.dz, 0.34, 1.30 + b.h, zC1 + b.dz + b.w, b.m)));
-
-            // Prateleira 4: Livros empilhados + taça
-            tvUnitGroup.add(createBox(0.14, 1.71, zC1 + 0.07, 0.34, 1.74, zC1 + 0.32, matBookDark));
-            tvUnitGroup.add(createBox(0.15, 1.74, zC1 + 0.09, 0.33, 1.77, zC1 + 0.30, matBookBeige));
-            const bowlC1 = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.045, 0.055, 20), matPetraStone);
-            bowlC1.position.set(0.24, 1.795, zC1 + 0.20);
-            tvUnitGroup.add(bowlC1);
-
-            // Decoração da Coluna 2 (quando cols === 2: zC2 = zBookcaseStart .. zBookcaseStart + colW)
             if (cols === 2) {
-                const zC2 = zBookcaseStart;
-                // Prateleira 1: Livros verticais
+                tvUnitGroup.add(createBox(0.10, lowTop + t, 10.22, 0.30, lowTop + t + 0.03, 10.42, matBookDark));
+                tvUnitGroup.add(createBox(0.11, lowTop + t + 0.03, 10.23, 0.29, lowTop + t + 0.06, 10.41, matBookBeige));
+
+                const vT3 = new THREE.Mesh(new THREE.CylinderGeometry(0.042, 0.058, 0.21, 18), matPlantPotDark);
+                vT3.position.set(0.20, lowTop + 2 * modW + t + 0.105, 10.32);
+                tvUnitGroup.add(vT3);
+
                 [
-                    { dz: 0.06, w: 0.035, h: 0.24, m: matBookNavy },
-                    { dz: 0.095, w: 0.03, h: 0.21, m: matBookBeige },
-                    { dz: 0.125, w: 0.04, h: 0.25, m: matBookTerra },
-                    { dz: 0.165, w: 0.03, h: 0.22, m: matBookDark },
-                    { dz: 0.195, w: 0.03, h: 0.19, m: matSofaGreen }
-                ].forEach(b => tvUnitGroup.add(createBox(0.14, 0.45, zC2 + b.dz, 0.34, 0.45 + b.h, zC2 + b.dz + b.w, b.m)));
-
-                // Prateleira 2: Livros deitados + jarra
-                tvUnitGroup.add(createBox(0.14, 0.89, zC2 + 0.06, 0.35, 0.92, zC2 + 0.28, matBookBeige));
-                tvUnitGroup.add(createBox(0.15, 0.92, zC2 + 0.07, 0.34, 0.95, zC2 + 0.27, matBookNavy));
-                tvUnitGroup.add(createBox(0.16, 0.95, zC2 + 0.08, 0.33, 0.975, zC2 + 0.26, matBookTerra));
-                const vC2 = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.06, 0.21, 20), matPlantPot);
-                vC2.position.set(0.24, 0.995, zC2 + 0.35);
-                tvUnitGroup.add(vC2);
-
-                // Prateleira 3: Quadro apoiado
-                tvUnitGroup.add(createBox(0.10, 1.30, zC2 + 0.08, 0.125, 1.56, zC2 + 0.34, matFrames));
-                tvUnitGroup.add(createBox(0.125, 1.32, zC2 + 0.10, 0.13, 1.54, zC2 + 0.32, matBedLinen));
-
-                // Prateleira 4: Jarra alta
-                const vC2Top = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.065, 0.26, 20), matPlantPotDark);
-                vC2Top.position.set(0.24, 1.84, zC2 + 0.22);
-                tvUnitGroup.add(vC2Top);
+                    { dz: 0.06, w: 0.032, h: 0.23, m: matSofaGreen },
+                    { dz: 0.092, w: 0.030, h: 0.20, m: matBookBeige },
+                    { dz: 0.122, w: 0.034, h: 0.22, m: matBookNavy }
+                ].forEach(b => tvUnitGroup.add(createBox(0.10, lowTop + 4 * modW + t, 10.15 + b.dz, 0.30, lowTop + 4 * modW + t + b.h, 10.15 + b.dz + b.w, b.m)));
             }
         }
 
@@ -5114,8 +5127,8 @@
             const btn2 = document.getElementById('btn-bookcase-2');
             if (btn1) btn1.classList.toggle('active', cols === 1);
             if (btn2) btn2.classList.toggle('active', cols === 2);
-            const totalLen = cols === 2 ? '4,00 m' : '3,10 m';
-            showFridgeToast(`📚 Estante TV: ${cols} ${cols === 1 ? 'Coluna' : 'Colunas'} • Móvel ${totalLen} (TV centrada)`);
+            const totalLen = cols === 2 ? '3,50 m' : '3,15 m';
+            showFridgeToast(`📚 Móvel TV: ${cols} ${cols === 1 ? 'Coluna' : 'Colunas'} • Total ${totalLen} (TV centrada na base 2,80 m)`);
         }
 
         function setSofaWidth(width) {
@@ -5934,9 +5947,9 @@
             const sofaHalf = currentSofaWidth / 2;
             const sofaZMin = 12.25 - sofaHalf;
             const sofaZMax = 12.25 + sofaHalf;
-            const tvLenM = (currentBookcaseCols === 2 ? '4,00 m' : '3,10 m');
-            const tvZMin = currentBookcaseCols === 2 ? 10.25 : 10.70;
-            const tvZMax = currentBookcaseCols === 2 ? 14.25 : 13.80;
+            const tvLenM = (currentBookcaseCols === 2 ? '3,50 m' : '3,15 m');
+            const tvZMin = currentBookcaseCols === 2 ? 10.15 : 10.50;
+            const tvZMax = 13.65;
 
             // --- MEDIDAS HORIZONTAIS (sem sobreposição) ---
             const [pSalaW1x, pSalaW1y] = w2px(0.00, 14.80);
@@ -5962,9 +5975,9 @@
             const [tm2x, tm2y] = w2px(tableXMax, 7.50);
             drawDimensionLine(ctx, tm1x, tm1y, tm2x, tm2y, `Mesa ${tableLenCm} × 110 cm`, '#F472B6', 0, -12);
 
-            const [pt1x, pt1y] = w2px(0.46, 12.25);
+            const [pt1x, pt1y] = w2px(0.37, 12.25);
             const [pt2x, pt2y] = w2px(1.83, 12.25);
-            drawDimensionLine(ctx, pt1x, pt1y, pt2x, pt2y, '137 cm', '#38BDF8', 0, -14);
+            drawDimensionLine(ctx, pt1x, pt1y, pt2x, pt2y, '146 cm', '#38BDF8', 0, -14);
 
             const [pt3x, pt3y] = w2px(2.47, 12.25);
             const [pt4x, pt4y] = w2px(3.42, 12.25);
@@ -6256,9 +6269,9 @@
                                 const sofaHalf = sw / 2;
                                 const sofaZMin = 12.25 - sofaHalf;
                                 const sofaZMax = 12.25 + sofaHalf;
-                                const tvLenM = (cols === 2 ? '4,00 m' : '3,10 m');
-                                const tvZMin = cols === 2 ? 10.25 : 10.70;
-                                const tvZMax = cols === 2 ? 14.25 : 13.80;
+                                const tvLenM = (cols === 2 ? '3,50 m' : '3,15 m');
+                                const tvZMin = cols === 2 ? 10.15 : 10.50;
+                                const tvZMax = 13.65;
 
                                 const [p1x, p1y] = w2px(0.00, 14.80); const [p2x, p2y] = w2px(4.70, 14.80);
                                 drawDimensionLine(ctx, p1x, p1y, p2x, p2y, 'Largura Sala: 4,70 m', '#60A5FA', 0, 14);
