@@ -4331,17 +4331,17 @@
             const suiteBedZCenter = 1.67;
 
             // Interruptores e Tomadas em cada extremidade da cama (espaçamento exato de 195 cm: Z=0.695 e Z=2.645)
+            // Espelhos simples verticais: Interruptor em cima (Y=0.74m) e Tomada em baixo (Y=0.62m)
             const matSwitchPlate = new THREE.MeshStandardMaterial({ color: 0xF8FAFC, roughness: 0.35, metalness: 0.05 });
             const matSwitchInner = new THREE.MeshStandardMaterial({ color: 0xCBD5E1, roughness: 0.45, metalness: 0.1 });
             [suiteBedZCenter - 0.975, suiteBedZCenter + 0.975].forEach(sz => {
-                looseFurnitureGroup.add(createBox(0.00, 0.635, sz - 0.08, 0.015, 0.725, sz + 0.08, matSwitchPlate));
-                looseFurnitureGroup.add(createBox(0.015, 0.655, sz - 0.055, 0.024, 0.705, sz - 0.010, matSwitchPlate));
-                looseFurnitureGroup.add(createBox(0.015, 0.655, sz + 0.010, 0.022, 0.705, sz + 0.060, matSwitchInner));
+                // Espelho simples superior — Interruptor (8x8 cm)
+                looseFurnitureGroup.add(createBox(0.00, 0.70, sz - 0.04, 0.012, 0.78, sz + 0.04, matSwitchPlate));
+                looseFurnitureGroup.add(createBox(0.012, 0.718, sz - 0.022, 0.020, 0.762, sz + 0.022, matSwitchPlate));
+                // Espelho simples inferior — Tomada Schuko (8x8 cm)
+                looseFurnitureGroup.add(createBox(0.00, 0.58, sz - 0.04, 0.012, 0.66, sz + 0.04, matSwitchPlate));
+                looseFurnitureGroup.add(createBox(0.012, 0.598, sz - 0.022, 0.017, 0.642, sz + 0.022, matSwitchInner));
             });
-
-            // Mesas de Cabeceira simétricas (Z=0.32..0.72 e Z=2.62..3.02)
-            looseFurnitureGroup.add(createBox(0.03, 0.0, 0.32, 0.45, 0.48, 0.72, matFloorWood));
-            looseFurnitureGroup.add(createBox(0.03, 0.0, 2.62, 0.45, 0.48, 3.02, matFloorWood));
 
             // Materiais das duas camas (Estrado 160x200 + bordas 5 cm = 170 cm largura: Z=0.82 a 2.52 m)
             const matFlerBeige = new THREE.MeshStandardMaterial({ color: 0xDDD4C6, roughness: 0.88, metalness: 0.0 });
