@@ -1143,14 +1143,6 @@
                 </div>
 
                 <div>
-                    <div class="section-title">Espelho do Aparador</div>
-                    <div class="btn-group">
-                        <button class="btn active" id="btn-mirror-round" onclick="setSideboardMirror('round')">⭕ Redondo (110 cm)</button>
-                        <button class="btn" id="btn-mirror-grid" onclick="setSideboardMirror('grid')">🪟 Retangular (4×3)</button>
-                    </div>
-                </div>
-
-                <div>
                     <div class="section-title">Candeeiro de Pé (Direita do Sofá)</div>
                     <div class="btn-group">
                         <button class="btn active" id="btn-lamp-arstid" onclick="setFloorLampModel('arstid')">💡 ÅRSTID (Latão)</button>
@@ -3972,7 +3964,7 @@
 
             // 4. DOIS CANDEEIROS PENDENTES ZELVON (SKLUM: 40, 60 ou 80 cm selecionáveis)
             looseFurnitureGroup.add(zelvonGroup);
-            buildZelvonLamps(60, 40);
+            buildZelvonLamps(60, 60);
 
             // 3. 6 CADEIRAS DE JANTAR AURA (adaptadas a ambos os modelos 180↔240 e 220↔280)
             const chairsConfig = [
@@ -5563,7 +5555,7 @@
                     } else if (uType === 'floor-lamp') {
                         setFloorLampModel(currentFloorLamp === 'arstid' ? 'hektar' : 'arstid');
                     } else if (uType === 'sideboard-mirror') {
-                        setSideboardMirror(currentSideboardMirror === 'round' ? 'grid' : 'round');
+                        showFridgeToast('⭕ Espelho Artístico Redondo em Latão (Ø 110 cm)');
                     } else if (uType === 'zelvon') {
                         isZelvonBright = !isZelvonBright;
                         if (zelvonPointLight) zelvonPointLight.intensity = isZelvonBright ? 0.95 : 0.05;
