@@ -1173,7 +1173,7 @@
                         <button class="btn" id="btn-office-140x60" onclick="setOfficeDeskSize(1.40, 0.60)">140 × 60 cm</button>
                     </div>
                     <div id="office-desk-info" style="font-size: 0.70rem; color: var(--text-muted); margin-top: 6px;">
-                        *Total: 280 × 80 cm • Vão entre armários: 86 cm (3× ALEX 36×58×70 cm na parede Este).
+                        *Total: 280 × 80 cm • Vão livre: 86 cm • Centro-a-centro: 122 cm (3× ALEX 36×58×70 cm a 50 cm da janela).
                     </div>
                 </div>
 
@@ -5272,12 +5272,13 @@
 
             const totalLenCm = lenCm * 2;
             const gapCm = Math.round((deskLen - 0.54) * 100);
+            const centerDistCm = Math.round((deskLen - 0.18) * 100);
             const infoEl = document.getElementById('office-desk-info');
             if (infoEl) {
-                infoEl.textContent = `*Total: ${totalLenCm} × ${depthCm} cm • Vão entre armários: ${gapCm} cm (3× ALEX 36×58×70 cm na parede Este).`;
+                infoEl.textContent = `*Total: ${totalLenCm} × ${depthCm} cm • Vão livre: ${gapCm} cm • Centro-a-centro: ${centerDistCm} cm (3× ALEX 36×58×70 cm a 50 cm da janela).`;
             }
 
-            showFridgeToast(`🖥️ Escritório: 2× Tampos ${lenCm}×${depthCm} cm (Total ${totalLenCm} cm • Vão ${gapCm} cm)`);
+            showFridgeToast(`🖥️ Escritório: 2× Tampos ${lenCm}×${depthCm} cm (Total ${totalLenCm} cm • Vão livre: ${gapCm} cm • Centro-a-centro: ${centerDistCm} cm)`);
         }
 
         function setLighting(mode) {
