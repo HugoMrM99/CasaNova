@@ -1165,6 +1165,19 @@
                 </div>
 
                 <div>
+                    <div class="section-title">Escritório (2 Tampos + 3× ALEX)</div>
+                    <div class="btn-group" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px;">
+                        <button class="btn active" id="btn-office-140x80" onclick="setOfficeDeskSize(1.40, 0.80)">140 × 80 cm</button>
+                        <button class="btn" id="btn-office-140x70" onclick="setOfficeDeskSize(1.40, 0.70)">140 × 70 cm</button>
+                        <button class="btn" id="btn-office-160x80" onclick="setOfficeDeskSize(1.60, 0.80)">160 × 80 cm</button>
+                        <button class="btn" id="btn-office-140x60" onclick="setOfficeDeskSize(1.40, 0.60)">140 × 60 cm</button>
+                    </div>
+                    <div id="office-desk-info" style="font-size: 0.70rem; color: var(--text-muted); margin-top: 6px;">
+                        *Total: 280 × 80 cm • Vão entre armários: 86 cm (3× ALEX 36×58×70 cm na parede Este).
+                    </div>
+                </div>
+
+                <div>
                     <div class="section-title">Ambiente de Luz</div>
                     <div class="btn-group">
                         <button class="btn active" id="btn-day" onclick="setLighting('day')">☀️ Dia (Sol Sul)</button>
@@ -1655,8 +1668,8 @@
                 id: "quarto_direito",
                 name: "Escritório / Quarto 2",
                 area: "13,58 m²",
-                desc: "Divisão ampla de 13,58m² (quarto 3.06m + nicho roupeiro a Sul) configurada como Escritório / Home Office, com secretária executiva e roupeiro embutido.",
-                tags: ["13,58 m² (3.06m)", "Roupeiro Nicho Sul", "Porta Sul 0.86m"],
+                desc: "Divisão ampla de 13,58m² (quarto 3.06m + nicho roupeiro a Sul) configurada como Escritório duplo na parede Este, com 3 blocos de gavetas IKEA ALEX brancos (36×58×70 cm) e 2 tampos configuráveis.",
+                tags: ["13,58 m² (3.06m)", "3× ALEX + 2 Tampos", "Roupeiro Nicho Sul"],
                 cam: { x: 7.89, y: 3.8, z: 5.5 },
                 target: { x: 7.89, y: 1.0, z: 1.9 },
                 labelPos: { x: 7.89, y: 1.3, z: 1.9 }
@@ -2659,6 +2672,9 @@
 
         // Sofá Keen Dinâmico (Largura variável, Chaise a Sul, centrado com a TV Z=12.25)
         let currentSofaWidth = 3.00;
+        let currentOfficeDeskLength = 1.40;
+        let currentOfficeDeskDepth = 0.80;
+        const officeDeskGroup = new THREE.Group();
         let sofaConsoleTableGroup = new THREE.Group();
 
         // Componentes Interativos da Mesa de Jantar Nuveta (180↔240 cm vs 220↔280 cm)
@@ -4418,16 +4434,11 @@
             looseFurnitureGroup.add(createBox(3.20, 0.0, 0.35, 3.65, 0.45, 0.85, matFloorWood)); // mesa de cabeceira
 
             // ----------------------------------------------------
-            // 4. ESCRITÓRIO SIMPLIFICADO COM SECRETÁRIA ENCOSTADA À PAREDE ESQUERDA (X=6.36 a 9.42m)
+            // 4. ESCRITÓRIO (CANTO NORDESTE, X=6.36 a 9.42m, Z=0.00 a 3.94m)
+            // 3× IKEA ALEX (36×58×70 cm) encostados à parede Este (X=9.42m) + 2 tampos
             // ----------------------------------------------------
-            // Secretária moderna minimalista encostada à parede esquerda (X=6.38 a 7.27m, Z=1.15 a 2.75m)
-            looseFurnitureGroup.add(createBox(6.38, 0.74, 1.15, 7.27, 0.77, 2.75, matFloorWood)); // Tampo em carvalho
-            // Estrutura metálica minimalista preta
-            looseFurnitureGroup.add(createBox(6.40, 0.0, 1.17, 7.25, 0.74, 1.22, matFrames));
-            looseFurnitureGroup.add(createBox(6.40, 0.0, 2.68, 7.25, 0.74, 2.73, matFrames));
-            // Monitor Ultrawide minimalista sobre a secretária
-            looseFurnitureGroup.add(createBox(6.70, 0.77, 1.65, 6.75, 1.25, 2.25, matFrames));
-            looseFurnitureGroup.add(createBox(6.68, 0.77, 1.90, 6.78, 0.90, 2.00, matInox));
+            looseFurnitureGroup.add(officeDeskGroup);
+            buildOfficeDeskSetup(currentOfficeDeskLength, currentOfficeDeskDepth);
 
             // =========================================================================
             // 5. FRIGORÍFICO AMERICANO FRENCH DOOR MIDEA MDRF705BIE70 (INTERATIVO)
@@ -4440,14 +4451,6 @@
             // Posicionado na parede de 95 cm à esquerda da porta da cozinha (X=5.67 a 6.62m, Z=9.45 a 10.05m)
             // Portas viradas a Sul para a varanda (eixo +Z). Dimensões oficiais: 83.3 cm Largura, 60 cm Profundidade, 191 cm Altura
             buildMideaFrenchDoorRefrigerator();
-            looseFurnitureGroup.add(createBox(6.85, 0.77, 1.75, 7.05, 0.78, 2.15, matFurnitureFabric)); // teclado e rato
-            // Cadeira de escritório ergonómica virada para a secretária (olhando para Oeste)
-            looseFurnitureGroup.add(createBox(7.45, 0.44, 1.75, 7.85, 0.50, 2.15, matFurnitureFabric));
-            looseFurnitureGroup.add(createBox(7.80, 0.50, 1.75, 7.85, 1.05, 2.15, matFurnitureFabric));
-            looseFurnitureGroup.add(createBox(7.40, 0.0, 1.70, 7.90, 0.44, 2.20, matInox));
-
-            // Candeeiro de pé elegante e moderno no canto
-            looseFurnitureGroup.add(createBox(6.47, 0.0, 0.40, 6.67, 1.80, 0.60, matInox));
 
             // ----------------------------------------------------
             // 5. VARANDA: Poltronas e mesa baixa exterior
@@ -5186,6 +5189,95 @@
             showFridgeToast(isFler
                 ? '🛏️ Cama da Suite: Kenay Fler (Bege c/ Vivo Preto • 160×200)'
                 : '🛏️ Cama da Suite: Vente-unique Arrumação (Terracota • 160×200)');
+        }
+
+        function buildAlexCabinet(xEastWall, zStart) {
+            const grp = new THREE.Group();
+            const width = 0.36;  // 36 cm (eixo Z)
+            const depth = 0.58;  // 58 cm (eixo X)
+            const height = 0.70; // 70 cm (eixo Y)
+            const xMin = xEastWall - depth;
+            const zEnd = zStart + width;
+
+            const matAlexWhite = new THREE.MeshStandardMaterial({ color: 0xF5F6F7, roughness: 0.55, metalness: 0.02 });
+            const matAlexGap = new THREE.MeshStandardMaterial({ color: 0xCBD2DC, roughness: 0.85, metalness: 0.0 });
+
+            // Corpo principal do bloco ALEX (recuado 1.8 cm na frente para dar relevo às gavetas)
+            grp.add(createBox(xMin + 0.018, 0.0, zStart, xEastWall, height, zEnd, matAlexWhite));
+
+            // 5 frentes de gaveta viradas a Oeste (-X): 2 superiores mais baixas + 3 inferiores mais altas
+            const drawers = [
+                { y1: 0.022, y2: 0.165 },
+                { y1: 0.169, y2: 0.312 },
+                { y1: 0.316, y2: 0.459 },
+                { y1: 0.463, y2: 0.576 },
+                { y1: 0.580, y2: 0.693 }
+            ];
+            drawers.forEach(d => {
+                // Frente da gaveta (ligeira folga lateral de 3 mm)
+                grp.add(createBox(xMin, d.y1, zStart + 0.004, xMin + 0.018, d.y2, zEnd - 0.004, matAlexWhite));
+                // Puxador recortado centrado no topo da frente da gaveta
+                grp.add(createBox(xMin - 0.001, d.y2 - 0.022, zStart + 0.10, xMin + 0.005, d.y2 - 0.005, zEnd - 0.10, matAlexGap));
+            });
+
+            return grp;
+        }
+
+        function buildOfficeDeskSetup(deskLen, deskDepth) {
+            currentOfficeDeskLength = deskLen;
+            currentOfficeDeskDepth = deskDepth;
+            while (officeDeskGroup.children.length > 0) {
+                officeDeskGroup.remove(officeDeskGroup.children[0]);
+            }
+
+            const xEastWall = 9.42;
+            const zStartOffset = 0.50; // Afastada ~50 cm da janela (parede Norte em Z=0.00)
+            const alexWidth = 0.36;
+            const alexHeight = 0.70;
+            const topThickness = 0.035;
+
+            // 3 armários IKEA ALEX equidistantes encostados à parede Este:
+            // 1. Norte a 50 cm da parede Norte/janela (Z = 0.50 .. 0.86)
+            // 2. Centro sob a junção dos 2 tampos (Z = 0.50 + deskLen - 0.18 .. 0.50 + deskLen + 0.18)
+            // 3. Sul alinhado com a extremidade Sul do 2.º tampo (Z = 0.50 + 2*deskLen - 0.36 .. 0.50 + 2*deskLen)
+            const alexZPositions = [
+                zStartOffset,
+                zStartOffset + deskLen - alexWidth / 2,
+                zStartOffset + 2 * deskLen - alexWidth
+            ];
+            alexZPositions.forEach(zPos => {
+                officeDeskGroup.add(buildAlexCabinet(xEastWall, zPos));
+            });
+
+            // 2 tampos de mesa encostados à parede Este, em cima dos 3 armários ALEX
+            const xTopMin = xEastWall - deskDepth;
+            const yTopMin = alexHeight;
+            const yTopMax = alexHeight + topThickness;
+            const seamGap = 0.004; // 4 mm de junta visual entre os dois tampos
+
+            officeDeskGroup.add(createBox(xTopMin, yTopMin, zStartOffset, xEastWall, yTopMax, zStartOffset + deskLen - seamGap / 2, matFloorWood));
+            officeDeskGroup.add(createBox(xTopMin, yTopMin, zStartOffset + deskLen + seamGap / 2, xEastWall, yTopMax, zStartOffset + 2 * deskLen, matFloorWood));
+        }
+
+        function setOfficeDeskSize(deskLen, deskDepth) {
+            buildOfficeDeskSetup(deskLen, deskDepth);
+
+            const lenCm = Math.round(deskLen * 100);
+            const depthCm = Math.round(deskDepth * 100);
+            const activeKey = `${lenCm}x${depthCm}`;
+            ['140x80', '140x70', '160x80', '140x60'].forEach(key => {
+                const btn = document.getElementById(`btn-office-${key}`);
+                if (btn) btn.classList.toggle('active', key === activeKey);
+            });
+
+            const totalLenCm = lenCm * 2;
+            const gapCm = Math.round((deskLen - 0.54) * 100);
+            const infoEl = document.getElementById('office-desk-info');
+            if (infoEl) {
+                infoEl.textContent = `*Total: ${totalLenCm} × ${depthCm} cm • Vão entre armários: ${gapCm} cm (3× ALEX 36×58×70 cm na parede Este).`;
+            }
+
+            showFridgeToast(`🖥️ Escritório: 2× Tampos ${lenCm}×${depthCm} cm (Total ${totalLenCm} cm • Vão ${gapCm} cm)`);
         }
 
         function setLighting(mode) {
